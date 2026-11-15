@@ -1,0 +1,244 @@
+{
+  "generated_at": "2026-11-15T12:03:19.306683+09:00",
+  "date": "2026-11-15",
+  "categories": [
+    {
+      "id": "kisa",
+      "name": "KISA 보안공지·취약점",
+      "emoji": "🚨",
+      "items": []
+    },
+    {
+      "id": "privacy",
+      "name": "개인정보보호 동향",
+      "emoji": "🛡️",
+      "items": [
+        {
+          "title": "피터팬의 좋은방 구하기 개인정보 유출... 일부 구매내역도",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147272",
+          "source": "보안뉴스",
+          "published": "2026-11-15T11:25:32+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "코인원, 고객 상담 수탁사 ‘메타엠’ 해킹으로 개인정보 유출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147270",
+          "source": "보안뉴스",
+          "published": "2026-11-15T10:34:03+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "인제대, 학생·교직원 개인정보 유출… 교육부 통보로 인지",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147269",
+          "source": "보안뉴스",
+          "published": "2026-11-15T10:08:26+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "한국조폐공사 모바일 상품권 ‘착’, 해킹으로 3083명 개인정보 유출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147268",
+          "source": "보안뉴스",
+          "published": "2026-11-15T09:47:22+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "메타엠 고객상담 시스템 해킹…전화번호·상담 내용 등 개인정보 유출 확인",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209525",
+          "source": "데일리시큐",
+          "published": "2026-11-15T09:22:39+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[단독] 한국발명진흥회 '아이디어로' 플랫폼 해킹…악성코드 설치 후 62MB 데이터 외부 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209524",
+          "source": "데일리시큐",
+          "published": "2026-11-15T09:06:59+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[단독] 인제대·경일대 해킹한 해커, 해킹 포럼에 “한국 대학 31곳 데이터 탈취·공개” 주장…수능 앞두고 대학 보안 비상",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209522",
+          "source": "데일리시큐",
+          "published": "2026-11-15T00:39:41+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "노란우산 홈페이지 해킹, 고객 주민번호 앞자리·주소 등 개인정보 유출 가능성",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209521",
+          "source": "데일리시큐",
+          "published": "2026-11-14T19:41:14+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "노란우산 정보 유출 정황... 주소·연락처 등",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147267",
+          "source": "보안뉴스",
+          "published": "2026-11-14T18:16:21+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "모두의 창업 또 개인정보 유출… 이번엔 참여 업체 API 뚫려",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147261",
+          "source": "보안뉴스",
+          "published": "2026-11-14T09:21:33+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "유나이티드항공, AI 에이전트의 예약·구매 차단",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147238",
+          "source": "보안뉴스",
+          "published": "2026-11-15T09:40:00+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내 보안뉴스",
+      "emoji": "🇰🇷",
+      "items": [
+        {
+          "title": "[CPS 시큐어 AX 서밋 2026] “생산은 멈추면 안 된다”…황인구 CISO, 랜섬웨어 이후 바꾼 OT 보안",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209529",
+          "source": "데일리시큐",
+          "published": "2026-11-15T11:19:24+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "몸값 500만달러 요구한 랜섬웨어 조직... 해운회사 머스크, 인수 회사 시스템 데이터 도난 인정",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147207",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-11-14T13:50:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "HTTP/2 켠 서버만 노출... 아파치 웹서버 원격 코드 실행 결함, 앤트로픽·구글이 찾아냈다",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147236",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-11-14T11:33:49+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-119618"
+          ]
+        },
+        {
+          "title": "금보원, 해킹 공격 246개 IP 주소 차단 완료... ‘유동 IP 접속 허용’ 원인 지목",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147263",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-11-14T09:59:06+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "보안 도구가 백도어 통로로... 리눅스 호스팅 서버용 ‘시피가드’ 업데이트 오염",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=146988",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-11-14T09:20:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "AI 부정행위로 세무사 수석합격... A씨 자수",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147271",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-11-15T10:57:53+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "[CPS 시큐어 AX 서밋 2026] 송재은 앤앤에스피 본부장, OT 망연계 기술 소개",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209528",
+          "source": "데일리시큐",
+          "published": "2026-11-15T10:33:51+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "[CPS 시큐어 AX 서밋 2026] 김기현 앤앤에스피 CTO “제어망 보안 경보와 통신 품질 함께 봐야”",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209527",
+          "source": "데일리시큐",
+          "published": "2026-11-15T10:22:44+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "[CPS 시큐어 AX 서밋 2026] “산업제어망 보안, 솔루션 도입 전 설비 연결 구조부터 파악해야”",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209526",
+          "source": "데일리시큐",
+          "published": "2026-11-15T10:07:03+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "전문인력 매칭 '모두의잡스’ 해킹 당해 홈페이지 변조…해커는 웹쉘 판매자",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209523",
+          "source": "데일리시큐",
+          "published": "2026-11-15T08:53:59+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "알리바바 클라우드에 띄운 AI 해킹 도구... ‘안티폭스’로 AWS 운영 비밀 정보 빼냈다",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147198",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-11-15T08:25:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "MS, 소비자용 아웃룩·팀즈 복구… 기업용 일부 복구",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147266",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-11-14T15:45:31+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "해외 주요 이슈",
+      "emoji": "🌐",
+      "items": [
+        {
+          "title": "Cursor confirms security breach led to malicious Claude Code extension",
+          "link": "https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/",
+          "source": "BleepingComputer",
+          "published": "2026-11-15T02:27:25+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "US disrupts North Korean campaign behind $400 million crypto theft",
+          "link": "https://www.bleepingcomputer.com/news/security/us-disrupts-north-korean-campaign-behind-400-million-crypto-theft/",
+          "source": "BleepingComputer",
+          "published": "2026-11-15T00:15:49+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Attackers Exploit UnrealIRCd Flaw That Enables Server-Level Command Injection",
+          "link": "https://thehackernews.com/2026/11/attackers-exploit-unrealircd-flaw-that.html",
+          "source": "The Hacker News",
+          "published": "2026-11-14T21:38:35+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    }
+  ],
+  "total": 26
+}
