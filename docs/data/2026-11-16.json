@@ -1,0 +1,258 @@
+{
+  "generated_at": "2026-11-16T12:05:13.826628+09:00",
+  "date": "2026-11-16",
+  "categories": [
+    {
+      "id": "kisa",
+      "name": "KISA 보안공지·취약점",
+      "emoji": "🚨",
+      "items": []
+    },
+    {
+      "id": "privacy",
+      "name": "개인정보보호 동향",
+      "emoji": "🛡️",
+      "items": [
+        {
+          "title": "NHN두레이 개인정보 유출 확인... API 키도 유출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147282",
+          "source": "보안뉴스",
+          "published": "2026-11-16T11:11:21+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[단독] \"웹케시 서버 해킹\"...인천대도 연구행정시스템 긴급 차단",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209540",
+          "source": "데일리시큐",
+          "published": "2026-11-16T09:14:50+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[단독] 강원대·대구한의대 산학협력단 동시 해킹…오전 6시 22분, 똑같은 침해 시각에 주목",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209539",
+          "source": "데일리시큐",
+          "published": "2026-11-16T08:37:37+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[단독] 해커, 전북교육청 해킹 자료 유출 주장…텔레그램선 “수능 응시자 정보 공개” 발언",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209538",
+          "source": "데일리시큐",
+          "published": "2026-11-15T22:49:54+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[단독] 대구한의대 연구행정시스템 해킹…개인정보 1,281건 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209537",
+          "source": "데일리시큐",
+          "published": "2026-11-15T18:42:35+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "삼성전자, 랜섬웨어 조직 ‘N0n’ 해킹 사이트에 등장…스마트TV 광고 데이터 탈취 주장...삼성 측\"해외 협력사 해킹으로 삼성과 무관\"",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209534",
+          "source": "데일리시큐",
+          "published": "2026-11-15T16:02:03+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "한국조폐공사 지역사랑상품권 '착' 해킹…이용자 3,083명 개인정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209533",
+          "source": "데일리시큐",
+          "published": "2026-11-15T13:54:14+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "코인원 고객센터 수탁사 해킹으로 개인정보 유출…주민번호·계좌번호 등 11개 항목 가능성",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209532",
+          "source": "데일리시큐",
+          "published": "2026-11-15T13:33:16+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "피터팬의 좋은방 구하기 개인정보 유출... 일부 구매내역도",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147272",
+          "source": "보안뉴스",
+          "published": "2026-11-15T11:25:32+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "코인원, 고객 상담 수탁사 ‘메타엠’ 해킹으로 개인정보 유출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147270",
+          "source": "보안뉴스",
+          "published": "2026-11-15T10:34:03+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "인제대, 학생·교직원 개인정보 유출… 교육부 통보로 인지",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147269",
+          "source": "보안뉴스",
+          "published": "2026-11-15T10:08:26+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "한국조폐공사 모바일 상품권 ‘착’, 해킹으로 3083명 개인정보 유출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147268",
+          "source": "보안뉴스",
+          "published": "2026-11-15T09:47:22+09:00",
+          "highlight": true,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내 보안뉴스",
+      "emoji": "🇰🇷",
+      "items": [
+        {
+          "title": "[이혁중 CISO 칼럼] 망분리 이후의 망분리: AI 시대 금융보안의 다음 질문",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209541",
+          "source": "데일리시큐",
+          "published": "2026-11-16T10:49:55+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "수능 나흘 전... 청와대, 국가자격시험 AI 부정행위 전수조사",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147275",
+          "source": "보안뉴스",
+          "published": "2026-11-15T21:05:38+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "“AI 사이버 위협 공동대응”... 청와대, 민·관·군 IT 자산 관리 체계 점검",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147274",
+          "source": "보안뉴스",
+          "published": "2026-11-15T16:16:11+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[CPS 시큐어 AX 서밋 2026] “생산은 멈추면 안 된다”…황인구 CISO, 랜섬웨어 이후 바꾼 OT 보안",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209529",
+          "source": "데일리시큐",
+          "published": "2026-11-15T11:19:24+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "SK쉴더스, 북한산국립공원 자연숲 복원 활동... 자생식물 800주 식재",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147289",
+          "source": "보안뉴스",
+          "published": "2026-11-16T11:44:11+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "타포 TC74, KISA·소비자원 IP 카메라 보안성 평가서 ‘양호’ 획득",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147286",
+          "source": "보안뉴스",
+          "published": "2026-11-16T11:42:36+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "국정원, 양자시대 대비 안전한 ‘암호 사용기준ㆍ지침’ 제시",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209543",
+          "source": "데일리시큐",
+          "published": "2026-11-16T11:37:44+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "[정보보안 연재소설-'로그아웃되지 않는 밤'을 마치며] ''아무 일 없음'이 당신이 해낸 일\"",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209542",
+          "source": "데일리시큐",
+          "published": "2026-11-16T11:12:29+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "국가안보실, 민·관·군 IT 자산관리 전수 점검…공개 전 취약점 정보 확보 추진",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209535",
+          "source": "데일리시큐",
+          "published": "2026-11-15T17:57:57+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "[CPS 시큐어 AX 서밋 2026] 현대차 울산 EV 공장·기아 PV5 생산라인에 국산 제어망 ‘라피넷’ 적용",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209531",
+          "source": "데일리시큐",
+          "published": "2026-11-15T13:28:43+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "[CPS 시큐어 AX 서밋 2026] KTC, 국산 산업용 이더넷 ‘라피넷’ 시험평가 체계 개발",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209530",
+          "source": "데일리시큐",
+          "published": "2026-11-15T13:20:09+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "AI 부정행위로 세무사 수석합격... A씨 자수",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147271",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-11-15T10:57:53+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "해외 주요 이슈",
+      "emoji": "🌐",
+      "items": [
+        {
+          "title": "FBI warns ARTEX AI hacking tool is powering global cyberattacks",
+          "link": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/",
+          "source": "BleepingComputer",
+          "published": "2026-11-16T03:29:53+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "TSMC employee data breach linked to cloud provider",
+          "link": "https://www.bleepingcomputer.com/news/security/tsmc-employee-data-breach-linked-to-cloud-provider/",
+          "source": "BleepingComputer",
+          "published": "2026-11-16T00:23:48+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Cursor Says Stolen Fireworks AI Key Led to Trojanized Claude Code Extension Incident",
+          "link": "https://thehackernews.com/2026/11/stolen-fireworks-ai-key-led-to-cursor.html",
+          "source": "The Hacker News",
+          "published": "2026-11-15T17:22:04+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Italy Fines Meta €805 Million Over Facebook's Android Gallery Access Without Explicit Consent",
+          "link": "https://thehackernews.com/2026/11/italy-fines-meta-805-million-over.html",
+          "source": "The Hacker News",
+          "published": "2026-11-15T20:27:31+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    }
+  ],
+  "total": 28
+}

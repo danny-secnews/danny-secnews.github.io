@@ -1,7 +1,16 @@
 {
  "version": 1,
- "latest": "2026-11-15",
+ "latest": "2026-11-16",
  "items": [
+  {
+   "cat": "daily",
+   "date": "2026-11-16",
+   "title": "2026년 11월 16일 (월)",
+   "url": "daily/2026-11-16.html",
+   "headline": "NHN두레이 개인정보 유출 확인... API 키도 유출",
+   "total": 28,
+   "major": 19
+  },
   {
    "cat": "daily",
    "date": "2026-11-15",
