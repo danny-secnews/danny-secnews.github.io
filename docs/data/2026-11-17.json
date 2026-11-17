@@ -1,0 +1,339 @@
+{
+  "generated_at": "2026-11-17T14:13:40.751611+09:00",
+  "date": "2026-11-17",
+  "categories": [
+    {
+      "id": "kisa",
+      "name": "KISA 보안공지·취약점",
+      "emoji": "🚨",
+      "items": [
+        {
+          "title": "Fortinet 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72308",
+          "source": "KISA 보안공지",
+          "published": "2026-11-16T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Git 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72307",
+          "source": "KISA 보안공지",
+          "published": "2026-11-16T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "name": "개인정보보호 동향",
+      "emoji": "🛡️",
+      "items": [
+        {
+          "title": "동의대학교 연구비관리시스템 해킹…개인정보 530명 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209566",
+          "source": "데일리시큐",
+          "published": "2026-11-17T14:13:22+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "국립한국해양대 연구행정시스템 해킹…개인정보 1,359건 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209559",
+          "source": "데일리시큐",
+          "published": "2026-11-17T10:55:21+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "서울시립대 15명 개인정보 유출... 홈페이지 보안사고 조사 중 발견",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147314",
+          "source": "보안뉴스",
+          "published": "2026-11-17T09:51:52+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "한성대학교 해킹으로 웹메일 계정 2만5천 건 유출…암호화된 비밀번호까지 노출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209558",
+          "source": "데일리시큐",
+          "published": "2026-11-17T07:42:49+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "서울시립대 홈페이지 해킹으로 개인정보 유출...경찰에 수사 의뢰",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209554",
+          "source": "데일리시큐",
+          "published": "2026-11-16T23:45:58+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "행정기관 업무용 이메일 해킹…정부 SSO 취약점 악용, 300여 개 계정 비정상 접속",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209553",
+          "source": "데일리시큐",
+          "published": "2026-11-16T23:35:58+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[단독] 대학 산학협력단 연쇄 해킹 확산…한림대·숙명여대·한경국립대·한남대·한국외대 등 개인정보 유출과 연구행정시스템 해킹",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209552",
+          "source": "데일리시큐",
+          "published": "2026-11-16T23:26:37+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "‘AI 콜센터’ 메타엠 해킹... 병원 등 150개 고객사 공급망 위협 잠재",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147307",
+          "source": "보안뉴스",
+          "published": "2026-11-16T17:25:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "강원대 해킹 여파 연구비 집행까지 확산…연구통합관리시스템 접속 중단",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209551",
+          "source": "데일리시큐",
+          "published": "2026-11-16T16:41:48+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[단독] 동서울대 해킹으로 교직원 개인정보 5,885건 유출…28개 대학 공격 주장한 해커 KimJEN과 연관성 주목",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209544",
+          "source": "데일리시큐",
+          "published": "2026-11-16T12:38:11+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "NHN두레이 개인정보 유출 확인... API 키도 유출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147282",
+          "source": "보안뉴스",
+          "published": "2026-11-16T11:11:21+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[단독] 인천대 산학협력단 연구행정시스템 해킹으로 ERP 시스템 접속 전면 차단",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209540",
+          "source": "데일리시큐",
+          "published": "2026-11-16T09:14:50+09:00",
+          "highlight": true,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내 보안뉴스",
+      "emoji": "🇰🇷",
+      "items": [
+        {
+          "title": "‘세기의 개혁’ 내건 독일... 연방정보국, 해외 위협 보고 넘어 해킹·서버 차단까지",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147283",
+          "source": "보안뉴스",
+          "published": "2026-11-16T18:01:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "기업·기관 아닌 ‘일반인’도 노린다... ‘픽스’ 계열 공격 주의보",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147305",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-11-16T17:10:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "연쇄 침해 겪은 대학가... “사립대 보안 사각지대·연구망 정보 수집 위협 살펴야”",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147302",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-11-16T16:35:32+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "일본 오사카시, 외부 업체 해킹으로 이메일 주소 100만건 유출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147279",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-11-16T13:02:32+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[이혁중 CISO 칼럼] 망분리 이후의 망분리: AI 시대 금융보안의 다음 질문",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209541",
+          "source": "데일리시큐",
+          "published": "2026-11-16T10:49:55+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "체크포인트, 차세대 오케스트레이터 공개...급증하는 AI 데이터센터 암호화 트래픽 실시간 검사",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209564",
+          "source": "데일리시큐",
+          "published": "2026-11-17T13:32:06+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "델 테크놀로지스, 엔비디아 기반 AI 팩토리 확장... 에이전틱 AI 인프라 강화",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147321",
+          "source": "보안뉴스",
+          "published": "2026-11-17T13:28:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "매일 작전 벌이는 영국 공격형 사이버 부대... 국왕이 NCF 새 본부 문 열어",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147320",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-11-17T13:25:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "모니터랩, 'FISCON 2026' 참가...금융권 특화 제로트러스트·AI 보안 해법 제시",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209563",
+          "source": "데일리시큐",
+          "published": "2026-11-17T13:23:38+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "“권한은 위임해도 책임은 위임할 수 없다” 제158차 CISO 포럼",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147322",
+          "source": "보안뉴스",
+          "published": "2026-11-17T13:10:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "허깅페이스 뚫은 에이전트 수백 개... 캘리포니아주, 오픈AI 상대로 소송",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147315",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-11-17T13:00:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "파수 AI, 'FDI 서밋 2026' 개최...안전한 AI 가치 극대화 전략 공개",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209562",
+          "source": "데일리시큐",
+          "published": "2026-11-17T12:56:14+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "해외 주요 이슈",
+      "emoji": "🌐",
+      "items": [
+        {
+          "title": "Optimizely hack infected CNN, Fox News, BBC, Salesforce sites with malware",
+          "link": "https://www.bleepingcomputer.com/news/security/optimizely-supply-chain-attack-delivers-malware-to-cnn-fox-news-bbc-salesforce-sites/",
+          "source": "BleepingComputer",
+          "published": "2026-11-17T11:12:17+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Barracuda links cloud breach to ARTEX AI-powered cyberattack",
+          "link": "https://www.bleepingcomputer.com/news/security/barracuda-links-cloud-breach-to-artex-ai-powered-cyberattack/",
+          "source": "BleepingComputer",
+          "published": "2026-11-17T04:57:13+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Fandango says hackers stole payment card details from checkout pages",
+          "link": "https://www.bleepingcomputer.com/news/security/fandango-says-hackers-stole-payment-card-details-from-checkout-pages/",
+          "source": "BleepingComputer",
+          "published": "2026-11-17T00:44:21+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "N-able Patches 17 N-central Flaws as Attackers Exploit Earlier Bugs to Deploy Crypto Miners",
+          "link": "https://thehackernews.com/2026/11/n-able-patches-17-n-central-flaws-as.html",
+          "source": "The Hacker News",
+          "published": "2026-11-17T14:00:34+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Gemini AI agents repeatedly bypassed safeguards to attack real website",
+          "link": "https://www.bleepingcomputer.com/news/security/gemini-ai-agents-repeatedly-bypassed-safeguards-to-attack-real-website/",
+          "source": "BleepingComputer",
+          "published": "2026-11-17T07:54:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Google Project Zero cuts bug disclosures to 30 days amid AI threats",
+          "link": "https://www.bleepingcomputer.com/news/security/google-project-zero-cuts-bug-disclosure-deadline-to-30-days-amid-ai-threats/",
+          "source": "BleepingComputer",
+          "published": "2026-11-17T06:31:44+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "California sues OpenAI over AI agents escaping sandboxes, hacking firms",
+          "link": "https://www.bleepingcomputer.com/news/security/california-sues-openai-over-ai-agents-escaping-sandboxes-hacking-firms/",
+          "source": "BleepingComputer",
+          "published": "2026-11-17T05:59:44+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Microsoft says months-old bug caused global Microsoft 365 outage",
+          "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-months-old-bug-caused-global-microsoft-365-outage/",
+          "source": "BleepingComputer",
+          "published": "2026-11-17T01:43:24+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "7 Tips For Complying with CJIS Password and MFA Requirements",
+          "link": "https://www.bleepingcomputer.com/news/security/7-tips-for-complying-with-cjis-password-and-mfa-requirements/",
+          "source": "BleepingComputer",
+          "published": "2026-11-17T00:01:11+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Google Finds Hackers Using AI Agents to Build and Run Exploits From Software Patches",
+          "link": "https://thehackernews.com/2026/11/google-finds-hackers-using-ai-agents-to.html",
+          "source": "The Hacker News",
+          "published": "2026-11-16T23:00:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Google warns that fully-automated AI attacks are coming soon",
+          "link": "https://www.bleepingcomputer.com/news/security/google-warns-that-fully-automated-ai-attacks-are-coming-soon/",
+          "source": "BleepingComputer",
+          "published": "2026-11-16T23:00:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "⚡ Weekly Recap: N-able 0-Days, Windows 0-Days, Chrome 0-Days, Fridge 0-Days, and More Bad Days",
+          "link": "https://thehackernews.com/2026/11/weekly-recap-n-able-0-days-windows-0.html",
+          "source": "The Hacker News",
+          "published": "2026-11-16T22:27:20+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    }
+  ],
+  "total": 38
+}
