@@ -1,0 +1,379 @@
+{
+  "generated_at": "2026-11-18T13:42:19.055316+09:00",
+  "date": "2026-11-18",
+  "categories": [
+    {
+      "id": "kisa",
+      "name": "KISA 보안공지·취약점",
+      "emoji": "🚨",
+      "items": [
+        {
+          "title": "Oracle 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72313",
+          "source": "KISA 보안공지",
+          "published": "2026-11-18T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Citrix 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72312",
+          "source": "KISA 보안공지",
+          "published": "2026-11-17T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Check Point 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72311",
+          "source": "KISA 보안공지",
+          "published": "2026-11-17T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "PostgreSQL 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72310",
+          "source": "KISA 보안공지",
+          "published": "2026-11-17T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "MongoDB 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72309",
+          "source": "KISA 보안공지",
+          "published": "2026-11-17T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "name": "개인정보보호 동향",
+      "emoji": "🛡️",
+      "items": [
+        {
+          "title": "전북교육청 통학차량 관리시스템 해킹…학생·학부모 개인정보 유출 확인",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209579",
+          "source": "데일리시큐",
+          "published": "2026-11-18T00:07:19+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "영남대학교 도서관·취업 홈페이지 해킹…학생 개인정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209577",
+          "source": "데일리시큐",
+          "published": "2026-11-17T22:19:07+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "씨라이프 부산 아쿠아리움 고객정보 유출…예약시스템 운영사 해킹",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209575",
+          "source": "데일리시큐",
+          "published": "2026-11-17T17:02:41+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "레고랜드·씨라이프 부산 개인정보 유출 가능성... 입장객 예약 시스템 ‘액세소’ 해킹",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147332",
+          "source": "보안뉴스",
+          "published": "2026-11-17T15:55:13+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "메타엠 해킹에 ‘메가커피’ 고객 정보도 털려... 휴대전화번호 30건 유출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147329",
+          "source": "보안뉴스",
+          "published": "2026-11-17T15:12:13+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "메가MGC커피 고객센터 해킹…휴대전화번호 30건 유출, 추가 개인정보 유출 가능성 조사",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209570",
+          "source": "데일리시큐",
+          "published": "2026-11-17T14:53:37+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "체크멀, '2026 병원의료정보보호 컨퍼런스' 참가...의료기관 랜섬웨어 대응 솔루션 공개",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209569",
+          "source": "데일리시큐",
+          "published": "2026-11-17T14:38:47+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "레고랜드 코리아 고객정보 유출…예약시스템 운영사 해킹으로 연간이용권 정보 노출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209568",
+          "source": "데일리시큐",
+          "published": "2026-11-17T14:29:04+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "동의대학교 연구비관리시스템 해킹…개인정보 530명 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209566",
+          "source": "데일리시큐",
+          "published": "2026-11-17T14:13:22+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "국립한국해양대 연구행정시스템 해킹…개인정보 1,359건 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209559",
+          "source": "데일리시큐",
+          "published": "2026-11-17T10:55:21+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "서울시립대 15명 개인정보 유출... 홈페이지 보안사고 조사 중 발견",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147314",
+          "source": "보안뉴스",
+          "published": "2026-11-17T09:51:52+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "한성대학교 해킹으로 웹메일 계정 2만5천 건 유출…암호화된 비밀번호까지 노출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209558",
+          "source": "데일리시큐",
+          "published": "2026-11-17T07:42:49+09:00",
+          "highlight": true,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내 보안뉴스",
+      "emoji": "🇰🇷",
+      "items": [
+        {
+          "title": "정부, Java4Shell 긴급 대응…민·관·군 점검하고 기업에 보안 업데이트 권고",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209588",
+          "source": "데일리시큐",
+          "published": "2026-11-18T13:03:27+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-114938"
+          ]
+        },
+        {
+          "title": "[자바 취약점 비상] 중앙부처 시스템 89%가 쓰는데… ‘자바’ 긴급 보안 패치 배포에 공공·민간 점검 비상",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147347",
+          "source": "보안뉴스",
+          "published": "2026-11-18T11:08:00+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-114938"
+          ]
+        },
+        {
+          "title": "[카드뉴스] 시험장 뚫은 초소형 카메라 'AI 커닝' 실태....청와대·민관군 'AI 위협' 총력전",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147346",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-11-18T10:32:02+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[자바 취약점 비상] “인터넷 공개 서비스부터!”... 과기정통부, 자바 취약점 긴급점검 권고",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147343",
+          "source": "보안뉴스",
+          "published": "2026-11-18T09:59:51+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "라쿠텐증권 테스트 환경 해킹…최대 447만 계좌 상세정보 유출 우려",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209583",
+          "source": "데일리시큐",
+          "published": "2026-11-18T09:27:01+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[긴급] KISA, Java4Shell 업데이트 권고…티오리 임시 완화 도구·안랩 패치 지침 공개",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209582",
+          "source": "데일리시큐",
+          "published": "2026-11-18T08:12:41+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-114938"
+          ]
+        },
+        {
+          "title": "[자바 취약점 비상] 오라클, ‘자바4셸’ 등 RCE 취약점 11건 긴급 패치... “즉시 업데이트 필수”",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147336",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-11-18T08:08:26+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-114938"
+          ]
+        },
+        {
+          "title": "[긴급] PHP 이어 자바도 원격 해킹 위험…기업 서버, 실행환경까지 점검해야",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209581",
+          "source": "데일리시큐",
+          "published": "2026-11-18T07:55:38+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[긴급] 자바 ‘Java4Shell’ 취약점 공개…국내 기업, 외부 서비스·내장 자바 긴급 점검해야",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209580",
+          "source": "데일리시큐",
+          "published": "2026-11-18T07:22:43+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-114938"
+          ]
+        },
+        {
+          "title": "프로젝트 끝나고 안 지운 키... 바라쿠다 클라우드, AI 해킹 도구에 44시간 뚫려",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147316",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-11-17T19:45:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "28개 대학 연쇄해킹 충격... 아르텍스 활용해 ‘rERP’ 집중 타격했다",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147326",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-11-17T16:24:26+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "그룹웨어 ‘다우오피스’ PC 메신저 업데이트 보안 사고... 계정 정보 유출 가능성↑",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147323",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-11-17T14:51:35+09:00",
+          "highlight": true,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "해외 주요 이슈",
+      "emoji": "🌐",
+      "items": [
+        {
+          "title": "Japan takes Fugaku supercomputer offlline after cyberattack",
+          "link": "https://www.bleepingcomputer.com/news/security/japan-takes-fugaku-supercomputer-offlline-after-cyberattack/",
+          "source": "BleepingComputer",
+          "published": "2026-11-18T05:51:21+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Oracle to Patch 11 Java Flaws Today as Critical OpenJDK RCE (CVE-2026-114938) Report Emerges",
+          "link": "https://thehackernews.com/2026/11/oracle-to-patch-11-java-flaws-today-as.html",
+          "source": "The Hacker News",
+          "published": "2026-11-18T00:17:36+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-114938"
+          ]
+        },
+        {
+          "title": "Hackers Found a Way Around GitHub SHA Pinning. This Webinar Explains How to Close the Gap",
+          "link": "https://thehackernews.com/2026/11/hackers-found-way-around-github-sha.html",
+          "source": "The Hacker News",
+          "published": "2026-11-17T21:25:06+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Critical Java Vulnerability Requires Immediate Patching",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching",
+          "source": "CISA Advisories",
+          "published": "2026-11-17T21:00:00+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-114938"
+          ]
+        },
+        {
+          "title": "Siemens Industrial Software Products",
+          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-04",
+          "source": "CISA Advisories",
+          "published": "2026-11-17T21:00:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Siemens Industrial Automation Software Products",
+          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03",
+          "source": "CISA Advisories",
+          "published": "2026-11-17T21:00:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/11/17/cisa-adds-one-known-exploited-vulnerability-catalog",
+          "source": "CISA Advisories",
+          "published": "2026-11-17T21:00:00+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-115731"
+          ]
+        },
+        {
+          "title": "Uber notifies drivers of data breach affecting nearly 150,000 people",
+          "link": "https://www.bleepingcomputer.com/news/security/uber-notifies-drivers-of-data-breach-affecting-nearly-150-000-people/",
+          "source": "BleepingComputer",
+          "published": "2026-11-17T17:35:42+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Ransomware affiliate suspect extradited to US, faces 27 years in prison",
+          "link": "https://www.bleepingcomputer.com/news/security/alleged-inc-lynx-ransomware-affiliate-extradited-to-us-faces-27-years-in-prison/",
+          "source": "BleepingComputer",
+          "published": "2026-11-17T16:25:44+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Optimizely hack infected CNN, Fox News, BBC, Salesforce sites with malware",
+          "link": "https://www.bleepingcomputer.com/news/security/optimizely-supply-chain-attack-delivers-malware-to-cnn-fox-news-bbc-salesforce-sites/",
+          "source": "BleepingComputer",
+          "published": "2026-11-17T11:12:17+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Critical Java4Shell flaw allows RCE attacks on major Java applications",
+          "link": "https://www.bleepingcomputer.com/news/security/critical-java4shell-flaw-allows-rce-attacks-on-major-java-applications/",
+          "source": "BleepingComputer",
+          "published": "2026-11-18T08:04:21+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Cloud keys leaked in Docker Hub images are stolen within seconds",
+          "link": "https://www.bleepingcomputer.com/news/security/cloud-keys-leaked-in-docker-hub-images-are-stolen-within-seconds/",
+          "source": "BleepingComputer",
+          "published": "2026-11-18T06:27:17+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    }
+  ],
+  "total": 41
+}
