@@ -1,0 +1,353 @@
+{
+  "generated_at": "2026-11-19T13:29:09.950554+09:00",
+  "date": "2026-11-19",
+  "categories": [
+    {
+      "id": "kisa",
+      "name": "KISA 보안공지·취약점",
+      "emoji": "🚨",
+      "items": [
+        {
+          "title": "NGINX 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72314",
+          "source": "KISA 보안공지",
+          "published": "2026-11-19T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Oracle 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72313",
+          "source": "KISA 보안공지",
+          "published": "2026-11-18T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "name": "개인정보보호 동향",
+      "emoji": "🛡️",
+      "items": [
+        {
+          "title": "[더존비즈온 사태] 11월19일 현황... 한국전자인증 등 4곳 추가 발견",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147382",
+          "source": "보안뉴스",
+          "published": "2026-11-19T10:27:40+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "개인정보위, Java 보안 취약점 관련 개인정보 대량 유출 예방조치 당부 N",
+          "link": "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12660",
+          "source": "개인정보보호위원회 보도자료",
+          "published": "2026-11-18T23:59:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "전주대 해킹으로 개인정보 약 18만 건 유출…주민등록번호 포함 2만5천 건",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209608",
+          "source": "데일리시큐",
+          "published": "2026-11-18T23:09:56+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "CJ대한통운 ‘오네’ 챗봇 서비스 해킹 의심... 개인정보 유출 가능성",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147359",
+          "source": "보안뉴스",
+          "published": "2026-11-18T16:34:05+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "‘해킹 포비아’ 국민 10명 중 6명 “개인정보 유출 두렵다”",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147358",
+          "source": "보안뉴스 공공·정책",
+          "published": "2026-11-18T16:15:48+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "KISA 대민 웹 서비스 4곳 일주일째 접속 중단",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147357",
+          "source": "보안뉴스",
+          "published": "2026-11-18T15:47:38+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "미래에셋생명 개인정보 유출 규모 1만418명... 금융당국 신고",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147356",
+          "source": "보안뉴스",
+          "published": "2026-11-18T15:37:34+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "노란우산 개인정보 유출 규모 특정... 20만명 넘었다",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147355",
+          "source": "보안뉴스",
+          "published": "2026-11-18T14:56:42+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "미국 치과 그룹 액세스덴털, 환자 34만명 사회보장번호·진료 정보 유출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147337",
+          "source": "보안뉴스",
+          "published": "2026-11-18T14:00:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "개인정보위, 일본과 데이터 이전·AI 프라이버시 ‘맞손’",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147384",
+          "source": "보안뉴스 공공·정책",
+          "published": "2026-11-19T11:15:39+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "거부 요청 처리 안했더니... 렌터카 허츠, 캘리포니아서 개인정보 벌금 155만달러",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147339",
+          "source": "보안뉴스",
+          "published": "2026-11-18T18:30:00+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내 보안뉴스",
+      "emoji": "🇰🇷",
+      "items": [
+        {
+          "title": "'PHP2Shell' 등 고위험 취약점 선제 대응...GS네오텍 '시큐리티 렌즈' 활용",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209617",
+          "source": "데일리시큐",
+          "published": "2026-11-19T13:22:47+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-109618"
+          ]
+        },
+        {
+          "title": "쿤텍, 자체 AI 보안 연구 인프라 구축...엔비디아 'DGX B300' 도입",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209615",
+          "source": "데일리시큐",
+          "published": "2026-11-19T12:46:05+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "포티게이트 계정 500여건 쥔 해커, 접속권 팔고 악성코드 갖춰",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147377",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-11-19T12:25:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "엔키화이트햇, 자바 원격 해킹 취약점 ‘Java4Shell’ 내부 점검 도구 배포",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209610",
+          "source": "데일리시큐",
+          "published": "2026-11-19T11:16:44+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-114938"
+          ]
+        },
+        {
+          "title": "쿤텍, 엔비디아 ‘DGX B300’ 도입... AI 보안 고도화 자체 인프라 구축",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147383",
+          "source": "보안뉴스",
+          "published": "2026-11-19T11:13:41+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "엔키화이트햇 “웹 넘어 실행환경 점검 필수”... ‘자바4셸’ 내부 점검 스크립트·분석 보고서 배포",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147372",
+          "source": "보안뉴스",
+          "published": "2026-11-19T10:17:39+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-114938"
+          ]
+        },
+        {
+          "title": "패치 엿새 만에 악용 경보... 싱가포르, 아파치 웹서버 HTTP/2 결함 즉시 업데이트 권고",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147370",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-11-19T09:35:00+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-119618"
+          ]
+        },
+        {
+          "title": "[긴급] “로그인 없이 서버에서 코드 실행”…티오리·Xint, 엔진엑스 취약점 5건 공개",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209609",
+          "source": "데일리시큐",
+          "published": "2026-11-19T01:50:09+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "동곡기정, AI 안경 이용한 시험 부정행위 차단 위해 금속탐지 장비 도입",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147362",
+          "source": "보안뉴스",
+          "published": "2026-11-18T19:00:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "펜타시큐리티, '자바포셸(Java4Shell)' 취약점 방어 지원...웹방화벽 탐지 규칙 제공",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209604",
+          "source": "데일리시큐",
+          "published": "2026-11-18T17:32:23+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-114938"
+          ]
+        },
+        {
+          "title": "이스트시큐리티, Java 고위험 취약점 점검 스캐너 긴급 배포",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209602",
+          "source": "데일리시큐",
+          "published": "2026-11-18T16:18:02+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-114938"
+          ]
+        },
+        {
+          "title": "[자바 취약점 비상] “패치 나와도 어디 깔렸는지 모른다”… 자바4셸’이 드러낸 오픈소스 공급망 사각지대",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147350",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-11-18T15:58:29+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-114938"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "해외 주요 이슈",
+      "emoji": "🌐",
+      "items": [
+        {
+          "title": "Ukraine, FBI arrest ransomware gang members tied to $40M in ransoms",
+          "link": "https://www.bleepingcomputer.com/news/security/ukraine-fbi-arrest-ransomware-gang-members-tied-to-40m-in-ransoms/",
+          "source": "BleepingComputer",
+          "published": "2026-11-19T08:08:33+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Data breach impacts 40 Irish credit unions in reported IT provider hack",
+          "link": "https://www.bleepingcomputer.com/news/security/data-breach-impacts-40-irish-credit-unions-in-reported-it-provider-hack/",
+          "source": "BleepingComputer",
+          "published": "2026-11-19T04:39:33+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "10-Year-Old NGINX HTTP/2 Flaw Lets Unauthenticated Attackers Execute Code on Servers",
+          "link": "https://thehackernews.com/2026/11/10-year-old-nginx-http2-flaw-lets.html",
+          "source": "The Hacker News",
+          "published": "2026-11-19T03:31:17+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-123007"
+          ]
+        },
+        {
+          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/11/18/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "source": "CISA Advisories",
+          "published": "2026-11-18T21:00:00+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2024-10441"
+          ]
+        },
+        {
+          "title": "Java4Shell Flaw (CVE-2026-114938) Enables Pre-Auth RCE in Jira, Jenkins, Keycloak and More",
+          "link": "https://thehackernews.com/2026/11/java4shell-cve-2026-114938-enables-pre.html",
+          "source": "The Hacker News",
+          "published": "2026-11-18T20:55:49+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-114938"
+          ]
+        },
+        {
+          "title": "CISA Urges Immediate Patching of Java4Shell Flaw That Could Allow Remote Code Execution",
+          "link": "https://thehackernews.com/2026/11/cisa-urges-immediate-patching-of.html",
+          "source": "The Hacker News",
+          "published": "2026-11-18T17:24:23+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-114938"
+          ]
+        },
+        {
+          "title": "Russian COLD RELIC Hackers Use Stolen Google Workspace Data to Breach Second U.S. Organization",
+          "link": "https://thehackernews.com/2026/11/russian-cold-relic-hackers-use-stolen.html",
+          "source": "The Hacker News",
+          "published": "2026-11-18T14:58:04+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Coinbase blocks $4.7 million in transfers to Elon Musk deepfake scam",
+          "link": "https://www.bleepingcomputer.com/news/security/coinbase-blocks-47-million-in-transfers-to-elon-musk-deepfake-scam/",
+          "source": "BleepingComputer",
+          "published": "2026-11-19T05:49:32+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "F5 Warns 6 Critical BIG-IP Flaws Can Crash Traffic in Specific Setups, May Allow RCE",
+          "link": "https://thehackernews.com/2026/11/f5-warns-6-critical-big-ip-flaws-can.html",
+          "source": "The Hacker News",
+          "published": "2026-11-19T03:15:39+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required",
+          "link": "https://thehackernews.com/2026/11/critical-apache-roller-rce-flaw-under.html",
+          "source": "The Hacker News",
+          "published": "2026-11-19T02:10:45+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Microsoft’s Agent Framework PyPI package compromised to steal credentials",
+          "link": "https://www.bleepingcomputer.com/news/security/microsofts-agent-framework-pypi-package-compromised-to-steal-credentials/",
+          "source": "BleepingComputer",
+          "published": "2026-11-19T01:58:42+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "From Deepfakes to Helpdesk Impersonation: Why Stronger Verification Matters",
+          "link": "https://www.bleepingcomputer.com/news/security/from-deepfakes-to-helpdesk-impersonation-why-stronger-verification-matters/",
+          "source": "BleepingComputer",
+          "published": "2026-11-19T00:00:10+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    }
+  ],
+  "total": 37
+}
