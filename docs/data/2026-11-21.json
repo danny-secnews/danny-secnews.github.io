@@ -1,0 +1,333 @@
+{
+  "generated_at": "2026-11-21T13:15:21.377851+09:00",
+  "date": "2026-11-21",
+  "categories": [
+    {
+      "id": "kisa",
+      "name": "KISA 보안공지·취약점",
+      "emoji": "🚨",
+      "items": [
+        {
+          "title": "Akira 랜섬웨어 분석 보고서",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000127&searchWrd=&menuNo=205021&pageIndex=1&categoryCode=&nttId=72320",
+          "source": "KISA 보고서·가이드",
+          "published": "2026-11-20T23:59:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "VMware 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72319",
+          "source": "KISA 보안공지",
+          "published": "2026-11-20T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "name": "개인정보보호 동향",
+      "emoji": "🛡️",
+      "items": [
+        {
+          "title": "컬리 해킹으로 1만701명 개인정보 유출…일부 주민등록번호·계좌번호까지 탈취",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209644",
+          "source": "데일리시큐",
+          "published": "2026-11-21T06:35:43+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "컬리 개인정보 유출 사고, 큐레이터 1만699명·일반 고객 2명 피해",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147426",
+          "source": "보안뉴스",
+          "published": "2026-11-20T20:26:35+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[단독] 에이엠씨손해보험중개 보험금 청구 앱 해킹…주민번호·병명·치료정보 등 개인정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209643",
+          "source": "데일리시큐",
+          "published": "2026-11-20T19:12:19+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[단독] 다크웹에 ‘한전 개인정보·입찰자료 확보’ 주장…전자조달시스템 SRM 관련 가능성 조사 필요",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209634",
+          "source": "데일리시큐",
+          "published": "2026-11-20T12:02:32+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "포항공대, 개인정보 유출... 대학 통합 계정·대학 소속 정보 등 2만여건 유출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147412",
+          "source": "보안뉴스",
+          "published": "2026-11-20T10:50:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "보이스루 ‘자메이크’, 비인가 접근으로 일부 회원정보 유출… 경로 차단·개별 통지",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147390",
+          "source": "보안뉴스",
+          "published": "2026-11-20T09:54:22+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "전북교총 “학생 주소·통학버스 노선까지 유출…전북교육청, 학생 안전대책 마련해야”",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209633",
+          "source": "데일리시큐",
+          "published": "2026-11-20T09:33:07+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "정부기관 개인정보 유출, 감독 소홀한 기관장도 문책…최소 징계 ‘감봉’ 추진",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209632",
+          "source": "데일리시큐",
+          "published": "2026-11-20T09:26:27+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "저축은행 직원 개인정보 유출…KG에듀원 교육관리 사이트 해킹",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209631",
+          "source": "데일리시큐",
+          "published": "2026-11-20T08:31:23+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "아일리스프런티어, 개인정보·생성형 AI 보안 제품 ‘다빈치 시큐어가드’ 실증 착수",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147413",
+          "source": "보안뉴스",
+          "published": "2026-11-20T10:53:32+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내 보안뉴스",
+      "emoji": "🇰🇷",
+      "items": [
+        {
+          "title": "[단독] 랜섬웨어 조직 에베레스트, 에이비엘바이오 해킹 주장…실제 유출 여부 조사해야",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209646",
+          "source": "데일리시큐",
+          "published": "2026-11-21T11:52:56+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "LIG아큐버 해외 브랜드 ‘Accuver’, 랜섬웨어 조직 에베레스트 해킹 당한 기업 명단에 등장",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209645",
+          "source": "데일리시큐",
+          "published": "2026-11-21T10:43:51+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "F5 BIG-IP, 인증 없는 원격 코드 실행 위험…APM·트래픽 처리 설정 점검 필요",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209642",
+          "source": "데일리시큐",
+          "published": "2026-11-20T18:16:43+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-1236"
+          ]
+        },
+        {
+          "title": "EU 집행위, AI 도구 악용한 사이버 공격 확인…일부 앱 중단 후 복구",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209641",
+          "source": "데일리시큐",
+          "published": "2026-11-20T18:09:18+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "SBC 메디컬 그룹, 일본 시스템 사이버 침해로 고객·직원 정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209639",
+          "source": "데일리시큐",
+          "published": "2026-11-20T17:34:19+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "조달청·한국정책학회, AI 시대 공공조달 미래전략 세미나 공동 개최",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147410",
+          "source": "보안뉴스",
+          "published": "2026-11-20T15:30:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[카드뉴스] 카드번호는 빠졌다지만… 내 실제 항공편 꿰뚫는 '정밀 스미싱' 주의보",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147414",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-11-20T11:50:32+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "가상화 관리 콘솔 v센터에 최고 등급 인증 우회 결함... 브로드컴, 긴급 업데이트 권고",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147404",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-11-20T11:25:00+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-123890"
+          ]
+        },
+        {
+          "title": "PHP, 세션 처리 취약점 3건 수정…특정 환경서 서버 코드 실행 위험",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209640",
+          "source": "데일리시큐",
+          "published": "2026-11-20T18:03:43+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "급여·휴가 시스템 열흘 넘게 차질... EU 집행위원회, AI 해킹 도구 ‘아르텍스’ 공격 인정",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147398",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-11-20T17:00:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "공짜 게임 주겠다더니 구글 비밀번호 요구... ‘GTA 6’ 열기 파고든 사기 기승",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147400",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-11-20T16:00:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "[2026 PC 보안 솔루션 리포트] ‘에이전트 다이어트’ 나선 PC 보안, 덜어낼 것과 남길 것",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147391",
+          "source": "보안뉴스",
+          "published": "2026-11-20T15:30:00+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "해외 주요 이슈",
+      "emoji": "🌐",
+      "items": [
+        {
+          "title": "Bell Canada says 'agentic' hacker stole enterprise customer data",
+          "link": "https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/",
+          "source": "BleepingComputer",
+          "published": "2026-11-21T03:51:43+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "WhatsApp Patches 3 Security Flaws, Including Android Bug Suspected of Use in Scams",
+          "link": "https://thehackernews.com/2026/11/whatsapp-patches-3-security-flaws.html",
+          "source": "The Hacker News",
+          "published": "2026-11-21T02:57:20+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-23871"
+          ]
+        },
+        {
+          "title": "Hackers use autonomous AI tool Cairn to find zero-day, take over server",
+          "link": "https://www.bleepingcomputer.com/news/security/hackers-use-autonomous-ai-tool-cairn-to-find-zero-day-take-over-server/",
+          "source": "BleepingComputer",
+          "published": "2026-11-21T02:30:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Vendor data breach exposes Chase, Visa, Mastercard customer info",
+          "link": "https://www.bleepingcomputer.com/news/security/vendor-data-breach-exposes-chase-visa-mastercard-customer-info/",
+          "source": "BleepingComputer",
+          "published": "2026-11-21T00:58:06+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "N-able says recent security breach led to major service outage",
+          "link": "https://www.bleepingcomputer.com/news/microsoft/n-able-says-recent-security-breach-led-to-major-service-outage/",
+          "source": "BleepingComputer",
+          "published": "2026-11-20T22:18:36+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Linux KVM Flaw CVE-2026-99312 Lets Guest VMs Access Host Memory on AMD Hosts",
+          "link": "https://thehackernews.com/2026/11/new-linux-kvm-flaw-cve-2026-99312-lets.html",
+          "source": "The Hacker News",
+          "published": "2026-11-20T21:20:00+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-99312"
+          ]
+        },
+        {
+          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "source": "CISA Advisories",
+          "published": "2026-11-20T21:00:00+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2025-42884"
+          ]
+        },
+        {
+          "title": "Hackers Exploit Critical Cisco Expressway Flaw, Breach Four Devices and Reach Internal Network",
+          "link": "https://thehackernews.com/2026/11/hackers-exploit-critical-cisco.html",
+          "source": "The Hacker News",
+          "published": "2026-11-20T19:32:50+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "China-Linked Hackers Exploit Critical VMware vCenter Zero-Day to Gain Admin Access and Steal Data",
+          "link": "https://thehackernews.com/2026/11/china-linked-hackers-exploit-critical.html",
+          "source": "The Hacker News",
+          "published": "2026-11-20T18:38:15+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "New Unpatched Windows 0-Day FastUnlock Lets Someone Holding a Locked PC Run Programs on It",
+          "link": "https://thehackernews.com/2026/11/new-unpatched-windows-0-day-fastunlock.html",
+          "source": "The Hacker News",
+          "published": "2026-11-20T14:30:01+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "VMware patches vCenter zero-day exploited in attacks since September",
+          "link": "https://www.bleepingcomputer.com/news/security/vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september/",
+          "source": "BleepingComputer",
+          "published": "2026-11-20T09:26:25+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Bazuka Android Malware Uses Fake Screen Overlays to Hide Credential Theft and Device Control",
+          "link": "https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html",
+          "source": "The Hacker News",
+          "published": "2026-11-21T01:58:16+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    }
+  ],
+  "total": 36
+}
