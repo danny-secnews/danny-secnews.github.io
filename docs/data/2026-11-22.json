@@ -1,0 +1,178 @@
+{
+  "generated_at": "2026-11-22T12:27:56.447218+09:00",
+  "date": "2026-11-22",
+  "categories": [
+    {
+      "id": "kisa",
+      "name": "KISA 보안공지·취약점",
+      "emoji": "🚨",
+      "items": []
+    },
+    {
+      "id": "privacy",
+      "name": "개인정보보호 동향",
+      "emoji": "🛡️",
+      "items": [
+        {
+          "title": "경기도교육청, 2023년 27만명 성적정보 유출로 과태료…3년 만에 교원 개인정보 또 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209649",
+          "source": "데일리시큐",
+          "published": "2026-11-21T23:22:04+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "미 FBI 범죄정보망 ‘NCIC’ 해킹 정황... “수배·영장 정보 변조 우려”",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147427",
+          "source": "보안뉴스",
+          "published": "2026-11-21T15:15:48+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "블랙다이아몬드 코리아, 외주 ERP 서버 침해사고…고객 개인정보 유출 가능성 공지",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209647",
+          "source": "데일리시큐",
+          "published": "2026-11-21T14:06:14+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "컬리 해킹으로 1만701명 개인정보 유출…일부 주민등록번호·계좌번호까지 탈취",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209644",
+          "source": "데일리시큐",
+          "published": "2026-11-21T06:35:43+09:00",
+          "highlight": true,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내 보안뉴스",
+      "emoji": "🇰🇷",
+      "items": [
+        {
+          "title": "[단독] 랜섬웨어 조직 에베레스트, 에이비엘바이오 해킹 주장…실제 유출 여부 조사해야",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209646",
+          "source": "데일리시큐",
+          "published": "2026-11-21T11:52:56+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "LIG아큐버 해외 브랜드 ‘Accuver’, 랜섬웨어 조직 에베레스트 해킹 당한 기업 명단에 등장",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209645",
+          "source": "데일리시큐",
+          "published": "2026-11-21T10:43:51+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[전자금융감독규정 일부 개정안] 금융위, 대형 금융사 보안점검 ‘반기 1회’로…업무지원 시스템도 살핀다",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209648",
+          "source": "데일리시큐",
+          "published": "2026-11-21T17:26:25+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "한국공항보안, ‘2026 채용문화 우수기업 어워즈’ 국민권익위원장상 수상",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147424",
+          "source": "보안뉴스",
+          "published": "2026-11-21T14:48:20+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "한국공항보안, 자체 개발 평가 프로그램으로 전 지사 항공보안 역량 검증",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147425",
+          "source": "보안뉴스",
+          "published": "2026-11-21T14:45:00+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "해외 주요 이슈",
+      "emoji": "🌐",
+      "items": [
+        {
+          "title": "Rackspace Spot breach let hackers access customer Kubernetes secrets",
+          "link": "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/",
+          "source": "BleepingComputer",
+          "published": "2026-11-22T07:59:58+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Microsoft Entra Connect Health flaw exploited to steal tenant data",
+          "link": "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
+          "source": "BleepingComputer",
+          "published": "2026-11-22T03:01:58+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "FBI reportedly hacked again, this time targeting nationwide police database",
+          "link": "https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/",
+          "source": "BleepingComputer",
+          "published": "2026-11-21T23:26:04+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access",
+          "link": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
+          "source": "The Hacker News",
+          "published": "2026-11-21T20:03:17+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "BADBOX botnet returns with record-breaking 40 billion daily ad requests",
+          "link": "https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/",
+          "source": "BleepingComputer",
+          "published": "2026-11-22T00:17:27+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "A Single Malicious Webpage Let Researchers Hijack Meta Muse and Access Private Chats",
+          "link": "https://thehackernews.com/2026/11/a-single-malicious-webpage-let.html",
+          "source": "The Hacker News",
+          "published": "2026-11-21T20:53:07+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "GnuPG Warns Critical GPGME Flaw Could Expose App Data via Malicious OpenPGP Keys",
+          "link": "https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html",
+          "source": "The Hacker News",
+          "published": "2026-11-21T20:05:53+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Signal Blocks AI Agents From Reading Private Chats via Screenshots on Android and iOS",
+          "link": "https://thehackernews.com/2026/11/signal-blocks-ai-agents-from-reading.html",
+          "source": "The Hacker News",
+          "published": "2026-11-21T17:49:20+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Hackers Exploit Critical VMware, Cisco, and Apache Flaws as Espionage Attacks Emerge",
+          "link": "https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html",
+          "source": "The Hacker News",
+          "published": "2026-11-21T17:49:13+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    }
+  ],
+  "total": 18
+}
