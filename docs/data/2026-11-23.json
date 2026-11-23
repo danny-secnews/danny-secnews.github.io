@@ -1,0 +1,283 @@
+{
+  "generated_at": "2026-11-23T12:59:05.587229+09:00",
+  "date": "2026-11-23",
+  "categories": [
+    {
+      "id": "kisa",
+      "name": "KISA 보안공지·취약점",
+      "emoji": "🚨",
+      "items": [
+        {
+          "title": "Ascensio System 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72321",
+          "source": "KISA 보안공지",
+          "published": "2026-11-23T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "name": "개인정보보호 동향",
+      "emoji": "🛡️",
+      "items": [
+        {
+          "title": "LG유플러스, 협력사 160곳 보안 취약점 점검…일부 개선 착수",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209661",
+          "source": "데일리시큐",
+          "published": "2026-11-23T12:50:43+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "예별손보 고객 66명 개인정보 유출... 수탁업체 해킹에 피해 확산",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147448",
+          "source": "보안뉴스",
+          "published": "2026-11-23T12:05:52+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[더존비즈온 사태] 11월23일 현황... 제네시스랩·인천공항시설관리 등 2곳 추가",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147443",
+          "source": "보안뉴스",
+          "published": "2026-11-23T11:19:40+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "기술개발에 개인정보 활용하려면 안전장치 마련해야... 개인정보위, ‘개보법’ 개정안 입법예고",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147440",
+          "source": "보안뉴스 공공·정책",
+          "published": "2026-11-23T11:00:46+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "삼성증권 고객 개인정보 8241건 유출... ‘고객의소리’ 서비스 노린 해킹",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147441",
+          "source": "보안뉴스",
+          "published": "2026-11-23T10:57:57+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "삼성증권, 고객 8,241명 개인정보 유출…VOC 첨부파일 외부 유출 확인",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209660",
+          "source": "데일리시큐",
+          "published": "2026-11-23T10:27:27+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[단독 후속] 데일리시큐 19일 최초 보도한 한국전력 해킹, 152만 명 개인정보 유출로 확인…다크웹 게시물과 DB 유통 가능성 조사해야",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209657",
+          "source": "데일리시큐",
+          "published": "2026-11-22T22:26:26+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "한전, ‘한전ON’·조달망 뚫려 개인정보 152만여건 유출... 주민번호·카드번호까지 털려",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147429",
+          "source": "보안뉴스",
+          "published": "2026-11-22T19:57:10+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "블랙다이아몬드 코리아, 공급망 피해로 개인정보 유출 가능성 안내 “택배 사칭 주의”",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147428",
+          "source": "보안뉴스",
+          "published": "2026-11-22T15:55:12+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "CJ대한통운, 오네 챗봇 비정상 대량 접근 확인…개인정보 유출 가능성 조사",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209656",
+          "source": "데일리시큐",
+          "published": "2026-11-22T15:32:49+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[단독] 포항공대 해킹 피해 확대…개인정보 2만5,551건 추가 유출, 총 4만5,529건",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209655",
+          "source": "데일리시큐",
+          "published": "2026-11-22T15:13:04+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "“개인정보 보호법 인공지능 특례” 세부 기준 마련 … 개인정보 보호법 시행령 개정안 입법예고 N",
+          "link": "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12663",
+          "source": "개인정보보호위원회 보도자료",
+          "published": "2026-11-23T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내 보안뉴스",
+      "emoji": "🇰🇷",
+      "items": [
+        {
+          "title": "LG유플러스, 협력사 160 곳 취약점 점검... “공급망 보안 강화”",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147444",
+          "source": "보안뉴스",
+          "published": "2026-11-23T11:43:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "포럼 가입 기록 하나가 단서... 랜섬웨어 ‘킬린’ 운영자로 러시아 36세 남성 지목",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147200",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-11-23T10:44:50+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[이슈] 랜섬웨어 조직 '하이플록' \"삼성그룹, 1TB 탈취·내부 시스템 암호화\" 주장...최근 반복적으로 보안이슈 발생하는 삼성",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209659",
+          "source": "데일리시큐",
+          "published": "2026-11-23T10:20:12+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[보안 설문] 보안담당자 82.1% “AI 취약점 탐색·공격 자동화 가장 우려”…생성형 AI 관리도 과제",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209654",
+          "source": "데일리시큐",
+          "published": "2026-11-22T14:25:45+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "“선의의 해커가 찾은 보안구멍 202개, 장애없이 조치 완료”",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147442",
+          "source": "보안뉴스",
+          "published": "2026-11-23T12:00:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "AI 비서가 대화창을 훔쳐본다... 시그널, 아이폰·안드로이드서 스크린샷 막아",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147432",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-11-23T11:40:07+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "해킹도 필요 없어... 그록으로 만든 앱 3만5000여개 무방비 노출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147205",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-11-23T10:54:39+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "안광호 인텔리빅스 상무, 중기부 장관 표창",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147439",
+          "source": "보안뉴스",
+          "published": "2026-11-23T10:29:04+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "이스트시큐리티, 앤트로픽 사이버 검증 프로그램 ‘CVP’ 합류",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147431",
+          "source": "보안뉴스",
+          "published": "2026-11-23T09:17:35+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "[이혁중 CISO 칼럼] “클라우드는 더 이상 선택이 아니다: 클라우드 이해와 변화”",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209658",
+          "source": "데일리시큐",
+          "published": "2026-11-23T08:00:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "[관세청 피싱사이트 분석] ‘마약 사건’ 문서로 피싱...정부 로고·사건번호 내걸고 재산 입증 요구",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209651",
+          "source": "데일리시큐",
+          "published": "2026-11-23T08:00:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "[CISO 보안칼럼] 컨트롤타워 없는 금융권 보안, 과연 안전한가요?",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209650",
+          "source": "데일리시큐",
+          "published": "2026-11-23T08:00:00+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "해외 주요 이슈",
+      "emoji": "🌐",
+      "items": [
+        {
+          "title": "Cleverbridge warns hackers stole credit card numbers, CVVs in data breach",
+          "link": "https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/",
+          "source": "BleepingComputer",
+          "published": "2026-11-23T00:43:04+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Rackspace Spot breach let hackers access customer Kubernetes secrets",
+          "link": "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/",
+          "source": "BleepingComputer",
+          "published": "2026-11-22T07:59:58+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Hackers exploit GL.iNet cloud flaw to infect routers, KVM devices",
+          "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/",
+          "source": "BleepingComputer",
+          "published": "2026-11-23T03:45:37+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Signal to block Siri, Gemini AI from capturing chats on iOS, Android",
+          "link": "https://www.bleepingcomputer.com/news/security/signal-to-block-siri-gemini-ai-from-capturing-chats-on-ios-android/",
+          "source": "BleepingComputer",
+          "published": "2026-11-23T00:15:25+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms",
+          "link": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
+          "source": "The Hacker News",
+          "published": "2026-11-22T14:06:55+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Researchers Demonstrate Ghostscript Sandbox-Escape RCE via Crafted File Uploads in Popular Apps",
+          "link": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html",
+          "source": "The Hacker News",
+          "published": "2026-11-22T14:03:41+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    }
+  ],
+  "total": 31
+}

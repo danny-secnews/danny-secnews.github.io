@@ -1,7 +1,16 @@
 {
  "version": 1,
- "latest": "2026-11-22",
+ "latest": "2026-11-23",
  "items": [
+  {
+   "cat": "daily",
+   "date": "2026-11-23",
+   "title": "2026년 11월 23일 (월)",
+   "url": "daily/2026-11-23.html",
+   "headline": "LG유플러스, 협력사 160곳 보안 취약점 점검…일부 개선 착수",
+   "total": 31,
+   "major": 17
+  },
   {
    "cat": "daily",
    "date": "2026-11-22",
