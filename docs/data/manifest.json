@@ -1,7 +1,16 @@
 {
  "version": 1,
- "latest": "2026-11-23",
+ "latest": "2026-11-24",
  "items": [
+  {
+   "cat": "daily",
+   "date": "2026-11-24",
+   "title": "2026년 11월 24일 (화)",
+   "url": "daily/2026-11-24.html",
+   "headline": "웰컴페이먼츠·KIS정보통신서도 개인정보 유출",
+   "total": 38,
+   "major": 32
+  },
   {
    "cat": "daily",
    "date": "2026-11-23",
