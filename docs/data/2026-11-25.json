@@ -1,0 +1,349 @@
+{
+  "generated_at": "2026-11-25T14:39:40.788034+09:00",
+  "date": "2026-11-25",
+  "categories": [
+    {
+      "id": "kisa",
+      "name": "KISA 보안공지·취약점",
+      "emoji": "🚨",
+      "items": [
+        {
+          "title": "Splunk 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72326",
+          "source": "KISA 보안공지",
+          "published": "2026-11-24T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "ConnectWise 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72325",
+          "source": "KISA 보안공지",
+          "published": "2026-11-24T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "BeyondTrust 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72324",
+          "source": "KISA 보안공지",
+          "published": "2026-11-24T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "name": "개인정보보호 동향",
+      "emoji": "🛡️",
+      "items": [
+        {
+          "title": "담양군문화재단, 개인정보 유출 가능성 공지…더존비즈온 해킹 여파",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209711",
+          "source": "데일리시큐",
+          "published": "2026-11-25T14:22:41+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "신설된 해킹 과징금 등 개정 정보통신망법 소통... 과기정통부, 설명회 개최",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147524",
+          "source": "보안뉴스 공공·정책",
+          "published": "2026-11-25T14:00:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "에버스핀, 전국 대학 대상 ‘에버세이프 웹’ 무상 PoC 추진",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147522",
+          "source": "보안뉴스",
+          "published": "2026-11-25T10:56:03+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[카드뉴스] \"내 정보 몸값 30배 뛴다\"… 개인정보 유출 시 '피해 입증 없이 최대 300만 원' 배상 시대",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147517",
+          "source": "보안뉴스",
+          "published": "2026-11-25T10:23:35+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "하나저축은행 해킹…고객 552명 주민등록번호 등 개인신용정보 유출 확인",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209707",
+          "source": "데일리시큐",
+          "published": "2026-11-25T03:05:15+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "국립순천대학교 해킹…구 향림통시스템 개인정보 유출 정황 확인",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209706",
+          "source": "데일리시큐",
+          "published": "2026-11-25T02:56:18+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[이슈] 한전 해킹 뒤 ‘취약점 방치’ 제보 확인해보니…신고 건은 패치, 정부 취약점 신고제에 ‘패치 데드라인’ 도입 시급",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209704",
+          "source": "데일리시큐",
+          "published": "2026-11-25T01:39:49+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "‘개인정보 유출 통지’ 사칭 악성메일 주의 개인정보위, 피해예방 수칙 안내 N",
+          "link": "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12667",
+          "source": "개인정보보호위원회 보도자료",
+          "published": "2026-11-24T23:59:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "웰컴페이먼츠·KIS정보통신서도 개인정보 유출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147490",
+          "source": "보안뉴스",
+          "published": "2026-11-24T12:12:34+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "이강인 뛰는 스페인 라리가, 디지털 플랫폼 해킹…여러 구단 팬 개인정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209683",
+          "source": "데일리시큐",
+          "published": "2026-11-24T11:42:43+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "국내 PG사 잇단 해킹 사고…웰컴페이먼츠와 NHN KCP·KIS정보통신 등 개인정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209682",
+          "source": "데일리시큐",
+          "published": "2026-11-24T11:28:38+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "‘rERP’ 해킹, 파장은?... 약한 고리 대학 노린 ‘산학연’ 전체 위기",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147469",
+          "source": "보안뉴스",
+          "published": "2026-11-24T09:43:01+09:00",
+          "highlight": true,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내 보안뉴스",
+      "emoji": "🇰🇷",
+      "items": [
+        {
+          "title": "감염 8분 만에 훔친 계정 로그인... 클릭픽스와 원격 도구, AI 코딩 도구까지 공격 통로",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147134",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-11-25T11:15:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "美 CIA·국가정보국도 털려... 기밀 정보 아니지만 조합하면 위험",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147519",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-11-25T10:35:59+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[2026 보안 이슈 결산-3] 웹이 위험에 빠졌다... PHP2셸 취약점 파문",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147419",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-11-25T09:45:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[2026 보안 이슈 결산-2] 망분리 깬 AI 해킹 공격... 금융권, ‘자율·복원력’ 시동",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147449",
+          "source": "보안뉴스",
+          "published": "2026-11-24T17:30:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "포티넷 “10개월 만에 피해 규모 이미 작년 2.4배... 랜섬웨어 먹잇감 된 한국 기업”",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147499",
+          "source": "보안뉴스",
+          "published": "2026-11-24T17:12:32+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "몸값 내지 말라던 복구 업체의 두 얼굴... FBI 함정에 걸려 사기 혐의 기소",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147437",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-11-24T10:37:09+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "시큐리온, ‘코드 가상화’ 보이스피싱 악성 앱 탐지 기술 확보",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147525",
+          "source": "보안뉴스",
+          "published": "2026-11-25T14:27:36+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "오마다(Omada), 강릉서 네트워크·영상보안 라이브 워크숍 개최",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147526",
+          "source": "보안뉴스",
+          "published": "2026-11-25T14:24:18+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "센스톤, 수자원공사와 수도 OT 보안 상생... 중기부 ‘윈윈아너스’ 선정",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147528",
+          "source": "보안뉴스",
+          "published": "2026-11-25T14:22:31+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "아이넷캅, 시큐리온에 코드 가상화로 숨은 보이스피싱 악성 앱 탐지 기술 이전",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209710",
+          "source": "데일리시큐",
+          "published": "2026-11-25T13:23:19+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "과기정통부, 내달4일 ‘정보보호 공시’ 전국 순회 설명회 시작",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147521",
+          "source": "보안뉴스",
+          "published": "2026-11-25T12:00:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "“AI 시대 보안 주권·정책 논의”... KISA, 워크숍 개최",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147508",
+          "source": "보안뉴스",
+          "published": "2026-11-25T12:00:00+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "해외 주요 이슈",
+      "emoji": "🌐",
+      "items": [
+        {
+          "title": "Rackspace shuts down Spot cloud platform after security breach",
+          "link": "https://www.bleepingcomputer.com/news/security/rackspace-shuts-down-spot-cloud-platform-after-security-breach/",
+          "source": "BleepingComputer",
+          "published": "2026-11-25T06:37:30+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Radware discloses breach exposing customer cloud access keys",
+          "link": "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/",
+          "source": "BleepingComputer",
+          "published": "2026-11-25T02:49:05+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "European Commission confirms data theft in EU Academy breach",
+          "link": "https://www.bleepingcomputer.com/news/security/european-commission-confirms-data-theft-in-eu-academy-breach/",
+          "source": "BleepingComputer",
+          "published": "2026-11-25T01:22:44+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "From Vulnerability Noise to Resilience: Rethinking Security in the AI Era",
+          "link": "https://www.bleepingcomputer.com/news/security/from-vulnerability-noise-to-resilience-rethinking-security-in-the-ai-era/",
+          "source": "BleepingComputer",
+          "published": "2026-11-25T00:01:11+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "McDonald's Japan data breach exposes customer location information",
+          "link": "https://www.bleepingcomputer.com/news/security/mcdonalds-japan-data-breach-exposes-customer-location-information/",
+          "source": "BleepingComputer",
+          "published": "2026-11-24T23:09:37+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation",
+          "link": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
+          "source": "The Hacker News",
+          "published": "2026-11-24T22:28:26+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Hackers Found a Way Around GitHub SHA Pinning. This Webinar Explains How to Close the Gap",
+          "link": "https://thehackernews.com/2026/11/hackers-found-way-around-github-sha.html",
+          "source": "The Hacker News",
+          "published": "2026-11-24T21:42:09+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+          "source": "CISA Advisories",
+          "published": "2026-11-24T21:00:00+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-131914"
+          ]
+        },
+        {
+          "title": "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day",
+          "link": "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html",
+          "source": "The Hacker News",
+          "published": "2026-11-24T15:02:45+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "New Inception extortion gang launches large-scale vishing campaign",
+          "link": "https://www.bleepingcomputer.com/news/security/new-inception-extortion-gang-launches-large-scale-vishing-campaign/",
+          "source": "BleepingComputer",
+          "published": "2026-11-25T05:21:20+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Turnitin discloses cyberattack affecting customer-facing systems",
+          "link": "https://www.bleepingcomputer.com/news/security/turnitin-discloses-cyberattack-affecting-customer-facing-systems/",
+          "source": "BleepingComputer",
+          "published": "2026-11-25T03:59:52+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Iran-Aligned Volant Manticore Uses IPFS-Based KuboShell Backdoor in Espionage Campaigns",
+          "link": "https://thehackernews.com/2026/11/iran-aligned-volant-manticore-uses-ipfs.html",
+          "source": "The Hacker News",
+          "published": "2026-11-25T01:54:07+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    }
+  ],
+  "total": 39
+}
