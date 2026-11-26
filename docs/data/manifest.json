@@ -1,7 +1,16 @@
 {
  "version": 1,
- "latest": "2026-11-25",
+ "latest": "2026-11-26",
  "items": [
+  {
+   "cat": "daily",
+   "date": "2026-11-26",
+   "title": "2026년 11월 26일 (목)",
+   "url": "daily/2026-11-26.html",
+   "headline": "리니어리티, “AI 기억 오염되면 정상 업무 지시에도 정보 유출”... ICISSP 논문 채택",
+   "total": 38,
+   "major": 31
+  },
   {
    "cat": "daily",
    "date": "2026-11-25",
