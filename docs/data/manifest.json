@@ -1,7 +1,16 @@
 {
  "version": 1,
- "latest": "2026-11-26",
+ "latest": "2026-11-27",
  "items": [
+  {
+   "cat": "daily",
+   "date": "2026-11-27",
+   "title": "2026년 11월 27일 (금)",
+   "url": "daily/2026-11-27.html",
+   "headline": "개인정보위, 유출 긴급대응 및 점검지원 체계 가동 N",
+   "total": 39,
+   "major": 27
+  },
   {
    "cat": "daily",
    "date": "2026-11-26",
