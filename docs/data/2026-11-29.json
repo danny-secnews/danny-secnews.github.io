@@ -1,0 +1,260 @@
+{
+  "generated_at": "2026-11-29T12:55:18.809196+09:00",
+  "date": "2026-11-29",
+  "categories": [
+    {
+      "id": "kisa",
+      "name": "KISA 보안공지·취약점",
+      "emoji": "🚨",
+      "items": []
+    },
+    {
+      "id": "privacy",
+      "name": "개인정보보호 동향",
+      "emoji": "🛡️",
+      "items": [
+        {
+          "title": "순창군립도서관 해킹…개인정보 7,000여 건 유출, ‘회수·삭제’ 검증은 어떻게?",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209831",
+          "source": "데일리시큐",
+          "published": "2026-11-29T12:51:21+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[단독] 어린이 화상영어 나오나우 해킹…해커, 수업 예약 무단 취소하고 잔여 수업 횟수도 변경",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209829",
+          "source": "데일리시큐",
+          "published": "2026-11-29T05:26:14+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[단독] 교인 7만 명 규모 평강제일교회 해킹…개인정보·신앙·건강 민감정보까지 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209828",
+          "source": "데일리시큐",
+          "published": "2026-11-29T05:12:25+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[단독] 한국도서관협회 홈페이지 해킹 정황…회원 개인정보 3,283건 유출 추정, CI까지 포함",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209827",
+          "source": "데일리시큐",
+          "published": "2026-11-29T04:51:22+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[단독] 삼프로TV 운영사, 석 달 만에 또 개인정보 유출…무단 접근 보름 뒤 확인",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209826",
+          "source": "데일리시큐",
+          "published": "2026-11-29T04:37:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[이슈] 행안부, 업무메일 300여 계정 해킹 당해…민원인도 유출 통지 받았나",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209825",
+          "source": "데일리시큐",
+          "published": "2026-11-29T04:17:01+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "고고엑스 기업 물류 플랫폼서 고객사 담당자 정보 1,000여 건 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209824",
+          "source": "데일리시큐",
+          "published": "2026-11-29T03:54:54+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "용인 다보스병원 홈페이지 해킹…이용자 개인정보 조회·추출 정황 확인",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209823",
+          "source": "데일리시큐",
+          "published": "2026-11-29T03:45:19+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[더존비즈온 사태] 11월28일 현황... 서울시공익활동지원센터 유출 가능성",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147607",
+          "source": "보안뉴스",
+          "published": "2026-11-28T16:19:17+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "과기정통부, ISMS·ISMS-P 강화인증·심사 6명 이상 추진... 인증취소 기준도 구체화",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147606",
+          "source": "보안뉴스 공공·정책",
+          "published": "2026-11-28T15:45:35+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "대학 30여 곳 연쇄 해킹 여파…연구관리시스템 외부 접속 차단하고 2차 인증 도입 나선 대학들",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209822",
+          "source": "데일리시큐",
+          "published": "2026-11-28T15:12:51+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "글로벌 의료기기 기업 보스턴사이언티픽 개인정보 유출…의료산업 보안 위협 지속",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209820",
+          "source": "데일리시큐",
+          "published": "2026-11-28T13:38:27+09:00",
+          "highlight": true,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내 보안뉴스",
+      "emoji": "🇰🇷",
+      "items": [
+        {
+          "title": "네트워크 관리 솔루션 Cacti 제로데이 공개…패치 전 긴급 보안조치 필요",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209819",
+          "source": "데일리시큐",
+          "published": "2026-11-28T13:36:07+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "글로벌 ERP 기업 SAP 해킹 정황…소스코드 탈취·변조 의혹에 공급망 보안 우려",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209818",
+          "source": "데일리시큐",
+          "published": "2026-11-28T13:31:06+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "미 콜로라도주 디지털 신분증 앱 침해…약 10만 명 자료 영향 추산",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209816",
+          "source": "데일리시큐",
+          "published": "2026-11-28T12:53:47+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "일본 마넥스증권 해킹…이메일 112만여 건·462명 신분증 이미지 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209814",
+          "source": "데일리시큐",
+          "published": "2026-11-28T12:34:39+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "다른 사람의 로그인 상태를 가로챌 수 있었다…깃랩, 자체 구축판 보안 패치",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209813",
+          "source": "데일리시큐",
+          "published": "2026-11-28T11:45:08+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-119452"
+          ]
+        },
+        {
+          "title": "지운 줄 알았던 고객정보가 위탁사에 남았다…일본 KARTE 해킹 피해 추가 확인",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209811",
+          "source": "데일리시큐",
+          "published": "2026-11-28T11:35:10+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "인터넷에 열린 방화벽 관리 화면이 공격 통로로…팔로알토네트웍스, PAN-OS 취약점 악용 확인",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209810",
+          "source": "데일리시큐",
+          "published": "2026-11-28T11:30:05+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-46300"
+          ]
+        },
+        {
+          "title": "협력사 파일 오가는 Serv-U 서버에 치명적 결함…솔라윈즈, 2026.4 배포",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209807",
+          "source": "데일리시큐",
+          "published": "2026-11-28T11:18:17+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-123167",
+            "CVE-2026-123172",
+            "CVE-2026-82322"
+          ]
+        },
+        {
+          "title": "마트 냉장·공조 관리하는 댄포스 제어기 취약점…패치 전 외부 접속 차단 권고",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209806",
+          "source": "데일리시큐",
+          "published": "2026-11-28T11:15:12+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-129713"
+          ]
+        },
+        {
+          "title": "랜섬웨어에 멈춘 일본 오사키전기…데이터 외부 전송과 계열사 침입 확인",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209805",
+          "source": "데일리시큐",
+          "published": "2026-11-28T11:11:01+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "AI 에이전트 동원해 IT 시스템 침해…스위스, 자국 내 첫 사례 공식 확인",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209804",
+          "source": "데일리시큐",
+          "published": "2026-11-28T11:07:54+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "미국 자금세탁 신고망 일부 시스템 침해…FinCEN, 제출 기한 연장",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209803",
+          "source": "데일리시큐",
+          "published": "2026-11-28T11:02:13+09:00",
+          "highlight": true,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "해외 주요 이슈",
+      "emoji": "🌐",
+      "items": [
+        {
+          "title": "College Board confirms data breach after unauthorized password changes",
+          "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+          "source": "BleepingComputer",
+          "published": "2026-11-29T02:45:59+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+          "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+          "source": "BleepingComputer",
+          "published": "2026-11-29T00:32:49+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+          "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+          "source": "The Hacker News",
+          "published": "2026-11-28T17:08:11+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    }
+  ],
+  "total": 27
+}
