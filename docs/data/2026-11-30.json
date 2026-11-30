@@ -1,0 +1,226 @@
+{
+  "generated_at": "2026-11-30T13:29:45.413283+09:00",
+  "date": "2026-11-30",
+  "categories": [
+    {
+      "id": "kisa",
+      "name": "KISA 보안공지·취약점",
+      "emoji": "🚨",
+      "items": []
+    },
+    {
+      "id": "privacy",
+      "name": "개인정보보호 동향",
+      "emoji": "🛡️",
+      "items": [
+        {
+          "title": "온라인 사진 인화 브랜드 ‘퍼블로그’서 개인정보 유출 사고",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147635",
+          "source": "보안뉴스",
+          "published": "2026-11-30T12:31:14+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "강북구, 시설물 625개소에 사물주소판 설치로 긴급 대응체계 강화",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147633",
+          "source": "보안뉴스 공공·정책",
+          "published": "2026-11-30T12:26:57+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "KT스카이라이프, 고객 개인정보 유출... 유출 규모 파악 중",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147628",
+          "source": "보안뉴스",
+          "published": "2026-11-30T12:08:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "KISA, 불법스팸 방지 정보통신망법 안내서 8차 개정본 발간",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147626",
+          "source": "보안뉴스 공공·정책",
+          "published": "2026-11-30T12:00:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "한국거래소, 상장공시시스템 뚫려 138명 개인정보 유출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147629",
+          "source": "보안뉴스",
+          "published": "2026-11-30T11:52:47+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "일본 발전사 제라, 시스템 무단 접근으로 정보 428건 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209840",
+          "source": "데일리시큐",
+          "published": "2026-11-30T11:31:23+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "한국거래소 해킹…상장공시시스템에 악성코드 삽입, 138명 개인정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209837",
+          "source": "데일리시큐",
+          "published": "2026-11-30T10:08:53+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "다나와 해킹, 일부 회원 이름·아이디·전화번호 유출 확인",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209832",
+          "source": "데일리시큐",
+          "published": "2026-11-29T18:25:16+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "공공부문 해킹 사고 발생 시 기관장 등 감독자도 징계받는다",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147613",
+          "source": "보안뉴스 공공·정책",
+          "published": "2026-11-29T16:47:26+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "순창군립도서관 해킹…개인정보 7,000여 건 유출, ‘회수·삭제’ 검증은 어떻게?",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209831",
+          "source": "데일리시큐",
+          "published": "2026-11-29T12:51:21+09:00",
+          "highlight": true,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내 보안뉴스",
+      "emoji": "🇰🇷",
+      "items": [
+        {
+          "title": "KISA 보호나라 침해사고 신고 시스템 일시 중단…이메일로 대체 접수",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209833",
+          "source": "데일리시큐",
+          "published": "2026-11-29T18:32:11+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "KISA 이관 후 첫 BoB 컨퍼런스 성료... “교육·동문 지원 강화”",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147631",
+          "source": "보안뉴스",
+          "published": "2026-11-30T12:19:08+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "세이퍼존, 발송 후 추적·회수하는 ‘보안메일’ 기능 선보여",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147630",
+          "source": "보안뉴스",
+          "published": "2026-11-30T12:00:45+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "쿠도커뮤니케이션, 폐쇄형 보호시설 AI 위험상황 신속대응 기술 개발 착수",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147627",
+          "source": "보안뉴스",
+          "published": "2026-11-30T11:57:30+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "KT텔레캅, 취약계층 안전망 강화 위해 응급안전안심서비스 장비 기증",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147625",
+          "source": "보안뉴스",
+          "published": "2026-11-30T11:54:49+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "에프에스네트웍스, 국정원 보안기능확인서 25개 제품 확보",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147620",
+          "source": "보안뉴스",
+          "published": "2026-11-30T11:20:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "공유기·웹캠 등 300만 대가 디도스 공격에 동원…미·캐나다·독일, 봇넷 4개 단속",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209838",
+          "source": "데일리시큐",
+          "published": "2026-11-30T11:13:29+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "ADT캡스, ‘2026 KBO 수비상’ 시상하며 야구의 ‘지키는 힘’으로 물리보안 가치 확산",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147622",
+          "source": "보안뉴스",
+          "published": "2026-11-30T11:00:20+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "직원 토큰으로 소스코드 접근... SAP, 사이버 보안 사고 공식 인정",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147621",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-11-30T10:58:48+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "ZKTeco, 디자인·안전성 강화한 보급형 플랩 게이트 ‘Saturn-S1000’ 출시",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147618",
+          "source": "보안뉴스",
+          "published": "2026-11-30T10:55:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "[이혁중 CISO 칼럼] 클라우드 네이티브 기술과 보안 패러다임의 변화: IDC의 문법을 버려라",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209836",
+          "source": "데일리시큐",
+          "published": "2026-11-30T09:58:58+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "[부고] 심석태 인터넷신문윤리위원회 위원장 모친상",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147619",
+          "source": "보안뉴스",
+          "published": "2026-11-30T09:16:25+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "해외 주요 이슈",
+      "emoji": "🌐",
+      "items": [
+        {
+          "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+          "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+          "source": "BleepingComputer",
+          "published": "2026-11-30T00:16:42+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+          "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+          "source": "BleepingComputer",
+          "published": "2026-11-29T23:20:29+09:00",
+          "highlight": true,
+          "cves": []
+        }
+      ]
+    }
+  ],
+  "total": 24
+}
