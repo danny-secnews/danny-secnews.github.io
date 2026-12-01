@@ -1,0 +1,371 @@
+{
+  "generated_at": "2026-12-01T21:10:41.711446+09:00",
+  "date": "2026-12-01",
+  "categories": [
+    {
+      "id": "kisa",
+      "name": "KISA 보안공지·취약점",
+      "emoji": "🚨",
+      "items": [
+        {
+          "title": "Jenkins 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72337",
+          "source": "KISA 보안공지",
+          "published": "2026-12-01T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Apache 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72336",
+          "source": "KISA 보안공지",
+          "published": "2026-12-01T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "WordPress 플러그인 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72335",
+          "source": "KISA 보안공지",
+          "published": "2026-12-01T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Vite 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72334",
+          "source": "KISA 보안공지",
+          "published": "2026-12-01T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "SolarWinds 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72333",
+          "source": "KISA 보안공지",
+          "published": "2026-11-30T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "name": "개인정보보호 동향",
+      "emoji": "🛡️",
+      "items": [
+        {
+          "title": "더존비즈온 백업서버 해킹 여파로 한화커넥트도 정보 유출 우려",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209881",
+          "source": "데일리시큐",
+          "published": "2026-12-01T20:10:50+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "동아대 도서관 전자책 대여 시스템 해킹…개인정보 6만5,895건 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209880",
+          "source": "데일리시큐",
+          "published": "2026-12-01T20:02:58+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[단독] 망고페이 두 차례 해킹…결제·청구 고객 1,429명 개인정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209879",
+          "source": "데일리시큐",
+          "published": "2026-12-01T19:55:15+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "NH투자증권 5,102명·한화생명 288명 개인정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209878",
+          "source": "데일리시큐",
+          "published": "2026-12-01T19:05:54+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[단독] ERP 소프트웨어 기업 엔터인 해킹…임직원·거래처 등 개인정보 7천여 건 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209877",
+          "source": "데일리시큐",
+          "published": "2026-12-01T18:54:44+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "한화생명 개인정보 288명 유출... 고객·보험설계사 정보 빠져나가",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147675",
+          "source": "보안뉴스",
+          "published": "2026-12-01T17:35:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "NH투자증권도 개인정보 5102명 유출... “확인된 금전·2차 피해 없어”",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147676",
+          "source": "보안뉴스",
+          "published": "2026-12-01T17:30:10+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "여행 플랫폼 민다, 여행자·파트너 개인정보 유출…이름·전화번호 등 노출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209865",
+          "source": "데일리시큐",
+          "published": "2026-12-01T10:35:30+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "퍼블로그 해킹…고객 아이디·비밀번호·휴대전화번호 등 개인정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209864",
+          "source": "데일리시큐",
+          "published": "2026-12-01T10:19:12+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "인터넷우체국 해킹 개인정보 유출 73만여명... 첫 조사보다 60만여명 늘어",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147652",
+          "source": "보안뉴스",
+          "published": "2026-12-01T09:35:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "크레버스, 고객상담 위탁업체 메타엠 해킹으로 개인정보 유출…교육업계까지 피해 확산",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209861",
+          "source": "데일리시큐",
+          "published": "2026-12-01T01:19:21+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "중국·북한 해커들, AI 해킹 도구 ‘아르텍스’로 전 세계 공격…한국 금융기관도 표적",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209859",
+          "source": "데일리시큐",
+          "published": "2026-12-01T00:05:01+09:00",
+          "highlight": true,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내 보안뉴스",
+      "emoji": "🇰🇷",
+      "items": [
+        {
+          "title": "국방반도체법 12월 10일 시행…핵심 전략기술 유출 방지·공급망 보안 강화",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209882",
+          "source": "데일리시큐",
+          "published": "2026-12-01T20:32:35+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "AI 코딩 도구에 정찰·도구 제작 맡겼다... 라이시다 연계 공격자, 교육·의료기관에 랜섬웨어",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147662",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-01T17:00:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "엔키화이트햇, 상시 보안 플랫폼 ‘오펜(OFFen)’으로 2026 대한민국 SW대상 대통령상 수상",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209868",
+          "source": "데일리시큐",
+          "published": "2026-12-01T14:08:29+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "코그(KOG), 내부 직원이 미공개 게임 개발 정보 유출…퇴사 처리 및 접근권한 회수",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209866",
+          "source": "데일리시큐",
+          "published": "2026-12-01T10:39:16+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "엑스게이트, 앤트로픽 ‘CVP’ 참여... 신규 보안 취약점 발굴",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147653",
+          "source": "보안뉴스",
+          "published": "2026-12-01T10:07:44+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-124747"
+          ]
+        },
+        {
+          "title": "협박까지 자동화... ‘2026년 AI 랜섬웨어’ 근황은?",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147648",
+          "source": "보안뉴스",
+          "published": "2026-12-01T09:20:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "‘화이트햇 2026’ 개최…AI 시대 사이버 전장 주도권 확보 전략 모색",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209883",
+          "source": "데일리시큐",
+          "published": "2026-12-01T20:41:12+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "“알아서 군집화된 국가배후 AI, 곧 우리 軍 공격... 다음 표적은 AIDC”",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147673",
+          "source": "보안뉴스",
+          "published": "2026-12-01T18:10:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "피지컬 AI 생태계, 가장 취약한 고리는 어디인가",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147679",
+          "source": "보안뉴스",
+          "published": "2026-12-01T18:05:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "바이브 코딩에 검토 폭증... AI 보안 민관 협력 돌파구는?",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147677",
+          "source": "보안뉴스",
+          "published": "2026-12-01T17:44:43+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "“AI, ‘공격의 비대칭’ 불러왔다”... AI 시대, 달라지는 보안 인재상",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147672",
+          "source": "보안뉴스",
+          "published": "2026-12-01T17:25:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "초고속 AI 해킹 위협 현실화, 실시간 ‘자율방어’ 체계 구축 속도",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147671",
+          "source": "보안뉴스",
+          "published": "2026-12-01T16:31:36+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "해외 주요 이슈",
+      "emoji": "🌐",
+      "items": [
+        {
+          "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+          "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+          "source": "The Hacker News",
+          "published": "2026-12-01T15:26:48+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+          "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+          "source": "The Hacker News",
+          "published": "2026-12-01T15:20:22+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-125812"
+          ]
+        },
+        {
+          "title": "Turnitin confirms student data exposed in education platform breach",
+          "link": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+          "source": "BleepingComputer",
+          "published": "2026-12-01T06:26:26+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+          "link": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+          "source": "BleepingComputer",
+          "published": "2026-12-01T05:18:59+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+          "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+          "source": "BleepingComputer",
+          "published": "2026-12-01T01:20:14+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-125812"
+          ]
+        },
+        {
+          "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+          "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+          "source": "The Hacker News",
+          "published": "2026-12-01T01:02:56+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+          "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+          "source": "The Hacker News",
+          "published": "2026-12-01T00:16:38+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+          "source": "CISA Advisories",
+          "published": "2026-11-30T21:00:00+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-61500"
+          ]
+        },
+        {
+          "title": "RuneScape dev discloses breach, warns players to change passwords",
+          "link": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+          "source": "BleepingComputer",
+          "published": "2026-11-30T19:10:14+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "easyDNS data breach exposes customer personal info, AWS keys",
+          "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+          "source": "BleepingComputer",
+          "published": "2026-11-30T17:53:56+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+          "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+          "source": "BleepingComputer",
+          "published": "2026-12-01T20:56:28+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
+          "link": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
+          "source": "The Hacker News",
+          "published": "2026-12-01T20:33:30+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    }
+  ],
+  "total": 41
+}
