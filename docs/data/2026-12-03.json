@@ -1,0 +1,379 @@
+{
+  "generated_at": "2026-12-03T03:28:28.530157+09:00",
+  "date": "2026-12-03",
+  "categories": [
+    {
+      "id": "kisa",
+      "name": "KISA 보안공지·취약점",
+      "emoji": "🚨",
+      "items": [
+        {
+          "title": "OpenSSL 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72340",
+          "source": "KISA 보안공지",
+          "published": "2026-12-02T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "HPE 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72339",
+          "source": "KISA 보안공지",
+          "published": "2026-12-02T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Linux 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72338",
+          "source": "KISA 보안공지",
+          "published": "2026-12-02T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Jenkins 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72337",
+          "source": "KISA 보안공지",
+          "published": "2026-12-01T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Apache 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72336",
+          "source": "KISA 보안공지",
+          "published": "2026-12-01T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "WordPress 플러그인 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72335",
+          "source": "KISA 보안공지",
+          "published": "2026-12-01T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Vite 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72334",
+          "source": "KISA 보안공지",
+          "published": "2026-12-01T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "name": "개인정보보호 동향",
+      "emoji": "🛡️",
+      "items": [
+        {
+          "title": "테이블오더 1위 티오더 해킹... 점주 계정·고객 번호 유출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147722",
+          "source": "보안뉴스",
+          "published": "2026-12-02T18:52:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "메타엠 해킹에 금융·항공·교육·유통업계 피해 확산…콜센터 위탁 보안관리 도마 위",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209912",
+          "source": "데일리시큐",
+          "published": "2026-12-02T17:14:58+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "클라우드 관리기업 옵스나우 해킹…고객정보와 AWS·Azure·GCP 연동 정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209911",
+          "source": "데일리시큐",
+          "published": "2026-12-02T16:57:01+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "민병철유폰 해킹…수강 회원 개인정보·결제 내역·강사 평가정보까지 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209905",
+          "source": "데일리시큐",
+          "published": "2026-12-02T14:09:59+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "누적 회원 700만 소개팅 앱 ‘아만다’ 해킹…익명 게시글·위치정보까지 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209899",
+          "source": "데일리시큐",
+          "published": "2026-12-02T13:17:53+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "병원 예약관리 플랫폼 ‘굿닥’ 9만3332명 개인정보 유출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147703",
+          "source": "보안뉴스",
+          "published": "2026-12-02T11:06:11+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[더존비즈온 사태] 12월2일 현황... 한화커넥트·굿닥 등 유출 의심 2곳 추가",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147699",
+          "source": "보안뉴스",
+          "published": "2026-12-02T10:58:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[단독] 카카오VX 브이엑스몰 해킹…고객 주문·배송 관련 개인정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209887",
+          "source": "데일리시큐",
+          "published": "2026-12-02T07:57:07+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "굿닥 해킹…5만3,552명 개인정보 유출, 병원 접수 내역까지",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209886",
+          "source": "데일리시큐",
+          "published": "2026-12-02T07:53:33+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "보람상조리더스 해킹…사원 개인정보 및 은행 계좌번호 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209884",
+          "source": "데일리시큐",
+          "published": "2026-12-02T00:06:21+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "개인정보 분쟁조정위원장에 최경진 교수 위촉 N",
+          "link": "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12679",
+          "source": "개인정보보호위원회 보도자료",
+          "published": "2026-12-02T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "개인정보위 분쟁조정위원장에 최경진 교수 위촉",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147724",
+          "source": "보안뉴스 공공·정책",
+          "published": "2026-12-02T22:40:00+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내 보안뉴스",
+      "emoji": "🇰🇷",
+      "items": [
+        {
+          "title": "세이퍼존, 10단계 방어 ‘사이버 아이언돔’으로 AI 해킹 대응",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147709",
+          "source": "보안뉴스",
+          "published": "2026-12-02T18:50:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "마에스트로 포렌식, 다중 사건 디지털 증거 통합 분석 플랫폼 출시",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209898",
+          "source": "데일리시큐",
+          "published": "2026-12-02T13:14:18+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "우주항공청, 재난 감시·긴급통신 위한 성층권 태양광 무인기 개발 착수",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147702",
+          "source": "보안뉴스",
+          "published": "2026-12-02T12:45:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "보안 담당자 ‘대(大) 이직의 시대’... 인력 이탈을 막는 4가지 전략",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147678",
+          "source": "보안뉴스",
+          "published": "2026-12-02T10:30:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[카드뉴스] \"거래소 금고는 멀쩡했는데\"… 코인 투자자 40명 정보 뚫린 '외주 상담 수탁사'의 허점",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147698",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-02T10:27:12+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "미 연방기관·기반시설 노린 AI 공격... CISA “AI 에이전트 동원된 침해 여러 건 대응”",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147681",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-02T09:20:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "씨큐비스타, AI 악용 데이터 유출 실시간 탐지…‘패킷사이버 v3.0 스케일업’ 출시",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209890",
+          "source": "데일리시큐",
+          "published": "2026-12-02T08:21:47+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "연말 쇼핑 시즌 노리는 해커들…AI 활용해 2주 걸릴 공격 10시간 만에 수행",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209889",
+          "source": "데일리시큐",
+          "published": "2026-12-02T08:18:55+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "인증 코드 만들어 주며 뒤로는 백도어... MS 스토어에 숨은 악성 앱 4개",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147693",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-02T17:00:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "더존비즈온, ‘AI x 소프트웨이브 2026’서 실무 처리하는 AI 에이전트 공개",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209910",
+          "source": "데일리시큐",
+          "published": "2026-12-02T16:24:32+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "몇 달 전 설치 파일에 취약점 그대로... 라즈베리파이, OS 설치 파일 매일 새로 만든다",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147683",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-02T15:00:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "기업 79%가 AI 에이전트 실무 도입...전용 보안 솔루션 구축은 2%에 그쳐",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209909",
+          "source": "데일리시큐",
+          "published": "2026-12-02T14:40:42+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "해외 주요 이슈",
+      "emoji": "🌐",
+      "items": [
+        {
+          "title": "Canada says AI-driven attack breached its export permit system",
+          "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+          "source": "BleepingComputer",
+          "published": "2026-12-02T03:07:57+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Japan's largest power company JERA hacked, operations unaffected",
+          "link": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+          "source": "BleepingComputer",
+          "published": "2026-12-01T23:18:36+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
+          "link": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
+          "source": "BleepingComputer",
+          "published": "2026-12-03T02:18:56+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "pCloud confirms hackers accessed encrypted password vaults",
+          "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+          "source": "BleepingComputer",
+          "published": "2026-12-03T01:06:23+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+          "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+          "source": "The Hacker News",
+          "published": "2026-12-03T00:30:43+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+          "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+          "source": "The Hacker News",
+          "published": "2026-12-02T23:57:04+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+          "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+          "source": "The Hacker News",
+          "published": "2026-12-02T22:30:23+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "WhatsApp blocks logins on iPhones running older iOS versions",
+          "link": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+          "source": "BleepingComputer",
+          "published": "2026-12-02T22:05:42+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Defense Critical Infrastructure Community Coordination Guide",
+          "link": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
+          "source": "CISA Advisories",
+          "published": "2026-12-02T21:00:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "HPE warns of hardcoded credentials in Networking COP platform",
+          "link": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+          "source": "BleepingComputer",
+          "published": "2026-12-02T20:31:04+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+          "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+          "source": "The Hacker News",
+          "published": "2026-12-02T20:30:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "FBI warns of scammers impersonating European venture capitalists",
+          "link": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+          "source": "BleepingComputer",
+          "published": "2026-12-02T19:16:28+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    }
+  ],
+  "total": 43
+}
