@@ -1,0 +1,339 @@
+{
+  "generated_at": "2026-12-04T07:17:42.775590+09:00",
+  "date": "2026-12-04",
+  "categories": [
+    {
+      "id": "kisa",
+      "name": "KISA 보안공지·취약점",
+      "emoji": "🚨",
+      "items": [
+        {
+          "title": "美 CISA 발표 주요 Exploit 정보공유(Update. 2026-12-03)",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73297",
+          "source": "KISA 보안공지",
+          "published": "2026-12-04T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "name": "개인정보보호 동향",
+      "emoji": "🛡️",
+      "items": [
+        {
+          "title": "[단독] 기업용 상담 솔루션 업체 스펙트라 해킹…고객 개인정보 유출 가능성",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209942",
+          "source": "데일리시큐",
+          "published": "2026-12-03T21:29:23+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "원주경찰서, 112 신고자 신원 외부 누설…사고 발생 1년 4개월 만에 유출 공지",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209941",
+          "source": "데일리시큐",
+          "published": "2026-12-03T17:04:07+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "모바일 청첩장 개인정보 대량 유출…바른컴퍼니, 두 달도 안 돼 또 보안사고",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209937",
+          "source": "데일리시큐",
+          "published": "2026-12-03T16:34:25+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "바른손카드 또 털렸다... 이번엔 신랑·신부·혼주 연락처부터 축의금 계좌번호까지 유출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147761",
+          "source": "보안뉴스",
+          "published": "2026-12-03T16:30:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "레진엔터테인먼트 324만명 개인정보 유출... 고객 문의 내역도 털려",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147757",
+          "source": "보안뉴스",
+          "published": "2026-12-03T15:30:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "비대면 모바일 결제 ‘망고페이’ 3차례 해킹에 1400여건 개인정보 유출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147756",
+          "source": "보안뉴스",
+          "published": "2026-12-03T15:15:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "레진코믹스 해킹으로 개인정보 유출…회원 ID부터 환불계좌정보·상담 이력까지",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209920",
+          "source": "데일리시큐",
+          "published": "2026-12-03T10:45:22+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "원격지원 경로 뚫린 에어스메디컬…해커, 시스템 접속정보 노려 환자 개인정보 1만2997명 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209919",
+          "source": "데일리시큐",
+          "published": "2026-12-03T10:38:44+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[이슈 진단] 해킹은 더존비즈온이 당했는데…사고 대응과 언론 노출 부담 떠안은 고객사들",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209918",
+          "source": "데일리시큐",
+          "published": "2026-12-03T10:16:25+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "프로야구 구단 ‘엔씨다이노스’ 개인정보 유출... 유출 접속 키 악용 공격 탓",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147734",
+          "source": "보안뉴스",
+          "published": "2026-12-03T10:05:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "티오더 해킹, 가맹점 비밀번호·계좌번호 털리고 고객 방문 기록까지 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209916",
+          "source": "데일리시큐",
+          "published": "2026-12-03T07:33:57+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "프로야구 NC 다이노스 홈페이지 해킹…접속 키 유출로 회원 개인정보 대거 노출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209915",
+          "source": "데일리시큐",
+          "published": "2026-12-03T07:21:10+09:00",
+          "highlight": true,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내 보안뉴스",
+      "emoji": "🇰🇷",
+      "items": [
+        {
+          "title": "계정 하나 뚫린 ‘솔트웨어’… 고객사 AWS 키 유출 가능성",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147772",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-03T18:20:21+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "로그인 없이 SSH로 관리자 권한 탈취... HPE, 네트워크 관리 플랫폼 결함 13건 패치",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147742",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-03T16:00:00+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-137285"
+          ]
+        },
+        {
+          "title": "랜섬웨어 조직 “35GB 빼냈다”... 액센츄어 “단일 환경에 국한” 조사 나서",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147735",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-03T14:10:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "액센츄어, 한 개 환경서 침해사고 조사…랜섬웨어 조직 ‘35GB 탈취’ 주장",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209930",
+          "source": "데일리시큐",
+          "published": "2026-12-03T13:45:04+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "HPE 네트워크 관리 장비에 고정 자격증명…CVSS 10점 취약점 2건 패치",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209927",
+          "source": "데일리시큐",
+          "published": "2026-12-03T13:34:49+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-1372"
+          ]
+        },
+        {
+          "title": "폭스콘, 그룹 서버 해킹…공격자는 1,500만 달러 요구",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209926",
+          "source": "데일리시큐",
+          "published": "2026-12-03T13:31:46+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "미 금융사 오세익웰스 해킹, 333만6,120명 영향…사회보장번호·계좌번호 노출 우려",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209925",
+          "source": "데일리시큐",
+          "published": "2026-12-03T13:28:32+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "일본 락스루, 클라우드 두 곳서 정보 노출…회원 기록 511만 건 유출 가능성",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209924",
+          "source": "데일리시큐",
+          "published": "2026-12-03T13:26:44+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "운전면허증 1억5300만 건 유출 여파... 미국 의원들, 신분 확인 업체 5곳 보관 실태 따져",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147746",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-03T12:25:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "SK쉴더스, 중소기업 MDR 기반 대응 강화...“잠복형 사이버 위협 식별부터 제거”",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147749",
+          "source": "보안뉴스",
+          "published": "2026-12-03T12:19:40+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "숭실대 AI안전성연구센터, 공격 AI 기만 방어 연구·사례 공개",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147748",
+          "source": "보안뉴스",
+          "published": "2026-12-03T12:02:02+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "다크웹서 ‘몸값 1500만달러’ 요구받은 폭스콘... 서버 침해 확인했지만 “운영 정상”",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147731",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-03T11:30:00+09:00",
+          "highlight": true,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "해외 주요 이슈",
+      "emoji": "🌐",
+      "items": [
+        {
+          "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+          "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+          "source": "The Hacker News",
+          "published": "2026-12-04T03:23:43+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+          "source": "CISA Advisories",
+          "published": "2026-12-03T21:00:00+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-87887"
+          ]
+        },
+        {
+          "title": "UK announces ransomware payment ban for public sector orgs",
+          "link": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+          "source": "BleepingComputer",
+          "published": "2026-12-03T20:33:14+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+          "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+          "source": "The Hacker News",
+          "published": "2026-12-03T18:33:45+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-137330"
+          ]
+        },
+        {
+          "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+          "link": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+          "source": "BleepingComputer",
+          "published": "2026-12-03T18:08:34+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+          "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+          "source": "The Hacker News",
+          "published": "2026-12-03T17:56:46+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+          "link": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+          "source": "BleepingComputer",
+          "published": "2026-12-03T07:32:39+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+          "link": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+          "source": "BleepingComputer",
+          "published": "2026-12-03T04:30:57+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+          "link": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+          "source": "BleepingComputer",
+          "published": "2026-12-04T07:14:03+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "American Bar Association battles AI-powered cyberattack",
+          "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+          "source": "BleepingComputer",
+          "published": "2026-12-04T06:39:06+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+          "link": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+          "source": "BleepingComputer",
+          "published": "2026-12-04T06:04:26+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+          "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+          "source": "BleepingComputer",
+          "published": "2026-12-04T04:21:39+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    }
+  ],
+  "total": 37
+}
