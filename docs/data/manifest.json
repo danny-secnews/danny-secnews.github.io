@@ -1,7 +1,16 @@
 {
  "version": 1,
- "latest": "2026-12-04",
+ "latest": "2026-12-05",
  "items": [
+  {
+   "cat": "daily",
+   "date": "2026-12-05",
+   "title": "2026년 12월 5일 (토)",
+   "url": "daily/2026-12-05.html",
+   "headline": "프랑스 BRED 은행 해킹…고객 계좌정보 유출로 온라인뱅킹 일시 중단",
+   "total": 41,
+   "major": 28
+  },
   {
    "cat": "daily",
    "date": "2026-12-04",
