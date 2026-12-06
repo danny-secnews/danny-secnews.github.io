@@ -1,0 +1,312 @@
+{
+  "generated_at": "2026-12-06T13:16:41.802518+09:00",
+  "date": "2026-12-06",
+  "categories": [
+    {
+      "id": "kisa",
+      "name": "KISA 보안공지·취약점",
+      "emoji": "🚨",
+      "items": []
+    },
+    {
+      "id": "privacy",
+      "name": "개인정보보호 동향",
+      "emoji": "🛡️",
+      "items": [
+        {
+          "title": "옴니커넥트 해킹, 마인드게이즈 회원 비밀번호·성격검사 결과·시선추적 기록 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209993",
+          "source": "데일리시큐",
+          "published": "2026-12-06T10:06:24+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "금감원, 대출중개법인 130여 곳에 AI 해킹 대응 주문…보험중개·금융 위탁업체 보안도 비상",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209988",
+          "source": "데일리시큐",
+          "published": "2026-12-05T17:44:46+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "개인정보 유출 증거 은폐·폐기 신고에 포상금…개인정보위, 내년 예산 1,099억원 확정",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209986",
+          "source": "데일리시큐",
+          "published": "2026-12-05T17:30:44+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "개인정보 유출 잇따르자 금융결제원, CMS·지로 이용기관에 출금동의 확인 요청",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209982",
+          "source": "데일리시큐",
+          "published": "2026-12-05T17:10:12+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[단독] 웅진씽크빅 해킹, 보호자·자녀 개인정보 유출…자녀 이름·생년월일에 수학 진단평가 응시 이력까지",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209981",
+          "source": "데일리시큐",
+          "published": "2026-12-05T17:03:05+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[단독] 사이먼글로벌보험중개 해킹…주민번호·질병 진단명 유출 위험, 지난해 해킹 올해 확인",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209980",
+          "source": "데일리시큐",
+          "published": "2026-12-05T16:35:05+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[단독] 다날엔터 음원 플랫폼 ‘오로라’ 해킹으로 회원 2,625명 개인정보 유출…주민번호·계좌번호 포함",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209979",
+          "source": "데일리시큐",
+          "published": "2026-12-05T15:44:18+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "프랑스 BRED 은행 해킹…고객 계좌정보 유출로 온라인뱅킹 일시 중단",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209977",
+          "source": "데일리시큐",
+          "published": "2026-12-05T12:08:39+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "라쿠텐증권 고객정보 약 441만 건 유출…시험 서버에 실명 데이터 보관",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209973",
+          "source": "데일리시큐",
+          "published": "2026-12-05T11:12:25+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[이슈 진단] 더존비즈온·메타엠 이어 누적 고객사 400곳 이상 스펙트라 해킹...네이트 유출 정황, 추가 피해 기업 확산 우려",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209972",
+          "source": "데일리시큐",
+          "published": "2026-12-05T10:48:52+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "정부, AI 에이전트 안전성 확보 나선다…신원 확인·권한 관리·사고 책임 기준 마련 논의",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209990",
+          "source": "데일리시큐",
+          "published": "2026-12-05T18:04:02+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내 보안뉴스",
+      "emoji": "🇰🇷",
+      "items": [
+        {
+          "title": "지엘아이넷, 공유기 해킹 조사 중 고객 장비에 원격 접속…시간대와 목적지 공개",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210001",
+          "source": "데일리시큐",
+          "published": "2026-12-06T11:03:52+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "리눅스 방화벽이 다른 포트로 오인…IPv6 접근 제한 우회 결함 패치",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210000",
+          "source": "데일리시큐",
+          "published": "2026-12-06T10:57:01+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-139281"
+          ]
+        },
+        {
+          "title": "일본 크루즈 클라우드 해킹…호텔 투숙객 여권번호 등 약 4,000건 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209999",
+          "source": "데일리시큐",
+          "published": "2026-12-06T10:53:33+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "애저 API 관리 결함, 노르웨이 에너지 기업 공격에 악용…노출된 비밀키 교체해야",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209997",
+          "source": "데일리시큐",
+          "published": "2026-12-06T10:40:04+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-139934"
+          ]
+        },
+        {
+          "title": "파이프드림에서 탈취한 API 키로 외부 서비스 접근…퍼플렉시티 고객 슬랙 키도 노출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209994",
+          "source": "데일리시큐",
+          "published": "2026-12-06T10:25:28+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[긴급 보안점검] IBM·빔·팀뷰어·장고 취약점 19건…KISA, 보안 업데이트 권고",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209992",
+          "source": "데일리시큐",
+          "published": "2026-12-05T18:27:12+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "독일 의료기관 랜섬웨어 공격…환자 최대 22만5,000명 정보 영향 가능성",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209976",
+          "source": "데일리시큐",
+          "published": "2026-12-05T11:43:08+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "일본 다이소, 매장 특별주문 정보 26만6,080건 유출…상품명과 수령 점포까지",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209975",
+          "source": "데일리시큐",
+          "published": "2026-12-05T11:36:25+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "아크로니스 백업 플러그인 취약점 실제 해킹에 악용…버전 1.9.4도 점검 대상",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209974",
+          "source": "데일리시큐",
+          "published": "2026-12-05T11:24:15+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-87887"
+          ]
+        },
+        {
+          "title": "일본 오사카가스, 해킹 확인 후 온라인 서비스 9개 중단…가스·전력 공급은 정상",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209998",
+          "source": "데일리시큐",
+          "published": "2026-12-06T10:47:56+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "오픈AI·앤트로픽, 인터넷 암호 일부서 수학적 약점 발견…양자내성암호 전환 2027년 상반기로 앞당겨",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209996",
+          "source": "데일리시큐",
+          "published": "2026-12-06T10:35:09+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "믹스패널, 미디어 업로드 기능 통해 침입…공격 시작 나흘 뒤 이상 활동 탐지",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209995",
+          "source": "데일리시큐",
+          "published": "2026-12-06T10:29:38+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "해외 주요 이슈",
+      "emoji": "🌐",
+      "items": [
+        {
+          "title": "Mixpanel discloses new security breach impacting customers",
+          "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+          "source": "BleepingComputer",
+          "published": "2026-12-06T05:33:30+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "GL.iNet admits using reverse shells on routers during breach response",
+          "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+          "source": "BleepingComputer",
+          "published": "2026-12-06T00:05:15+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+          "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+          "source": "BleepingComputer",
+          "published": "2026-12-06T04:29:11+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+          "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+          "source": "The Hacker News",
+          "published": "2026-12-06T03:12:30+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+          "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+          "source": "The Hacker News",
+          "published": "2026-12-06T02:28:53+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+          "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+          "source": "BleepingComputer",
+          "published": "2026-12-05T23:10:19+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+          "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+          "source": "The Hacker News",
+          "published": "2026-12-05T20:17:01+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "The State of Cybersecurity in the Age of AI",
+          "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+          "source": "The Hacker News",
+          "published": "2026-12-05T20:16:48+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+          "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+          "source": "The Hacker News",
+          "published": "2026-12-05T20:04:59+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+          "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+          "source": "The Hacker News",
+          "published": "2026-12-05T14:55:22+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+          "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+          "source": "The Hacker News",
+          "published": "2026-12-05T14:51:09+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    }
+  ],
+  "total": 34
+}
