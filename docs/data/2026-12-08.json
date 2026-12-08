@@ -1,0 +1,357 @@
+{
+  "generated_at": "2026-12-08T17:33:43.890825+09:00",
+  "date": "2026-12-08",
+  "categories": [
+    {
+      "id": "kisa",
+      "name": "KISA 보안공지·취약점",
+      "emoji": "🚨",
+      "items": [
+        {
+          "title": "Atlassian 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73305",
+          "source": "KISA 보안공지",
+          "published": "2026-12-08T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Microsoft 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73304",
+          "source": "KISA 보안공지",
+          "published": "2026-12-08T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "NVIDIA 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73303",
+          "source": "KISA 보안공지",
+          "published": "2026-12-07T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "name": "개인정보보호 동향",
+      "emoji": "🛡️",
+      "items": [
+        {
+          "title": "NHN클라우드 해킹 여파 확산…페이코 개인·가맹점회원 약 606만명 개인정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210077",
+          "source": "데일리시큐",
+          "published": "2026-12-08T17:17:14+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "한국개인정보보호책임자협의회, 제9차 브릿지 포럼 열고 개인정보 유출 대응 논의",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210076",
+          "source": "데일리시큐",
+          "published": "2026-12-08T16:32:23+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "NHN클라우드 데이터센터 해킹에 NHN페이코도 570만명 대규모 유출사고",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147856",
+          "source": "보안뉴스",
+          "published": "2026-12-08T16:06:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "휴네시온 “생산·공급망 차질 빚는 사이버 위협, OT 보안 재정비 필요”",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147855",
+          "source": "보안뉴스",
+          "published": "2026-12-08T14:45:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "행안부, 2027년 재난안전 투자 확대 및 전산 보안 강화 예산 294억원 증액",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147848",
+          "source": "보안뉴스 공공·정책",
+          "published": "2026-12-08T11:17:43+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "파르나스호텔, 9월 이어 또 개인정보 유출…“인수인계 때 누락된 관리자 계정 탈취 추정”",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210059",
+          "source": "데일리시큐",
+          "published": "2026-12-08T09:32:19+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "페이소프트 해킹으로 6,694명 개인정보 유출…후원단체·가맹점으로 피해 확산",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210058",
+          "source": "데일리시큐",
+          "published": "2026-12-08T08:23:36+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "DHL코리아, 두 차례 해킹 피해…임직원 최소 1,031명 개인정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210048",
+          "source": "데일리시큐",
+          "published": "2026-12-07T23:29:43+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "레고랜드 코리아, 추가 해킹 피해 확인…입장권 바코드 노출에 무단 사용 우려",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210047",
+          "source": "데일리시큐",
+          "published": "2026-12-07T23:02:11+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "부산시설공단 해킹…공영주차장 이용객 차량번호·신용카드 번호 유출 우려",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210046",
+          "source": "데일리시큐",
+          "published": "2026-12-07T22:51:06+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[단독] 부산디자인진흥원 아시아디자인플랫폼 해킹…개인정보 유출 확인, 서비스 전면 중단",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210045",
+          "source": "데일리시큐",
+          "published": "2026-12-07T22:40:12+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[단독] 행복ICT 해킹, 2022년 서비스 종료한 김포로컬푸드 개인정보까지 유출 정황",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210044",
+          "source": "데일리시큐",
+          "published": "2026-12-07T22:30:49+09:00",
+          "highlight": true,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내 보안뉴스",
+      "emoji": "🇰🇷",
+      "items": [
+        {
+          "title": "패스워드 매니저 고객정보 유출로 '서버' 리스크 부각... 한국 주도 국제표준 X.qspm 주목",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147857",
+          "source": "보안뉴스",
+          "published": "2026-12-08T16:13:24+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "육상 업무망 뚫고 운항 중인 선박 멈춘다...싸이터, 2027 해양 사이버 위협 백서 발간",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210065",
+          "source": "데일리시큐",
+          "published": "2026-12-08T14:04:10+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "2027년 AI 악용한 금융·공급망 해킹 확산...예측 보안으로 전환해야",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210061",
+          "source": "데일리시큐",
+          "published": "2026-12-08T13:14:50+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "KISA, 자체 복구 도구 3종으로 162억원 규모 랜섬웨어 피해 예방",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147842",
+          "source": "보안뉴스",
+          "published": "2026-12-08T12:00:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "배달 주소까지 담겼다... 도어대시 해킹 유출 데이터에 이메일 2억7400만 개",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147834",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-08T11:40:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "선사·항만·조선소 랜섬웨어 224% 급증... 선박 제어망 침투 경고",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147849",
+          "source": "보안뉴스",
+          "published": "2026-12-08T11:22:53+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "젯브레인즈 팀시티 인증 우회 결함 실제 악용 보고…소프트웨어 빌드 환경 점검 필요",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210055",
+          "source": "데일리시큐",
+          "published": "2026-12-08T00:36:37+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-136858"
+          ]
+        },
+        {
+          "title": "일본 109시네마즈, 회원 기록 170만 건 추가 유출 우려…전 극장 휴관 연장",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210054",
+          "source": "데일리시큐",
+          "published": "2026-12-08T00:33:53+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "과기정통부, LG에너지솔루션·LG CNS·NHN클라우드 침해사고 조사…민관합동조사단 구성 가능성",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210051",
+          "source": "데일리시큐",
+          "published": "2026-12-08T00:06:29+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "NHN클라우드 해킹에 악용된 GPU 드라이버 취약점…KISA, 엔비디아 취약점 3건 보안 업데이트 권고",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210050",
+          "source": "데일리시큐",
+          "published": "2026-12-07T23:44:49+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "서울행정법원, 이상중 KISA 원장 집행정지 신청 인용…해임 효력 멈췄다",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210042",
+          "source": "데일리시큐",
+          "published": "2026-12-07T17:38:55+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "‘화이트해커 총동문회’ 공식 출범... ‘화이트햇 송년의 밤’ 개최",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147824",
+          "source": "보안뉴스",
+          "published": "2026-12-07T17:22:25+09:00",
+          "highlight": true,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "해외 주요 이슈",
+      "emoji": "🌐",
+      "items": [
+        {
+          "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+          "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+          "source": "BleepingComputer",
+          "published": "2026-12-08T07:15:18+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "HashiCorp GitHub breach exposes keys used to publish software",
+          "link": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+          "source": "BleepingComputer",
+          "published": "2026-12-08T03:25:28+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+          "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+          "source": "The Hacker News",
+          "published": "2026-12-08T02:50:04+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "DoorDash hack allegedly exposed 274 million email addresses",
+          "link": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+          "source": "BleepingComputer",
+          "published": "2026-12-07T23:51:42+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+          "source": "CISA Advisories",
+          "published": "2026-12-07T21:00:00+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-145693"
+          ]
+        },
+        {
+          "title": "NRG Energy discloses data breach exposing customer information",
+          "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+          "source": "BleepingComputer",
+          "published": "2026-12-07T20:18:27+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+          "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+          "source": "BleepingComputer",
+          "published": "2026-12-07T18:34:17+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-139934"
+          ]
+        },
+        {
+          "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+          "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+          "source": "BleepingComputer",
+          "published": "2026-12-07T17:30:41+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+          "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+          "source": "The Hacker News",
+          "published": "2026-12-07T15:16:21+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-145693"
+          ]
+        },
+        {
+          "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+          "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+          "source": "The Hacker News",
+          "published": "2026-12-07T14:42:14+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-129817"
+          ]
+        },
+        {
+          "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+          "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+          "source": "The Hacker News",
+          "published": "2026-12-08T16:44:42+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+          "link": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+          "source": "BleepingComputer",
+          "published": "2026-12-08T16:36:09+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    }
+  ],
+  "total": 39
+}
