@@ -1,0 +1,421 @@
+{
+  "generated_at": "2026-12-11T21:18:51.677881+09:00",
+  "date": "2026-12-11",
+  "categories": [
+    {
+      "id": "kisa",
+      "name": "KISA 보안공지·취약점",
+      "emoji": "🚨",
+      "items": [
+        {
+          "title": "Goddamn 랜섬웨어 분석 보고서",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000127&searchWrd=&menuNo=205021&pageIndex=1&categoryCode=&nttId=73322",
+          "source": "KISA 보고서·가이드",
+          "published": "2026-12-11T23:59:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Citrix 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73323",
+          "source": "KISA 보안공지",
+          "published": "2026-12-11T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Microsoft 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73321",
+          "source": "KISA 보안공지",
+          "published": "2026-12-11T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "GeoServer 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73320",
+          "source": "KISA 보안공지",
+          "published": "2026-12-11T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Palo Alto Networks 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73319",
+          "source": "KISA 보안공지",
+          "published": "2026-12-11T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "F5 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73318",
+          "source": "KISA 보안공지",
+          "published": "2026-12-11T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Node.js 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73317",
+          "source": "KISA 보안공지",
+          "published": "2026-12-10T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Adobe 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73316",
+          "source": "KISA 보안공지",
+          "published": "2026-12-10T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "MongoDB 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73315",
+          "source": "KISA 보안공지",
+          "published": "2026-12-10T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Linux 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73314",
+          "source": "KISA 보안공지",
+          "published": "2026-12-10T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Fortinet 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73310",
+          "source": "KISA 보안공지",
+          "published": "2026-12-10T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "name": "개인정보보호 동향",
+      "emoji": "🛡️",
+      "items": [
+        {
+          "title": "[단독] 글로벌금융판매 해킹…고객 보험계약 정보·설계사 주민번호·계좌정보 유출 정황",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210192",
+          "source": "데일리시큐",
+          "published": "2026-12-11T20:27:22+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "네슬레 해킹 공식 확인…스위스로 이전된 한국 네스프레소 고객정보는 안전한가",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210191",
+          "source": "데일리시큐",
+          "published": "2026-12-11T18:02:51+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "CU 고객센터 해킹으로 개인정보 497건 유출…BGF리테일, 시스템 가동 중단",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210190",
+          "source": "데일리시큐",
+          "published": "2026-12-11T17:45:45+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "알뜰폰 업계, KISA 모의해킹 받는다... 전수 체크리스트 점검도",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147952",
+          "source": "보안뉴스 공공·정책",
+          "published": "2026-12-11T17:05:02+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "개인정보 유출 신고 1,019건 급증…개인정보위, 기업·기관 긴급 보안 기술지원 가동",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210185",
+          "source": "데일리시큐",
+          "published": "2026-12-11T15:07:17+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "알뜰폰 잇단 해킹에 정부 긴급 대응…연내 민관 합동 모의해킹 착수",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210181",
+          "source": "데일리시큐",
+          "published": "2026-12-11T14:59:29+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "대법원 비공개 판례 데이터 21건 유출…29명 성명·형선고 내역 노출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210176",
+          "source": "데일리시큐",
+          "published": "2026-12-11T14:27:53+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[단독] 더스트아이, 국내 화장품 쇼핑몰 해킹 정황 탐지...중국 해커 \"16만여 건 탈취\" 주장...AI 공격 도구 '아르텍스' 사용 추정",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210173",
+          "source": "데일리시큐",
+          "published": "2026-12-11T14:03:02+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "美 의원, “FBI 해킹에 판사·백악관 직원 신원조사 자료도 유출”... 파텔 국장 출석 요구",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147928",
+          "source": "보안뉴스",
+          "published": "2026-12-11T13:46:05+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "NHN 자회사 와플랫도 해킹, AI 노인 돌봄 서비스 개인정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210166",
+          "source": "데일리시큐",
+          "published": "2026-12-11T10:44:13+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "공영장례 지원단체 나눔과나눔 해킹…유족 주민번호·가족관계증명서 유출 가능성",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210165",
+          "source": "데일리시큐",
+          "published": "2026-12-11T10:34:03+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "NHN클라우드 해킹 여파 인크로스도 피해…SK텔레콤 ‘티딜’ 고객 개인정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210163",
+          "source": "데일리시큐",
+          "published": "2026-12-11T10:11:29+09:00",
+          "highlight": true,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내 보안뉴스",
+      "emoji": "🇰🇷",
+      "items": [
+        {
+          "title": "“금융·공공·핵심기반시설 PQC 전환 가속화”... AI전략위, 양자보안 전략 긴급 진단",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147953",
+          "source": "보안뉴스",
+          "published": "2026-12-11T17:25:51+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "마이크로소프트 닷넷 결함 ‘네메시스’ 공격 하루 새 5배로... 헌트리스 “서버 3000여 대 영향”",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147926",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-11T17:07:00+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-142748"
+          ]
+        },
+        {
+          "title": "[긴급] MS·팔로알토·F5·지오서버 보안 취약점 발견…KISA, 보안 업데이트 권고",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210188",
+          "source": "데일리시큐",
+          "published": "2026-12-11T15:36:15+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "전자금융·온투업체 40곳서 해킹 등 침해사고 47건…60억원 무단이체 피해",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210186",
+          "source": "데일리시큐",
+          "published": "2026-12-11T15:15:22+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "티오리 ‘진트’ 팀, 클라우드 해킹 대회 ‘제로데이 클라우드 2026’ 최종 3위",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147949",
+          "source": "보안뉴스",
+          "published": "2026-12-11T14:52:01+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[카드뉴스] \"아무도 모르는 새 집 주소가 전 연인에게?\"… 현직 경찰관 '업무용 폰 무단 조회'의 전말",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147948",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-11T14:33:58+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "티오리 ‘진트’ 팀, 글로벌 클라우드 해킹 대회 ‘제로데이 클라우드 2026’ 3위 입상",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210168",
+          "source": "데일리시큐",
+          "published": "2026-12-11T13:16:03+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "랜섬웨어 조직 메타인크립터, 국내 기업 2곳 해킹 주장…총 100만 달러 요구",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210167",
+          "source": "데일리시큐",
+          "published": "2026-12-11T12:44:44+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "대사관 주거비·급여 보내던 시스템 멈춰... 미국 국무부, 사이버 침해 인정",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147864",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-11T11:13:57+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "LG CNS·LG엔솔·LG전자 침해조사 민관합동조사단 구성",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147941",
+          "source": "보안뉴스",
+          "published": "2026-12-11T11:01:16+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "일본 NHN테코러스 해킹 피해 확산…사이게임즈 데이터 유출·게임 5종 AWS 이전, 이메일 서비스도 중단",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210164",
+          "source": "데일리시큐",
+          "published": "2026-12-11T10:24:46+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "파일 열자 원격 조종... 북한 해킹 조직 김수키, 일본 기관 PC에 애니데스크 실행",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147871",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-11T09:53:07+09:00",
+          "highlight": true,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "해외 주요 이슈",
+      "emoji": "🌐",
+      "items": [
+        {
+          "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+          "link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+          "source": "BleepingComputer",
+          "published": "2026-12-11T19:58:58+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+          "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+          "source": "BleepingComputer",
+          "published": "2026-12-11T18:34:17+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+          "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+          "source": "The Hacker News",
+          "published": "2026-12-11T18:19:37+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+          "link": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+          "source": "BleepingComputer",
+          "published": "2026-12-11T16:04:46+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+          "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+          "source": "The Hacker News",
+          "published": "2026-12-11T14:03:54+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-105519"
+          ]
+        },
+        {
+          "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+          "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+          "source": "BleepingComputer",
+          "published": "2026-12-11T08:15:51+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+          "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+          "source": "BleepingComputer",
+          "published": "2026-12-11T05:18:19+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+          "link": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+          "source": "BleepingComputer",
+          "published": "2026-12-11T04:39:59+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+          "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+          "source": "The Hacker News",
+          "published": "2026-12-11T03:44:25+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-147577"
+          ]
+        },
+        {
+          "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+          "link": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+          "source": "The Hacker News",
+          "published": "2026-12-11T03:18:28+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-0342"
+          ]
+        },
+        {
+          "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+          "link": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+          "source": "BleepingComputer",
+          "published": "2026-12-11T02:14:11+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-147577"
+          ]
+        },
+        {
+          "title": "Nestlé confirms cyberattack impacting customer, partner data",
+          "link": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+          "source": "BleepingComputer",
+          "published": "2026-12-10T23:04:41+09:00",
+          "highlight": true,
+          "cves": []
+        }
+      ]
+    }
+  ],
+  "total": 47
+}
