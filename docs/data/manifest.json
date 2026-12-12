@@ -1,7 +1,16 @@
 {
  "version": 1,
- "latest": "2026-12-11",
+ "latest": "2026-12-12",
  "items": [
+  {
+   "cat": "daily",
+   "date": "2026-12-12",
+   "title": "2026년 12월 12일 (토)",
+   "url": "daily/2026-12-12.html",
+   "headline": "Goddamn 랜섬웨어 분석 보고서",
+   "total": 43,
+   "major": 27
+  },
   {
    "cat": "daily",
    "date": "2026-12-11",
