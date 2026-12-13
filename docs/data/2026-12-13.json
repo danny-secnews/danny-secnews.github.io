@@ -1,0 +1,275 @@
+{
+  "generated_at": "2026-12-13T19:15:31.383721+09:00",
+  "date": "2026-12-13",
+  "categories": [
+    {
+      "id": "kisa",
+      "name": "KISA 보안공지·취약점",
+      "emoji": "🚨",
+      "items": [
+        {
+          "title": "텔레그램 Mini App 악용 계정탈취 피싱 주의 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73324",
+          "source": "KISA 보안공지",
+          "published": "2026-12-12T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "name": "개인정보보호 동향",
+      "emoji": "🛡️",
+      "items": [
+        {
+          "title": "[이슈 체크] 한ㆍ미 사이버안보 전략의 차이…美 이행 기한·제재 감면 명문화, 韓 세부 실행계획 과제",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210212",
+          "source": "데일리시큐",
+          "published": "2026-12-13T18:00:49+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "식약처, 공공데이터 개방 과정서 개인정보 118건 노출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147965",
+          "source": "보안뉴스",
+          "published": "2026-12-13T15:15:39+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "보이저엑스, 12일 개인정보 유출 추가 공지…현금영수증 발급정보까지 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210211",
+          "source": "데일리시큐",
+          "published": "2026-12-13T11:49:52+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "식약처, 공공데이터 API서 개인정보 118건 유출…민간 플랫폼으로까지 확산",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210210",
+          "source": "데일리시큐",
+          "published": "2026-12-13T10:44:05+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "라이언에어 결제 위탁사 해킹…승객 약 50만 명 이름·예약번호 노출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210208",
+          "source": "데일리시큐",
+          "published": "2026-12-13T03:01:07+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "풀무원 해킹, 57만 명 개인정보 유출…공동현관 비밀번호도 5,800건",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210207",
+          "source": "데일리시큐",
+          "published": "2026-12-13T02:52:10+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[단독] 언론중재위원회 전자신청시스템 해킹…OS 취약점 악용해 DB 접근",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210204",
+          "source": "데일리시큐",
+          "published": "2026-12-13T02:00:35+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "행복ICT 해킹 피해 확대…세종로컬푸드 농가 개인정보·정산계좌 유출 등 공식 확인",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210203",
+          "source": "데일리시큐",
+          "published": "2026-12-13T01:50:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "풀무원, 고객 개인정보 유출... ‘공동현관 비밀번호’도",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147962",
+          "source": "보안뉴스",
+          "published": "2026-12-12T15:41:44+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "일본 라쿠텐증권, 자산정보 유출 고객에 1인당 2,000엔 지급…약 271만 건 대상",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210199",
+          "source": "데일리시큐",
+          "published": "2026-12-12T15:17:32+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "기아샵 고객 90만명 차량정보 유출... NHN클라우드 해킹 여파",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147960",
+          "source": "보안뉴스",
+          "published": "2026-12-12T14:18:16+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "웅진씽크빅 해킹 피해 확대…12일 공지서 개인정보 5,441건·교사 및 임직원 인사정보 유출 확인",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210197",
+          "source": "데일리시큐",
+          "published": "2026-12-12T14:03:13+09:00",
+          "highlight": true,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내 보안뉴스",
+      "emoji": "🇰🇷",
+      "items": [
+        {
+          "title": "직원 사칭한 해커에 클라우드 기록 털려... 미국 텍사스 은행, 고객정보 유출에 금전 협박까지",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147899",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-13T12:45:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "클라우드플레어, 저작권 차단 명령에 벨기에에서 1.1.1.1 철수",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147933",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-13T12:15:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "깃허브, 5월 해킹으로 복사된 내부 저장소 약 4,300개…초기 집계보다 500개 늘어",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210209",
+          "source": "데일리시큐",
+          "published": "2026-12-13T03:04:45+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "극동대 해킹 여파…보안 점검 과정서 교내 인터넷·정보시스템 접속 장애",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210205",
+          "source": "데일리시큐",
+          "published": "2026-12-13T02:09:50+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "‘텔레그램 채팅방 이전합니다’ 피싱 주의보... 로그인 코드 입력 유도해 계정탈취",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147961",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-12T15:12:11+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "한국정보보호학회 송년회 성료... 2027년 학회장 이정현 교수 추대",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147966",
+          "source": "보안뉴스",
+          "published": "2026-12-13T14:00:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "결함 공개 직후 미끼 서버에 날아든 악성 요청... 이반티 ITSM 겨냥 공격 시도 포착",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147898",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-13T11:41:56+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "체코 내무부, 사이버 공격 탐지 후 시스템 차단…여권·신분증 창구 업무도 중단",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210200",
+          "source": "데일리시큐",
+          "published": "2026-12-12T15:23:28+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "정보보안 꿈나무 곽도훈 학생, 구글 크롬 보안 취약점 발견…구글 취약점 보상 프로그램서 실력 입증",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210198",
+          "source": "데일리시큐",
+          "published": "2026-12-12T14:57:21+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "해외 주요 이슈",
+      "emoji": "🌐",
+      "items": [
+        {
+          "title": "EVE Online data breach exposes players' real-world identities",
+          "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+          "source": "BleepingComputer",
+          "published": "2026-12-13T02:50:56+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+          "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+          "source": "The Hacker News",
+          "published": "2026-12-12T19:53:27+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+          "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+          "source": "The Hacker News",
+          "published": "2026-12-13T15:14:43+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+          "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+          "source": "BleepingComputer",
+          "published": "2026-12-13T00:16:54+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+          "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+          "source": "BleepingComputer",
+          "published": "2026-12-12T23:10:19+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+          "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+          "source": "The Hacker News",
+          "published": "2026-12-12T20:48:35+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+          "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+          "source": "The Hacker News",
+          "published": "2026-12-12T19:10:06+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+          "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+          "source": "The Hacker News",
+          "published": "2026-12-12T18:44:28+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    }
+  ],
+  "total": 30
+}
