@@ -1,7 +1,16 @@
 {
  "version": 1,
- "latest": "2026-12-14",
+ "latest": "2026-12-16",
  "items": [
+  {
+   "cat": "daily",
+   "date": "2026-12-16",
+   "title": "2026년 12월 16일 (수)",
+   "url": "daily/2026-12-16.html",
+   "headline": "최근 침해사고 급증에 따른 기업 보안점검 권고",
+   "total": 39,
+   "major": 33
+  },
   {
    "cat": "daily",
    "date": "2026-12-14",

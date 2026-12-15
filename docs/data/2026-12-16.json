@@ -1,0 +1,357 @@
+{
+  "generated_at": "2026-12-16T02:01:39.746908+09:00",
+  "date": "2026-12-16",
+  "categories": [
+    {
+      "id": "kisa",
+      "name": "KISA 보안공지·취약점",
+      "emoji": "🚨",
+      "items": [
+        {
+          "title": "최근 침해사고 급증에 따른 기업 보안점검 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73325",
+          "source": "KISA 보안공지",
+          "published": "2026-12-14T23:59:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "SolarWinds 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73327",
+          "source": "KISA 보안공지",
+          "published": "2026-12-14T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Apache 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73326",
+          "source": "KISA 보안공지",
+          "published": "2026-12-14T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "name": "개인정보보호 동향",
+      "emoji": "🛡️",
+      "items": [
+        {
+          "title": "인천공항 자회사 잇단 해킹 피해…더존비즈온 클라우드 보안 도마 위",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210265",
+          "source": "데일리시큐",
+          "published": "2026-12-15T22:39:43+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[전승재의 Law & Privacy] AI발 해킹 시대, 개인정보보호법이 예방의 성과를 읽어내려면",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148020",
+          "source": "보안뉴스",
+          "published": "2026-12-15T17:11:06+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "러시아 국가 차원 대영국 사이버 공격 첫 확인... 영국, 에너지 부문 노린 FSB 16센터 제재",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147999",
+          "source": "보안뉴스",
+          "published": "2026-12-15T16:00:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "아트박스 온라인몰 ‘품(POOM)’ 해킹…회원 약 4만6천명 개인정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210262",
+          "source": "데일리시큐",
+          "published": "2026-12-15T15:10:44+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "정부, 사이버위기 경보 ‘주의’로 상향…공공기관 비상대응태세 강화",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210259",
+          "source": "데일리시큐",
+          "published": "2026-12-15T14:31:15+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "금감원, ‘디지털금융보안국’ 신설 추진…AI 해킹 대응·금융권 보안감독 강화",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210257",
+          "source": "데일리시큐",
+          "published": "2026-12-15T14:21:03+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "스노우피크 일본 본사 시스템 침해…한국 회원정보 유출 가능성 확인",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210255",
+          "source": "데일리시큐",
+          "published": "2026-12-15T13:57:39+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "슈퍼마켓 700곳 냉장설비 교란한 배후... EU, 이란 혁명수비대 사이버 부대와 간부 3명 제재",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147997",
+          "source": "보안뉴스",
+          "published": "2026-12-15T12:00:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "제주도시가스 랜섬웨어 공격 피해…고객 개인정보·자동이체 계좌정보 유출 가능성",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210250",
+          "source": "데일리시큐",
+          "published": "2026-12-15T11:55:33+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "한미약품그룹, 해킹으로 고객·주주 개인정보 유출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148014",
+          "source": "보안뉴스",
+          "published": "2026-12-15T10:55:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "법무부, 하위 홈페이지 노린 해킹 공격 당해... 외국인 1.2만명 유출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147996",
+          "source": "보안뉴스",
+          "published": "2026-12-15T09:21:11+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "힐리언스 선마을 ERP 시스템 해킹…임직원·협력사 개인정보 유출 가능성",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210240",
+          "source": "데일리시큐",
+          "published": "2026-12-15T08:12:17+09:00",
+          "highlight": true,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내 보안뉴스",
+      "emoji": "🇰🇷",
+      "items": [
+        {
+          "title": "[단독] 해킹조직 나이트스파이어, CGN코리아홀딩스 해킹 주장…발전소 계약·입찰정보 등 353GB 탈취 주장, 관계기관 조사 필요",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210264",
+          "source": "데일리시큐",
+          "published": "2026-12-15T16:10:51+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[이슈체크] 랜섬웨어 조직 메타인크립터가 지목한 국내 기업 3곳, 다우오피스 이용 정황…11월 해킹 사건과 연관성 조사 필요",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210263",
+          "source": "데일리시큐",
+          "published": "2026-12-15T15:46:38+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "‘스캠’ 추정 랜섬웨어, 국내 5곳 기업 공격 주장... 한싹·KCC 인포 등",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148018",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-15T14:55:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "NHN클라우드, 광주 리전 해킹사고 이후 보안 조치…22일 판교 리전 SSL VPN 장비 교체 예정",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210256",
+          "source": "데일리시큐",
+          "published": "2026-12-15T14:10:24+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[긴급] 랜섬웨어 조직 메타인크립터, 보안기업 한싹·KCC정보통신 등 국내 기업 5곳 해킹 주장",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210247",
+          "source": "데일리시큐",
+          "published": "2026-12-15T10:57:38+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "딜로이트 미국 법인 침해사고 발생…직원 급여자료 무단 접근 확인",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210245",
+          "source": "데일리시큐",
+          "published": "2026-12-15T10:35:42+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "일본 JBCC 클라우드 침해…협력사 16곳·고객사 42곳 API 키 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210244",
+          "source": "데일리시큐",
+          "published": "2026-12-15T10:25:39+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "미 특허상표청, 서버 침입 확인…아르텍스 공격 기록엔 미 정부 서버 81대",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210243",
+          "source": "데일리시큐",
+          "published": "2026-12-15T10:19:44+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "12개국, 아키라 랜섬웨어 서버·도메인 300개 이상 압수·차단",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210242",
+          "source": "데일리시큐",
+          "published": "2026-12-15T10:14:46+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "1200억원 ‘보안특파모’ 연계사업 들여다보니... 국내 보안 기업 도약 기회 열릴까",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148021",
+          "source": "보안뉴스",
+          "published": "2026-12-15T17:35:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "‘2026 카이스트 KCAMP 어워드’ 시상식 성료... 경영·기술·사회공헌 리더 3인 수상",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148019",
+          "source": "보안뉴스",
+          "published": "2026-12-15T17:22:49+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "공식 설치 파일에 악성코드가... 이메일 앱 메일버드 넥스트, 윈도용 파일 일부 변조",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148001",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-15T17:00:00+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "해외 주요 이슈",
+      "emoji": "🌐",
+      "items": [
+        {
+          "title": "Trend Micro discloses data breach after NemesIIS attacks",
+          "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+          "source": "BleepingComputer",
+          "published": "2026-12-16T01:00:30+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+          "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+          "source": "The Hacker News",
+          "published": "2026-12-15T21:35:00+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-141110"
+          ]
+        },
+        {
+          "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
+          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
+          "source": "CISA Advisories",
+          "published": "2026-12-15T21:00:00+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-98432"
+          ]
+        },
+        {
+          "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
+          "source": "CISA Advisories",
+          "published": "2026-12-15T21:00:00+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-127148"
+          ]
+        },
+        {
+          "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+          "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+          "source": "The Hacker News",
+          "published": "2026-12-15T18:27:30+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-14274"
+          ]
+        },
+        {
+          "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+          "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+          "source": "BleepingComputer",
+          "published": "2026-12-15T17:55:30+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-142748"
+          ]
+        },
+        {
+          "title": "Barnes & Noble discloses data breach exposing customer info",
+          "link": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+          "source": "BleepingComputer",
+          "published": "2026-12-15T16:29:12+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+          "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+          "source": "The Hacker News",
+          "published": "2026-12-15T01:52:05+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+          "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+          "source": "BleepingComputer",
+          "published": "2026-12-15T01:36:17+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Backup is now a security control: Building the 2027 MSP stack",
+          "link": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+          "source": "BleepingComputer",
+          "published": "2026-12-15T00:01:11+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+          "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+          "source": "The Hacker News",
+          "published": "2026-12-14T22:16:33+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+          "link": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+          "source": "BleepingComputer",
+          "published": "2026-12-16T01:18:25+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    }
+  ],
+  "total": 39
+}
