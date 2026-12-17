@@ -1,0 +1,355 @@
+{
+  "generated_at": "2026-12-17T12:31:01.791484+09:00",
+  "date": "2026-12-17",
+  "categories": [
+    {
+      "id": "kisa",
+      "name": "KISA 보안공지·취약점",
+      "emoji": "🚨",
+      "items": [
+        {
+          "title": "Oracle 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73329",
+          "source": "KISA 보안공지",
+          "published": "2026-12-16T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "IIS NET 취약점 보안점검 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73328",
+          "source": "KISA 보안공지",
+          "published": "2026-12-16T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "name": "개인정보보호 동향",
+      "emoji": "🛡️",
+      "items": [
+        {
+          "title": "광안이앤씨 해킹 사고 발생…주민등록번호·계좌번호 등 개인정보 유출 가능성",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210296",
+          "source": "데일리시큐",
+          "published": "2026-12-17T10:54:59+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "“외부 솔루션 하나로 수십 기업 해킹 도미노”... 2026년 사고 1위 ‘공급망 침해’",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148062",
+          "source": "보안뉴스",
+          "published": "2026-12-17T10:49:41+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "기업 교육 플랫폼 겟스마트 해킹…외부 클라우드 접근 키 유출로 회원정보 탈취",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210290",
+          "source": "데일리시큐",
+          "published": "2026-12-17T08:06:31+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[단독] 다크웹에 '국내 대형 물류 운송 기업 배송정보 1천만건 판매’ 게시물 등장…진위 여부 파악 필요",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210287",
+          "source": "데일리시큐",
+          "published": "2026-12-16T17:28:11+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "스마일게이트,이용자 개인정보 6935건 유출... 내부 시스템 비정상 접근",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148047",
+          "source": "보안뉴스",
+          "published": "2026-12-16T15:46:26+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "“대학 개인정보보호는 ‘총장’ 책임”... 개인정보위, 간담회 개최",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148044",
+          "source": "보안뉴스 공공·정책",
+          "published": "2026-12-16T15:36:23+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "효성에프엠에스 해킹 여파 확산…테이블오더 업체 메뉴잇 고객정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210284",
+          "source": "데일리시큐",
+          "published": "2026-12-16T14:55:37+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "스마일게이트 내부 시스템 해킹…이용자 이메일·회원번호 유출 확인",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210283",
+          "source": "데일리시큐",
+          "published": "2026-12-16T14:45:31+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[배종찬의 보안 빅데이터] 우리 아파트 공동현관 비밀번호는 안전한가",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148039",
+          "source": "보안뉴스",
+          "published": "2026-12-16T14:40:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[카드뉴스] \"등기우편 반송·주소지 불명 확인하세요\"… 이름·주소 털린 73만 명 노리는 스미싱 주의보",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148041",
+          "source": "보안뉴스",
+          "published": "2026-12-16T14:09:20+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "새 안드로이드 기기도 안심 못 한다…사전 설치 악성코드 감염 탐지 2배 이상 증가",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210279",
+          "source": "데일리시큐",
+          "published": "2026-12-16T13:04:16+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "나이스정보통신, 16일 지역화폐 카드정보 유출 의심 공지…7개 지자체 1만3516건 조사",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210272",
+          "source": "데일리시큐",
+          "published": "2026-12-16T12:23:31+09:00",
+          "highlight": true,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내 보안뉴스",
+      "emoji": "🇰🇷",
+      "items": [
+        {
+          "title": "나이스정보통신 해킹 여파로 공주페이 이용자 622명 카드정보 유출 의심",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210298",
+          "source": "데일리시큐",
+          "published": "2026-12-17T11:59:20+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "나이스정보통신 해킹 여파…온통대전 카드정보 1만2259건 유출 가능성",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210297",
+          "source": "데일리시큐",
+          "published": "2026-12-17T11:24:50+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "VMware Tools 인증 우회 취약점, 랜섬웨어 공격에도 악용…가상머신 보안 주의",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210294",
+          "source": "데일리시큐",
+          "published": "2026-12-17T09:47:37+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2023-20867"
+          ]
+        },
+        {
+          "title": "8년간 숨어 있던 리눅스 커널 취약점…일반 사용자도 최고 관리자 권한 획득 가능",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210293",
+          "source": "데일리시큐",
+          "published": "2026-12-17T09:40:31+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-145930"
+          ]
+        },
+        {
+          "title": "VMware v센터 인증 우회 취약점 실제 악용…공격자, 관리자 계정 만들고 서명키 탈취",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210292",
+          "source": "데일리시큐",
+          "published": "2026-12-17T09:28:32+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-123903"
+          ]
+        },
+        {
+          "title": "구글, 사이버보안 AI ‘제미나이 티타늄’ 공개…48시간 만에 제로데이 100건 이상 발견",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210291",
+          "source": "데일리시큐",
+          "published": "2026-12-17T09:11:38+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[긴급] 시스코 VPN 최고 위험도 취약점 CVSS 10.0…국내 기업·기관 긴급 패치 및 조사 필요",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210289",
+          "source": "데일리시큐",
+          "published": "2026-12-17T07:34:49+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "티오리 ‘진트’ 팀, 오라클 DB서 24년 간 잠복한 치명적 취약점 발견",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148049",
+          "source": "보안뉴스",
+          "published": "2026-12-16T16:56:31+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-127507"
+          ]
+        },
+        {
+          "title": "악질 랜섬웨어 ‘아키라’, 유로폴 국제 공조에도 ‘정보 협박’ 계속됐다",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148046",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-16T15:43:23+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "티오리 진트(Xint), 24년간 숨어 있던 오라클 DB 치명적 제로데이 발견",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210285",
+          "source": "데일리시큐",
+          "published": "2026-12-16T15:36:36+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-127507"
+          ]
+        },
+        {
+          "title": "스페인 결제업체 레드시스 해킹... 카드 약 50만 장 번호·보안 코드 유출 가능성",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148031",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-16T15:00:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "금융보안원, 중소금융사 380곳 보안 지원 본격화…이달부터 24시간 관제 착수",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210274",
+          "source": "데일리시큐",
+          "published": "2026-12-16T12:33:43+09:00",
+          "highlight": true,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "해외 주요 이슈",
+      "emoji": "🌐",
+      "items": [
+        {
+          "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+          "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+          "source": "BleepingComputer",
+          "published": "2026-12-17T10:34:34+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+          "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+          "source": "BleepingComputer",
+          "published": "2026-12-17T07:32:21+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Hostelworld data breach exposes guest bookings, contact details",
+          "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+          "source": "BleepingComputer",
+          "published": "2026-12-17T06:37:40+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+          "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+          "source": "BleepingComputer",
+          "published": "2026-12-17T04:04:36+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+          "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+          "source": "The Hacker News",
+          "published": "2026-12-17T03:49:03+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-131524"
+          ]
+        },
+        {
+          "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+          "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+          "source": "The Hacker News",
+          "published": "2026-12-17T01:56:17+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+          "source": "CISA Advisories",
+          "published": "2026-12-16T21:00:00+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2022-0342"
+          ]
+        },
+        {
+          "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+          "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+          "source": "The Hacker News",
+          "published": "2026-12-16T19:24:02+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-120017"
+          ]
+        },
+        {
+          "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+          "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+          "source": "BleepingComputer",
+          "published": "2026-12-16T17:29:14+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+          "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+          "source": "BleepingComputer",
+          "published": "2026-12-16T16:19:18+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Resy dining reservation service taken offline after security incident",
+          "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+          "source": "BleepingComputer",
+          "published": "2026-12-17T05:46:03+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+          "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+          "source": "BleepingComputer",
+          "published": "2026-12-17T05:42:34+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    }
+  ],
+  "total": 38
+}
