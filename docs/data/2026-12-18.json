@@ -1,0 +1,355 @@
+{
+  "generated_at": "2026-12-18T11:42:35.108600+09:00",
+  "date": "2026-12-18",
+  "categories": [
+    {
+      "id": "kisa",
+      "name": "KISA 보안공지·취약점",
+      "emoji": "🚨",
+      "items": [
+        {
+          "title": "Trellix 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73332",
+          "source": "KISA 보안공지",
+          "published": "2026-12-18T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Cisco 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73331",
+          "source": "KISA 보안공지",
+          "published": "2026-12-17T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Apache 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73330",
+          "source": "KISA 보안공지",
+          "published": "2026-12-17T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "name": "개인정보보호 동향",
+      "emoji": "🛡️",
+      "items": [
+        {
+          "title": "부킹닷컴 본인확인 위탁사 침해…신분증 정보·인증용 이미지 노출 가능성",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210339",
+          "source": "데일리시큐",
+          "published": "2026-12-18T11:21:17+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "올해 개인정보 유출 사고 3배 껑충... 정부, 침해 신고·유출 신고 드디어 통합",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148082",
+          "source": "보안뉴스 공공·정책",
+          "published": "2026-12-18T10:53:49+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "외교부, 해외안전여행 앱 여권번호 수집 중단…개인정보 보관기간 2년서 72시간으로 단축",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210336",
+          "source": "데일리시큐",
+          "published": "2026-12-18T09:10:36+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "콘텐츠 플랫폼 라이키, 믹스패널 해킹 여파로 이용자 개인정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210335",
+          "source": "데일리시큐",
+          "published": "2026-12-18T08:43:54+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "게임사 모비릭스 해킹…임직원·게임 이용자 개인정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210334",
+          "source": "데일리시큐",
+          "published": "2026-12-18T08:32:13+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "미국 대형 보험사 잇따라 해킹…메트라이프·애신·올스테이트 침해사고 공개",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210331",
+          "source": "데일리시큐",
+          "published": "2026-12-17T23:50:20+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "스위스 명품 시계 브랜드 오메가 미국 법인 해킹…고객 이름·전화번호·구매금액 유출 정황",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210330",
+          "source": "데일리시큐",
+          "published": "2026-12-17T23:41:15+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "금융위, 잇따른 은행권 해킹에 5대 금융지주·은행 소집…보안 대책 재점검",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210322",
+          "source": "데일리시큐",
+          "published": "2026-12-17T22:40:03+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "개인정보위, AI 해킹·양자컴퓨팅 위협 대응 강화…내년 기술개발 예산 182억원",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210319",
+          "source": "데일리시큐",
+          "published": "2026-12-17T22:24:26+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "패스트뷰 콘텐츠 유통 플랫폼 ‘뷰어스’ 해킹…파트너사 관리자 계정정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210318",
+          "source": "데일리시큐",
+          "published": "2026-12-17T22:17:07+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "스마트 사료관리 플랫폼 마이피드 해킹…회원·사전등록자 개인정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210317",
+          "source": "데일리시큐",
+          "published": "2026-12-17T22:07:16+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "AI 학습 플랫폼 콴다 해킹…9,490명 개인정보 유출, AI 튜터 대화 내용까지 노출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210314",
+          "source": "데일리시큐",
+          "published": "2026-12-17T17:12:58+09:00",
+          "highlight": true,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내 보안뉴스",
+      "emoji": "🇰🇷",
+      "items": [
+        {
+          "title": "플레인비트, KISA 사이버보안전문단 4년 연속 우수 연구 선정…올해 최우수·우수 동시 수상",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210340",
+          "source": "데일리시큐",
+          "published": "2026-12-18T11:34:53+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "랜섬웨어보다 무서운 데이터 파괴 공격…이스라엘 기업 노린 ‘랜드리퍼’",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210332",
+          "source": "데일리시큐",
+          "published": "2026-12-17T23:56:37+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "포티넷 포티웹 인증 우회 취약점 실제 악용…관리자 계정 생성·인증정보 탈취",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210328",
+          "source": "데일리시큐",
+          "published": "2026-12-17T23:32:40+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-142383"
+          ]
+        },
+        {
+          "title": "미국 법무부도 뚫렸다…AI 해킹 도구 ‘아르텍스’에 긴급통신 시스템 침해",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210326",
+          "source": "데일리시큐",
+          "published": "2026-12-17T23:21:50+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "KISA·현대해상, 중소기업 해킹 예방부터 피해 보상까지 지원…사이버보험 연계",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210320",
+          "source": "데일리시큐",
+          "published": "2026-12-17T22:31:24+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "티머니모빌리티도 해킹…결제내역 8만6,734건·가맹점·임직원 정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210315",
+          "source": "데일리시큐",
+          "published": "2026-12-17T17:19:20+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "SC제일은행 고객 정보 236명 유출... 인터넷뱅킹 부가서비스 노린 해킹",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148068",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-17T13:47:19+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "그룹아이비, 13개국 아키라 랜섬웨어 합동 수사 지원...서버 300개 차단",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210301",
+          "source": "데일리시큐",
+          "published": "2026-12-17T13:28:02+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "KISA·현대해상, 부산 지역 중소기업 보안 역량 강화 지원",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148055",
+          "source": "보안뉴스",
+          "published": "2026-12-17T12:00:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "나이스정보통신 해킹 여파로 공주페이 이용자 622명 카드정보 유출 의심",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210298",
+          "source": "데일리시큐",
+          "published": "2026-12-17T11:59:20+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "나이스정보통신 해킹 여파…온통대전 카드정보 1만2259건 유출 가능성",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210297",
+          "source": "데일리시큐",
+          "published": "2026-12-17T11:24:50+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "VMware Tools 인증 우회 취약점, 랜섬웨어 공격에도 악용…가상머신 보안 주의",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210294",
+          "source": "데일리시큐",
+          "published": "2026-12-17T09:47:37+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2023-20867"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "해외 주요 이슈",
+      "emoji": "🌐",
+      "items": [
+        {
+          "title": "Booking.com warns of third-party breach exposing ID verification data",
+          "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+          "source": "BleepingComputer",
+          "published": "2026-12-18T05:19:23+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Redis suffers security breach exposing customer database backups",
+          "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+          "source": "BleepingComputer",
+          "published": "2026-12-18T04:24:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+          "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+          "source": "BleepingComputer",
+          "published": "2026-12-18T00:01:11+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+          "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+          "source": "The Hacker News",
+          "published": "2026-12-17T23:49:19+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "TikTok fined $2 bilion in Europe over addictive design",
+          "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+          "source": "BleepingComputer",
+          "published": "2026-12-17T22:24:48+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Crebri Technologies ERP",
+          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+          "source": "CISA Advisories",
+          "published": "2026-12-17T21:00:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+          "source": "CISA Advisories",
+          "published": "2026-12-17T21:00:00+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-133146"
+          ]
+        },
+        {
+          "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+          "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+          "source": "The Hacker News",
+          "published": "2026-12-17T17:01:26+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+          "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+          "source": "The Hacker News",
+          "published": "2026-12-17T16:14:15+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+          "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+          "source": "The Hacker News",
+          "published": "2026-12-17T14:16:22+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-142383"
+          ]
+        },
+        {
+          "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+          "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+          "source": "BleepingComputer",
+          "published": "2026-12-17T10:34:34+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+          "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+          "source": "BleepingComputer",
+          "published": "2026-12-17T07:32:21+09:00",
+          "highlight": true,
+          "cves": []
+        }
+      ]
+    }
+  ],
+  "total": 39
+}
