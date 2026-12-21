@@ -1,0 +1,259 @@
+{
+  "generated_at": "2026-12-21T11:38:28.059121+09:00",
+  "date": "2026-12-21",
+  "categories": [
+    {
+      "id": "kisa",
+      "name": "KISA 보안공지·취약점",
+      "emoji": "🚨",
+      "items": [
+        {
+          "title": "Obsoft 랜섬웨어 분석 보고서",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000127&searchWrd=&menuNo=205021&pageIndex=1&categoryCode=&nttId=73338",
+          "source": "KISA 보고서·가이드",
+          "published": "2026-12-21T23:59:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "F5 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73340",
+          "source": "KISA 보안공지",
+          "published": "2026-12-21T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Ascensio System 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73339",
+          "source": "KISA 보안공지",
+          "published": "2026-12-21T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "name": "개인정보보호 동향",
+      "emoji": "🛡️",
+      "items": [
+        {
+          "title": "한수원 1만7천명·산업인력공단 8만명 개인정보 유출…공공기관 해킹 잇따라",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210385",
+          "source": "데일리시큐",
+          "published": "2026-12-21T08:39:42+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "한수원, 시스템 침해로 임직원 1만7000명 정보 유출... 전자조달 시스템 인증 취약점 노려",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148117",
+          "source": "보안뉴스",
+          "published": "2026-12-20T20:05:12+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "보름 사이에 수정 공지 6번... 웅진씽크빅 개인정보 유출 어디까지?",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148115",
+          "source": "보안뉴스",
+          "published": "2026-12-20T16:28:42+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "일본 온라인 서점 ‘e-hon’ 해킹…회원 300만명 개인정보 유출 가능성",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210382",
+          "source": "데일리시큐",
+          "published": "2026-12-20T14:22:58+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "일본 도쿄전력 위탁 법률사무소 해킹…핵물질 방호 조사 대상자 개인정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210381",
+          "source": "데일리시큐",
+          "published": "2026-12-20T14:16:37+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "일본 가전유통 대기업 노지마 해킹…고객정보 최대 1,848만건 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210380",
+          "source": "데일리시큐",
+          "published": "2026-12-20T14:10:38+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "일본 돈키호테 그룹 전자결제 서비스 해킹…고객정보 약 75만건 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210379",
+          "source": "데일리시큐",
+          "published": "2026-12-20T13:57:04+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "팬박스 해킹…기존 회원 전원 개인정보 유출 대상, 관리자 평문 비밀번호까지 노출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210378",
+          "source": "데일리시큐",
+          "published": "2026-12-20T13:36:41+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "NHN클라우드, 해킹 사고 공지 정정…GPU 취약점 내용 삭제·고객사 개인정보 유출 확인",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210377",
+          "source": "데일리시큐",
+          "published": "2026-12-20T13:27:10+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "님블바이츠 ‘슈퍼비’ 게임 서버 해킹…암호화폐 지갑 주소·채팅·결제정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210376",
+          "source": "데일리시큐",
+          "published": "2026-12-20T13:08:40+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "탈잉, 외부 서비스 해킹으로 회원 101명 개인정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210375",
+          "source": "데일리시큐",
+          "published": "2026-12-20T13:04:56+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "웅진씽크빅 해킹 피해 또 확대…암호화된 주민등록번호·계좌정보까지 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210374",
+          "source": "데일리시큐",
+          "published": "2026-12-20T12:56:57+09:00",
+          "highlight": true,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내 보안뉴스",
+      "emoji": "🇰🇷",
+      "items": [
+        {
+          "title": "[연재기획 8회] 2026년 보안 잔혹사… 한전 152만 명 유출과 공시·규제 강화까지, 기업을 지키는 확실한 명분 ‘제이탑스(J-TOPS)’",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210387",
+          "source": "데일리시큐",
+          "published": "2026-12-21T11:07:17+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "고비 스마트홈 보안 결함…다른 이용자의 조명까지 원격제어 가능",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210383",
+          "source": "데일리시큐",
+          "published": "2026-12-20T14:40:07+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "대기업도 사이버 침해 피해 폭증... 이달 신고 작년보다 9.7배 늘어",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148113",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-20T10:09:29+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "지란지교시큐리티, 양자전환 사업 본격화…PQC 인증시스템 ‘퀀텀시프트 CA’ 출시",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210389",
+          "source": "데일리시큐",
+          "published": "2026-12-21T11:21:18+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "유니온바이오메트릭스, 융합보안 솔루션 ‘오피스가드’ 1월 상용화",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210388",
+          "source": "데일리시큐",
+          "published": "2026-12-21T11:09:57+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "엑스게이트, QKD 연동 양자보안 VPN 실증 성공",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148126",
+          "source": "보안뉴스",
+          "published": "2026-12-21T11:04:03+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "오마다, 국내 파트너 40명 함께 한 중국 선전 ‘2026 Omada Expert 스터디 트립’ 성료",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148116",
+          "source": "보안뉴스",
+          "published": "2026-12-21T10:51:27+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "[김승주 교수 칼럼] AI 해킹의 시대, 우리 전자정부도 프로그래밍 언어부터 바꿔야 한다",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210386",
+          "source": "데일리시큐",
+          "published": "2026-12-21T09:05:48+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "CTI 업계, 모의해킹 속속 출시 왜?... “노이즈 거른 알맹이 보안”",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148109",
+          "source": "보안뉴스",
+          "published": "2026-12-21T08:10:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "MS 사장 ‘60일 내 기반시설 교란’ 경고... 미·영·EU 대책 마련 총력전 속 국내 현실은?",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148118",
+          "source": "보안뉴스",
+          "published": "2026-12-20T22:40:36+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "6개월 시간 벌었다... 미국 하원, 해외정보감시법 702조 단기 연장안 가결",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148085",
+          "source": "보안뉴스",
+          "published": "2026-12-20T15:25:29+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "금융권, 양자 위협에 공동 대응 나선다... PQC 전환 등 논의",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148114",
+          "source": "보안뉴스",
+          "published": "2026-12-20T15:19:45+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "해외 주요 이슈",
+      "emoji": "🌐",
+      "items": [
+        {
+          "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+          "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+          "source": "BleepingComputer",
+          "published": "2026-12-21T00:26:44+09:00",
+          "highlight": true,
+          "cves": []
+        }
+      ]
+    }
+  ],
+  "total": 28
+}
