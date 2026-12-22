@@ -1,0 +1,359 @@
+{
+  "generated_at": "2026-12-22T13:10:38.009385+09:00",
+  "date": "2026-12-22",
+  "categories": [
+    {
+      "id": "kisa",
+      "name": "KISA 보안공지·취약점",
+      "emoji": "🚨",
+      "items": [
+        {
+          "title": "Obsoft 랜섬웨어 분석 보고서",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000127&searchWrd=&menuNo=205021&pageIndex=1&categoryCode=&nttId=73338",
+          "source": "KISA 보고서·가이드",
+          "published": "2026-12-21T23:59:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "2026년 사이버 위협 정보 분석·공유 시스템(C-TAS) 활용 우수사례집",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000127&searchWrd=&menuNo=205021&pageIndex=1&categoryCode=&nttId=73341",
+          "source": "KISA 보고서·가이드",
+          "published": "2026-12-22T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "F5 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73340",
+          "source": "KISA 보안공지",
+          "published": "2026-12-21T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Ascensio System 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73339",
+          "source": "KISA 보안공지",
+          "published": "2026-12-21T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "name": "개인정보보호 동향",
+      "emoji": "🛡️",
+      "items": [
+        {
+          "title": "소노스테이션 해킹 피해 확대…협력사 임직원 이어 일반 회원 개인정보도 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210430",
+          "source": "데일리시큐",
+          "published": "2026-12-22T12:18:53+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "준오헤어 홈페이지 해킹…고객 개인정보·상품 주문내역·배송정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210428",
+          "source": "데일리시큐",
+          "published": "2026-12-22T12:03:38+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "네슬레코리아, 사이버 공격으로 개인정보 유출…입사지원 정보도 포함",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210427",
+          "source": "데일리시큐",
+          "published": "2026-12-22T12:01:35+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "이민정책연구원, 더존비즈온 그룹웨어 해킹 여파…개인정보 11개 항목 유출 가능성",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210418",
+          "source": "데일리시큐",
+          "published": "2026-12-22T09:59:35+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "영국 국세청, 데이터센터 이전 앞두고 패치 미뤘다가 850만 명 개인정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210417",
+          "source": "데일리시큐",
+          "published": "2026-12-22T08:58:12+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "영어교육 플랫폼 리드앤톡 해킹 사고…회원 개인정보 노출 우려",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210416",
+          "source": "데일리시큐",
+          "published": "2026-12-22T08:47:10+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "‘네메스IIS’ 취약점 공격 국내 확산... 한미약품 등 20여 기업·기관·언론사까지",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148151",
+          "source": "보안뉴스",
+          "published": "2026-12-22T08:15:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "유럽 고속철도 유로스타 해킹…승객 개인정보·여행 예약정보 유출 가능성",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210412",
+          "source": "데일리시큐",
+          "published": "2026-12-22T02:33:54+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "메가존 호스팅케이알 해킹…고객 이름·이메일·도메인 정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210411",
+          "source": "데일리시큐",
+          "published": "2026-12-22T02:26:58+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "개인정보위, 각 부처 개인정보보호책임자(CPO)들과 공공부문 개인정보 유출 대응 강화 N",
+          "link": "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12743",
+          "source": "개인정보보호위원회 보도자료",
+          "published": "2026-12-21T23:59:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "커플 앱 ‘비트윈’ 해킹…이용자 개인정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210410",
+          "source": "데일리시큐",
+          "published": "2026-12-21T19:51:11+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "여행 플랫폼 ‘노는법’ 해킹…주민등록번호·환불계좌 등 개인정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210409",
+          "source": "데일리시큐",
+          "published": "2026-12-21T19:48:01+09:00",
+          "highlight": true,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내 보안뉴스",
+      "emoji": "🇰🇷",
+      "items": [
+        {
+          "title": "세이퍼존, 다단계 AI 분석 ‘이메일 스팸 차단 방화벽’ 출시",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148170",
+          "source": "보안뉴스",
+          "published": "2026-12-22T12:55:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "세일포인트 “2027년 통제되지 않은 AI 에이전트, 수십억 달러 규모 공급망 붕괴 초래할 수도”",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210422",
+          "source": "데일리시큐",
+          "published": "2026-12-22T11:39:08+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "랜섬웨어 조직 ‘엠페라도르’, 보안제품 무력화 도구 활용…글로벌 기업 60곳 이상 공격 주장",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210415",
+          "source": "데일리시큐",
+          "published": "2026-12-22T02:41:35+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "해커 조직 N0n, 아마존 관련 데이터 1억237만 건 탈취 주장…아마존 “침해 증거 없어”",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210413",
+          "source": "데일리시큐",
+          "published": "2026-12-22T02:36:42+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "공공기관 생성형 AI 입력 보안 강화... ‘AX필터 2.0’ 조달 등록",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148146",
+          "source": "보안뉴스",
+          "published": "2026-12-21T17:08:17+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "카스퍼스키 “’네메스IIS‘ 취약점 공개 후 하루 만에 1000개 기업 공격 당했다”",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148145",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-21T16:45:54+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-142748"
+          ]
+        },
+        {
+          "title": "산업부·과기정통부, 사이버침해 기술유출 대응 TF 출범…국가핵심기술 보유기업 집중 점검",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210405",
+          "source": "데일리시큐",
+          "published": "2026-12-21T14:12:57+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "티머니모빌리티 해킹 여파…서울시 바로녹색결제 결제정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210404",
+          "source": "데일리시큐",
+          "published": "2026-12-21T14:06:41+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "생체인증으로 출입과 업무 PC 인증 함께... 유니온바이오메트릭스, 융합보안 솔루션 ‘오피스가드’ 상용화",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148131",
+          "source": "보안뉴스",
+          "published": "2026-12-21T13:41:26+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "나루씨큐리티, ‘글로벌 팁스’ 선정…74억 5천만원 투입해 AI 자율방어 기술 개발",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210395",
+          "source": "데일리시큐",
+          "published": "2026-12-21T13:00:24+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "티사이언티픽, SBOM 기반 공급망 보안 운영체계 ‘스코프’ 구축",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210394",
+          "source": "데일리시큐",
+          "published": "2026-12-21T12:57:58+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[연재기획 8회] 2026년 보안 잔혹사… 한전 152만 명 유출과 공시·규제 강화까지, 기업을 지키는 확실한 명분 ‘제이탑스(J-TOPS)’",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210387",
+          "source": "데일리시큐",
+          "published": "2026-12-21T11:07:17+09:00",
+          "highlight": true,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "해외 주요 이슈",
+      "emoji": "🌐",
+      "items": [
+        {
+          "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+          "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+          "source": "The Hacker News",
+          "published": "2026-12-22T11:39:40+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-145459"
+          ]
+        },
+        {
+          "title": "Yazio data breach exposes personal data of 26.5 million users",
+          "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+          "source": "BleepingComputer",
+          "published": "2026-12-22T08:00:16+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+          "link": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+          "source": "BleepingComputer",
+          "published": "2026-12-22T00:26:55+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Nestlé data breach exposed information of 1 million accounts",
+          "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+          "source": "BleepingComputer",
+          "published": "2026-12-21T21:56:24+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+          "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+          "source": "The Hacker News",
+          "published": "2026-12-21T21:29:54+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "European railway operator Eurostar discloses data breach",
+          "link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+          "source": "BleepingComputer",
+          "published": "2026-12-21T20:38:02+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+          "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+          "source": "The Hacker News",
+          "published": "2026-12-22T11:28:11+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+          "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+          "source": "The Hacker News",
+          "published": "2026-12-22T11:26:28+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+          "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+          "source": "BleepingComputer",
+          "published": "2026-12-22T06:02:55+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+          "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+          "source": "BleepingComputer",
+          "published": "2026-12-22T04:02:59+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+          "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+          "source": "The Hacker News",
+          "published": "2026-12-22T03:53:31+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+          "link": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+          "source": "The Hacker News",
+          "published": "2026-12-22T03:33:29+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    }
+  ],
+  "total": 40
+}
