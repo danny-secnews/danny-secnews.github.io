@@ -1,0 +1,326 @@
+{
+  "generated_at": "2026-12-24T12:41:07.052608+09:00",
+  "date": "2026-12-24",
+  "categories": [
+    {
+      "id": "kisa",
+      "name": "KISA 보안공지·취약점",
+      "emoji": "🚨",
+      "items": []
+    },
+    {
+      "id": "privacy",
+      "name": "개인정보보호 동향",
+      "emoji": "🛡️",
+      "items": [
+        {
+          "title": "개인정보위, 안전조치 의무 위반한 델인터내셔널에 6억 3,400만 원 과징금 부과 N",
+          "link": "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12759",
+          "source": "개인정보보호위원회 보도자료",
+          "published": "2026-12-24T23:59:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "은행연합회도 뚫려... 대출모집인 5만9000명 개인정보 유출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148227",
+          "source": "보안뉴스",
+          "published": "2026-12-24T11:30:36+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "왓챠, 694명 개인정보 유출... ‘크리덴셜 스터핑’에 회원 계정 무단 접속도",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148226",
+          "source": "보안뉴스",
+          "published": "2026-12-24T11:21:46+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "API 권한 인증 미흡... 델인터내셔널 6억3400만원 과징금",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148224",
+          "source": "보안뉴스 공공·정책",
+          "published": "2026-12-24T10:42:19+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "홈플러스, 8700명 임직원 개인정보 유출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148221",
+          "source": "보안뉴스",
+          "published": "2026-12-24T10:16:13+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "효성에프엠에스 해킹 여파…국가아동권리보장원 후원금 결제 시스템도 영향 여부 확인해야",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210470",
+          "source": "데일리시큐",
+          "published": "2026-12-23T20:20:08+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "한국신용카드결제 해킹…신용카드번호 유출, 의료기관 환자정보까지 피해",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210469",
+          "source": "데일리시큐",
+          "published": "2026-12-23T19:56:26+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "개인정보 유출 뒤 맞춤형 사기 비상... 피싱·대출 피해 5만건 돌파 눈앞",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148206",
+          "source": "보안뉴스",
+          "published": "2026-12-23T17:15:37+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "한국신용카드결제 정산 시스템 침해... 결제 관련 정보 등 유출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148203",
+          "source": "보안뉴스",
+          "published": "2026-12-23T16:27:49+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "스마트카라, A/S 관리시스템 해킹으로 고객정보 유출…기존 시스템 폐쇄 결정",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210454",
+          "source": "데일리시큐",
+          "published": "2026-12-23T11:35:35+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "교보문고 학회 홈페이지 해킹 여파…한국외국어교육학회도 개인정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210453",
+          "source": "데일리시큐",
+          "published": "2026-12-23T11:30:41+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "아동‧청소년의 개인정보는 더 안전하게, 개인정보 권리행사는 더 쉽게 N",
+          "link": "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12760",
+          "source": "개인정보보호위원회 보도자료",
+          "published": "2026-12-24T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내 보안뉴스",
+      "emoji": "🇰🇷",
+      "items": [
+        {
+          "title": "이반티 “ITSM 고객 자격증명 모두 바꿔야”... 마이크로소프트 “AI 공격 도구로 자동화”",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148187",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-24T09:37:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[김승주 교수 칼럼] 각국의 사이버 위기 대비 권고, 국가 붕괴가 아닌 일시적 마비에 대비하라는 것",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210471",
+          "source": "데일리시큐",
+          "published": "2026-12-24T08:43:49+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "한은 “양자 컴퓨터 상용화 전 AI가 먼저 금융 암호체계 위협”... PQC 전환 등 대응 주문",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148207",
+          "source": "보안뉴스",
+          "published": "2026-12-23T17:36:37+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "누리랩, 개발 가이드로 위장한 악성 AI 스킬 2건 분석…AI 에이전트 통한 정보탈취 시도 확인",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210467",
+          "source": "데일리시큐",
+          "published": "2026-12-23T16:48:54+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "시큐브, AI 기반 안티랜섬웨어 솔루션 ‘rGRIFFIN 3.0’ 보안기능확인서 획득",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210465",
+          "source": "데일리시큐",
+          "published": "2026-12-23T16:41:44+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "서비스나우·아이폰 백업 결함 ‘실제 악용’... 미국 CISA, 연방기관에 25일까지 조치 명령",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148185",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-23T13:57:31+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-138442"
+          ]
+        },
+        {
+          "title": "미·유럽 방산 공급사 130여 곳, AI 활용 공격 표적에…항공업체 서버서 명령 실행 흔적",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210462",
+          "source": "데일리시큐",
+          "published": "2026-12-23T12:57:23+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "W3C, HTML 검사 서버 통해 내부망 침해…전체 계정 비밀번호 초기화",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210461",
+          "source": "데일리시큐",
+          "published": "2026-12-23T12:13:21+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[단독] 랜섬웨어 조직 ‘건라’, 국내 채용 전문기업 해킹 주장…50GB 데이터 유출 의혹",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210452",
+          "source": "데일리시큐",
+          "published": "2026-12-23T11:22:18+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "플레인비트·성균관대, macOS 증거인멸 행위 탐지 기술 개발",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210448",
+          "source": "데일리시큐",
+          "published": "2026-12-23T10:19:11+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "이름은 ‘OO페이’… 실체는 2300억원 불법 도박 자금 세탁",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148229",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-24T11:45:01+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "시큐아이, ‘노사문화 유공’ 국무총리 표창 영예",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148225",
+          "source": "보안뉴스",
+          "published": "2026-12-24T11:01:55+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "해외 주요 이슈",
+      "emoji": "🌐",
+      "items": [
+        {
+          "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+          "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+          "source": "BleepingComputer",
+          "published": "2026-12-24T05:56:29+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "W3C resets all account passwords after hackers breach its systems",
+          "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+          "source": "BleepingComputer",
+          "published": "2026-12-24T03:33:14+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Game marketplace itch.io discloses data breach affecting early users",
+          "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+          "source": "BleepingComputer",
+          "published": "2026-12-23T22:54:39+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+          "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+          "source": "The Hacker News",
+          "published": "2026-12-23T21:09:21+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "source": "CISA Advisories",
+          "published": "2026-12-23T21:00:00+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-125615"
+          ]
+        },
+        {
+          "title": "Financial services giant Voya discloses data breach affecting advisors",
+          "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+          "source": "BleepingComputer",
+          "published": "2026-12-23T19:40:05+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+          "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+          "source": "BleepingComputer",
+          "published": "2026-12-23T18:34:17+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+          "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+          "source": "The Hacker News",
+          "published": "2026-12-23T17:06:55+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+          "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+          "source": "BleepingComputer",
+          "published": "2026-12-23T07:32:06+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Australian agencies pause online services over holidays to thwart hackers",
+          "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+          "source": "BleepingComputer",
+          "published": "2026-12-24T05:19:22+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+          "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+          "source": "The Hacker News",
+          "published": "2026-12-24T04:36:16+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+          "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+          "source": "BleepingComputer",
+          "published": "2026-12-24T02:40:49+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    }
+  ],
+  "total": 36
+}
