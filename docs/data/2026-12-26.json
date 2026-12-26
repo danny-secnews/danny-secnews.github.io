@@ -1,0 +1,258 @@
+{
+  "generated_at": "2026-12-26T12:20:38.938369+09:00",
+  "date": "2026-12-26",
+  "categories": [
+    {
+      "id": "kisa",
+      "name": "KISA 보안공지·취약점",
+      "emoji": "🚨",
+      "items": []
+    },
+    {
+      "id": "privacy",
+      "name": "개인정보보호 동향",
+      "emoji": "🛡️",
+      "items": [
+        {
+          "title": "광주과학기술원 AI 플랫폼 해킹…이용자 329명 개인정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210497",
+          "source": "데일리시큐",
+          "published": "2026-12-26T10:39:48+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "일본골프협회 해킹... 선수 1만2400명 개인정보 유출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148247",
+          "source": "보안뉴스",
+          "published": "2026-12-26T09:49:48+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "중원대학교, 외부 해킹으로 개인정보 유출 추정... 긴급 보안조치 착수",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148246",
+          "source": "보안뉴스",
+          "published": "2026-12-26T09:31:20+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[단독] 네이버클라우드, 12월 22일 사이버 침해사고 발생…KISA 조사 착수",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210496",
+          "source": "데일리시큐",
+          "published": "2026-12-25T17:26:33+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "연말연시 사이버위협 비상... 청와대 국가안보실, 민·관·군 대응태세 점검",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148244",
+          "source": "보안뉴스 공공·정책",
+          "published": "2026-12-25T15:46:53+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "관세청 여행자 휴대품 세관신고 웹, AI 해킹으로 털렸나? 약 86만명 개인정보 유출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148243",
+          "source": "보안뉴스",
+          "published": "2026-12-25T15:27:49+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[긴급] 연세대, 두 달 만에 또 해킹…랜섬웨어 공격 추정, 홈페이지·학사정보시스템 접속 불가",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210495",
+          "source": "데일리시큐",
+          "published": "2026-12-25T14:24:37+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "서울대병원, 외부 결제 수탁업체 개인정보 유출 사고... 환자번호·카드정보 일부 유출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148241",
+          "source": "보안뉴스",
+          "published": "2026-12-25T11:46:55+09:00",
+          "highlight": true,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내 보안뉴스",
+      "emoji": "🇰🇷",
+      "items": [
+        {
+          "title": "[단독 후속-1] 네이버클라우드 해킹 이후 민간·금융·공공 전체 고객 임시 인증키 비활성화…계정관리 API 긴급 제한",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210498",
+          "source": "데일리시큐",
+          "published": "2026-12-26T12:16:18+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "네이버클라우드 공공기관용 서비스 해킹... 일부 고객사 관리자 정보 유출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148245",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-25T22:41:43+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "연세대, 두 달 만에 또 해킹 정황... 대표 홈페이지도 ‘먹통’",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148242",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-25T15:01:53+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "브라질 보안 시장, 인력 중심 경비에서 AI·스마트 관제로 진화 중",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148166",
+          "source": "보안뉴스",
+          "published": "2026-12-26T08:30:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "결제 버튼 누르면 카드 정보 빼돌려... 디지서트 장바구니에 탈취 코드 심겨",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148213",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-25T22:40:59+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "인기 순위 올려 개발자 유혹... 악성 AI 에이전트 스킬 9000여 개, 윈도우 정보 탈취",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148164",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-25T14:30:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "AI가 암호 수학 문제 파고들자... 오픈AI·앤트로픽, 연구 막고 표준 전환 2027년 상반기로",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148211",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-25T11:45:59+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "AI 자동화 공격에 당한 이반티 ITSM 클라우드, 복구 시점 아직 못 잡아",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148210",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-25T11:43:32+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "[카드뉴스] \"크리스마스 선물 AI 인형, 우리 아이 비밀도 듣는다?\"… 성적 대화·위험 행동 유도 논란",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148231",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-25T10:00:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "원격 코드를 메모리에서 곧장 실행... 마이크로소프트, 러시아 시크릿 블리자드 계열 백도어 해부",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=147972",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-25T08:10:00+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "해외 주요 이슈",
+      "emoji": "🌐",
+      "items": [
+        {
+          "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+          "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+          "source": "The Hacker News",
+          "published": "2026-12-26T07:10:54+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+          "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+          "source": "The Hacker News",
+          "published": "2026-12-26T03:28:52+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+          "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+          "source": "The Hacker News",
+          "published": "2026-12-26T02:19:21+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+          "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+          "source": "The Hacker News",
+          "published": "2026-12-26T00:53:47+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+          "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+          "source": "BleepingComputer",
+          "published": "2026-12-26T00:21:32+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+          "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+          "source": "The Hacker News",
+          "published": "2026-12-25T19:01:01+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+          "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+          "source": "The Hacker News",
+          "published": "2026-12-25T18:15:38+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+          "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+          "source": "The Hacker News",
+          "published": "2026-12-25T15:53:34+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+          "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+          "source": "The Hacker News",
+          "published": "2026-12-25T15:09:38+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+          "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+          "source": "The Hacker News",
+          "published": "2026-12-25T14:46:28+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    }
+  ],
+  "total": 28
+}

@@ -1,7 +1,16 @@
 {
  "version": 1,
- "latest": "2026-12-25",
+ "latest": "2026-12-26",
  "items": [
+  {
+   "cat": "daily",
+   "date": "2026-12-26",
+   "title": "2026년 12월 26일 (토)",
+   "url": "daily/2026-12-26.html",
+   "headline": "광주과학기술원 AI 플랫폼 해킹…이용자 329명 개인정보 유출",
+   "total": 28,
+   "major": 11
+  },
   {
    "cat": "daily",
    "date": "2026-12-25",
