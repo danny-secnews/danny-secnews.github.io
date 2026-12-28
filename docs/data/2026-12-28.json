@@ -1,0 +1,250 @@
+{
+  "generated_at": "2026-12-28T12:16:39.014179+09:00",
+  "date": "2026-12-28",
+  "categories": [
+    {
+      "id": "kisa",
+      "name": "KISA 보안공지·취약점",
+      "emoji": "🚨",
+      "items": []
+    },
+    {
+      "id": "privacy",
+      "name": "개인정보보호 동향",
+      "emoji": "🛡️",
+      "items": [
+        {
+          "title": "글로벌 커피 거래 플랫폼 티피카, 고객정보 2,101건 유출…계약 종료된 위탁업체에 개인정보 남아 있었다",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210539",
+          "source": "데일리시큐",
+          "published": "2026-12-28T06:33:54+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[단독] 게임사 웹젠, ‘뮤 모나크’ 이어 글로벌 ‘뮤 온라인’도 해킹…계정 아이디·이메일 유출 확인",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210538",
+          "source": "데일리시큐",
+          "published": "2026-12-28T06:29:20+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "한국수산회 수산식품 수출지원 플랫폼 침해…28일간 개인정보 유출 가능성",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210537",
+          "source": "데일리시큐",
+          "published": "2026-12-28T06:21:03+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "영화·드라마 소품 렌탈업체 더프롭 해킹…고객정보에 근무자 출근기록·근무표까지 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210536",
+          "source": "데일리시큐",
+          "published": "2026-12-28T06:19:36+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "서울전차 운영사 위라이드, 홈페이지 침해사고…6개월 전부터 비인가 파일 설치 흔적",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210535",
+          "source": "데일리시큐",
+          "published": "2026-12-28T06:17:06+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "블루칩스 기프트코인, 1년 넘게 세 차례 침해…회원 거래내역·매장 비밀키 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210534",
+          "source": "데일리시큐",
+          "published": "2026-12-28T06:15:16+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "LG CNS, 기업용 챗GPT·스마트팩토리 기술지원 시스템 해킹…개인정보 유출 우려",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210533",
+          "source": "데일리시큐",
+          "published": "2026-12-28T06:04:53+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "티맥스티베로·티맥스소프트 개인정보 유출 가능성…관계사 시스템 침해 여파 주목",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210531",
+          "source": "데일리시큐",
+          "published": "2026-12-27T22:48:31+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "티맥스소프트, 관계사 시스템 침해로 개인정보 유출 가능성…사번·비밀번호 등 5개 항목",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210530",
+          "source": "데일리시큐",
+          "published": "2026-12-27T22:04:42+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "스펙트라 해킹 여파 교원웰스까지…카카오 상담 고객 개인정보 유출 가능성",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210529",
+          "source": "데일리시큐",
+          "published": "2026-12-27T21:55:38+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "개인정보보호 서비스 기업마저 해킹…지키다, 고객 개인정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210527",
+          "source": "데일리시큐",
+          "published": "2026-12-27T19:32:42+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "플릿튠 해킹 불똥…푸드케어 고객 배송지·공동현관 출입정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210526",
+          "source": "데일리시큐",
+          "published": "2026-12-27T19:20:42+09:00",
+          "highlight": true,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내 보안뉴스",
+      "emoji": "🇰🇷",
+      "items": [
+        {
+          "title": "국제송금 웹사이트에 외부인 무단 접속... 일본 유초은행, 송금인·수취인 739명 정보 유출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148259",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-28T11:00:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "금융보안원, 침해사고 조사 2개 팀으로 확대…금융권 위협 대응·보안평가 분리",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210543",
+          "source": "데일리시큐",
+          "published": "2026-12-28T10:29:52+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[단독] 네이버·야놀자·여기어때 연계 숙박관리업체 스테이매니지먼트 해킹…예약정보 유출 가능성",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210528",
+          "source": "데일리시큐",
+          "published": "2026-12-27T20:26:45+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "의료기기 기업 스카이랩스 해킹…환자 리포트 343건 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210525",
+          "source": "데일리시큐",
+          "published": "2026-12-27T18:20:59+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "레디스, 개발 시스템에서 노출된 인증정보로 무단 접속 확인",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210520",
+          "source": "데일리시큐",
+          "published": "2026-12-27T15:59:50+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[단독] 24일 해킹당한 연세대, 다크웹 피해 명단에 등장…옵소프트 “420GB 데이터 탈취” 주장",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210515",
+          "source": "데일리시큐",
+          "published": "2026-12-27T09:35:45+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "호주 기업·기관 잇단 해킹... 정부 “공개된 공격 거의 모두 해외 범죄 조직 소행”",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148190",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-27T09:32:09+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "국제 학술지 ‘네이처’ 출판사, 사이버 사고로 논문 열람·투고 차질…이번 주부터 단계적 복구 전망",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210542",
+          "source": "데일리시큐",
+          "published": "2026-12-28T10:18:05+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "SGA솔루션즈, 국가 사이버안보 강화 공로로 대통령표창 수상",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210541",
+          "source": "데일리시큐",
+          "published": "2026-12-28T09:34:09+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "[DEF CON34 에필로그] AI도 못풀던 그 문제, ‘rfc1149a’ 기억하나요?",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148236",
+          "source": "보안뉴스",
+          "published": "2026-12-28T08:30:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "[이혁중 CISO 칼럼-금융보안] 제1부. 과거의 유산: ‘철옹성’과 ‘규제’가 만든 금융보안의 기원(1)",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210532",
+          "source": "데일리시큐",
+          "published": "2026-12-28T05:50:22+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "공격자, 탈취 의심 계정으로 AI 로그인 시도…메일 도메인 344곳 ‘인증 성공’ 기록",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210523",
+          "source": "데일리시큐",
+          "published": "2026-12-27T17:31:39+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "해외 주요 이슈",
+      "emoji": "🌐",
+      "items": [
+        {
+          "title": "Vodafone data breach exposes banking details of some UK customers",
+          "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+          "source": "BleepingComputer",
+          "published": "2026-12-28T01:40:59+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Rogers warns of data breach impacting internet and TV customers",
+          "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+          "source": "BleepingComputer",
+          "published": "2026-12-28T00:37:46+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+          "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+          "source": "The Hacker News",
+          "published": "2026-12-28T12:04:29+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    }
+  ],
+  "total": 27
+}
