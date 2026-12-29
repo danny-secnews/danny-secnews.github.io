@@ -1,0 +1,334 @@
+{
+  "generated_at": "2026-12-29T13:55:56.649512+09:00",
+  "date": "2026-12-29",
+  "categories": [
+    {
+      "id": "kisa",
+      "name": "KISA 보안공지·취약점",
+      "emoji": "🚨",
+      "items": [
+        {
+          "title": "MongoDB 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73346",
+          "source": "KISA 보안공지",
+          "published": "2026-12-29T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "name": "개인정보보호 동향",
+      "emoji": "🛡️",
+      "items": [
+        {
+          "title": "“묻기 전 스스로 생각하고, 개인정보 입력 금지”... 학교 생성형 AI 활용 기준 나와",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148311",
+          "source": "보안뉴스 공공·정책",
+          "published": "2026-12-29T12:00:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "카카오클라우드 개인정보 유출... 접근 키·관리자 계정 탈취 정황도",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148307",
+          "source": "보안뉴스",
+          "published": "2026-12-29T11:10:45+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "GS25 교육 플랫폼 운영사 ‘겟스마트’ 해킹에 GS25 가맹점주 개인정보 유출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148306",
+          "source": "보안뉴스",
+          "published": "2026-12-29T10:05:03+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "카카오클라우드 해킹…개인정보 유출, 관리자 계정 탈취·인증키 유출 정황",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210575",
+          "source": "데일리시큐",
+          "published": "2026-12-29T07:48:07+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "세이브더칠드런 부모 교육 사이트 개인정보 유출…외부 무단 접근·파일 전송 정황 확인",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210574",
+          "source": "데일리시큐",
+          "published": "2026-12-29T01:40:17+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "콜센터 솔루션 기업 매트릭스클라우드 해킹…금융·공공기관 등 고객사 추가 피해 우려",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210573",
+          "source": "데일리시큐",
+          "published": "2026-12-29T00:19:03+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "고용노동부, 개인정보 유출 급증에 12개 산하기관 긴급 보안점검",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210567",
+          "source": "데일리시큐",
+          "published": "2026-12-28T19:10:04+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "이랜드몰 고객 문의용 챗봇 해킹... 고객 개인정보 유출 가능성",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148286",
+          "source": "보안뉴스",
+          "published": "2026-12-28T18:56:30+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "교보증권도 해킹…비로그인 조회 서비스 통해 고객·임직원 992명 개인정보 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210565",
+          "source": "데일리시큐",
+          "published": "2026-12-28T18:23:07+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "동원F&B, 고객센터 위탁업체 해킹으로 고객 전화번호 5,168개 유출",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210564",
+          "source": "데일리시큐",
+          "published": "2026-12-28T18:13:40+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "일본무역진흥기구 해킹, 6,358개 기업 경영정보 유출…한국 진출 기업 87곳도 조사 참여",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210560",
+          "source": "데일리시큐",
+          "published": "2026-12-28T17:59:32+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "CU 점주·근무자 4만8000명 개인정보 유출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148285",
+          "source": "보안뉴스",
+          "published": "2026-12-28T17:03:56+09:00",
+          "highlight": true,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내 보안뉴스",
+      "emoji": "🇰🇷",
+      "items": [
+        {
+          "title": "임시 작업 공간 속 코드 노출됐을 수도... 미스트랄AI, ‘바이브’ 샌드박스 침해 공개",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148304",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-29T13:30:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[이슈 체크] 카카오클라우드 기반 전북 공공기관 9곳 업무시스템 해킹...카카오클라우드 침해 정황 확인보다 6일 앞서 발생",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210579",
+          "source": "데일리시큐",
+          "published": "2026-12-29T10:54:44+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "‘콜센터 솔루션’ 기업 매트릭스클라우드 서버 해킹... 공급망 여파",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148301",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-29T10:13:31+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "동원F&B 고객 전화번호 유출... ‘매트릭스 클라우드’ 해킹 탓",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148299",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-29T09:51:06+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "국내 가상자산 거래소 4곳에 해킹 협박 메일 8건…금감원, 긴급 보고체계 구축",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210569",
+          "source": "데일리시큐",
+          "published": "2026-12-28T19:16:09+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "일본 카드사 크레디세존, 내부 시스템 로그 탈취…인증 토큰 등 5,919건 노출 우려",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210563",
+          "source": "데일리시큐",
+          "published": "2026-12-28T18:09:39+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "플레인비트·성균관대, 디지털 증거인멸 대응 연구 성과…국내외 논문 5편 발표",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210559",
+          "source": "데일리시큐",
+          "published": "2026-12-28T17:44:12+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[단독] 네이버클라우드 해킹에 대학 AI 플랫폼 공급사 마인드로직도 피해…전국 100여 개 대학 공급망 보안 비상",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210558",
+          "source": "데일리시큐",
+          "published": "2026-12-28T17:33:54+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "GC녹십자 해킹으로 내부 문서 유출…인크랜섬 “신약 개발·제조 관련 자료 1.72TB 탈취” 주장",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210552",
+          "source": "데일리시큐",
+          "published": "2026-12-28T16:13:25+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "이노티움, 데이터 가치 기반 AI DLP ‘지키온’ 1월 출시",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148283",
+          "source": "보안뉴스",
+          "published": "2026-12-28T15:49:40+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "교보증권, 외부 IP 비정상 접근으로 고객 857명 정보 유출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148280",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-28T14:41:13+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "성탄절 전날 뚫린 협력사 시스템... 뉴질랜드 경찰, 일부 정보 유출 추정",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148265",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-28T14:00:00+09:00",
+          "highlight": true,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "해외 주요 이슈",
+      "emoji": "🌐",
+      "items": [
+        {
+          "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+          "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+          "source": "The Hacker News",
+          "published": "2026-12-29T13:18:04+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+          "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+          "source": "The Hacker News",
+          "published": "2026-12-29T13:07:44+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+          "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+          "source": "The Hacker News",
+          "published": "2026-12-29T12:48:40+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+          "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+          "source": "The Hacker News",
+          "published": "2026-12-29T12:17:05+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Japan suspends some online services after My Number Portal breach",
+          "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+          "source": "BleepingComputer",
+          "published": "2026-12-29T07:51:08+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Blackboard confirms security breach behind global LMS outage",
+          "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+          "source": "BleepingComputer",
+          "published": "2026-12-29T06:37:41+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+          "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+          "source": "BleepingComputer",
+          "published": "2026-12-29T04:59:35+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+          "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+          "source": "The Hacker News",
+          "published": "2026-12-29T02:00:39+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Mistral AI discloses breach, asks users to rotate credentials",
+          "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+          "source": "BleepingComputer",
+          "published": "2026-12-29T00:45:22+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+          "source": "CISA Advisories",
+          "published": "2026-12-28T21:00:00+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-139968",
+            "CVE-2026-15265"
+          ]
+        },
+        {
+          "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+          "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+          "source": "The Hacker News",
+          "published": "2026-12-28T13:34:56+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+          "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+          "source": "The Hacker News",
+          "published": "2026-12-29T12:36:54+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    }
+  ],
+  "total": 37
+}
