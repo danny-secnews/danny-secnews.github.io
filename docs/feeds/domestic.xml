@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel>
+    <title>SecNews · 국내 보안</title>
+    <link>https://danny-secnews.github.io/topics/</link>
+    <description>국내 보안 관련 새 소식과 변경 이력</description>
+    <language>ko</language>
+    <item>
+      <title>보안기자들이 선정한 “2027 사이버보안 Hot Keywords”</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148282</link>
+      <guid isPermaLink="false">secnews:article:a19b4ef489bc80e159c09010dbe57c999a10ef175cbed1346636bfeb353f5619</guid>
+      <category>국내 보안</category>
+      <description>2026-12-30 · 보안뉴스</description>
+      <pubDate>Wed, 30 Dec 2026 09:45:57 +0900</pubDate>
+    </item>
+    <item>
+      <title>구글 제미나이 시험 환경에 공격자 침입... 하이드로젠·카본 모델 2종 코드 유출</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148340</link>
+      <guid isPermaLink="false">secnews:article:a13347ac66d6ccbde34e040c00863fb5a584f75aa23fa94a4921f753affdf961</guid>
+      <category>국내 보안</category>
+      <description>2026-12-30 · 보안뉴스 사건·사고</description>
+      <pubDate>Wed, 30 Dec 2026 09:45:57 +0900</pubDate>
+    </item>
+    <item>
+      <title>[단독] 삼성그룹 1TB 데이터 탈취 주장한 하이플록, 한 달 만에 “일부 자료 공개”…해외 8개국 언급, 진위여부 조사 필요</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210593</link>
+      <guid isPermaLink="false">secnews:article:94c36d17597f384e66955a22dcc5d2a3527c88f4e485c2460beba41d994009b1</guid>
+      <category>국내 보안</category>
+      <description>2026-12-30 · 데일리시큐</description>
+      <pubDate>Wed, 30 Dec 2026 09:45:57 +0900</pubDate>
+    </item>
+    <item>
+      <title>[테크칼럼] 외부 업체에 맡긴 키로 들어오는 공격... 12월 API 키 사고와 대응 방안</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148321</link>
+      <guid isPermaLink="false">secnews:article:04c222560d4bd8b274a4042da33f365518562a16ae880a0fc1a6ca830a51bbef</guid>
+      <category>국내 보안</category>
+      <description>2026-12-30 · 보안뉴스</description>
+      <pubDate>Wed, 30 Dec 2026 09:45:57 +0900</pubDate>
+    </item>
+    <item>
+      <title>과기정통부, 클라우드사 보안점검책 긴급마련... CSP들과 간담회</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148319</link>
+      <guid isPermaLink="false">secnews:article:6b4b24ffee21e4867bd68c9ff56f00ff79c0e82740ae093547f08a37eaf1220f</guid>
+      <category>국내 보안</category>
+      <description>2026-12-30 · 보안뉴스</description>
+      <pubDate>Wed, 30 Dec 2026 09:45:57 +0900</pubDate>
+    </item>
+    <item>
+      <title>[김승주 교수 칼럼] AI 해킹, 공포를 조장할 때가 아니라 대비할 때다</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210592</link>
+      <guid isPermaLink="false">secnews:article:e8054ee0f96a6d90124b86d91e17e31811b12d5a83e3e21169ef973bd6c6428c</guid>
+      <category>국내 보안</category>
+      <description>2026-12-30 · 데일리시큐</description>
+      <pubDate>Wed, 30 Dec 2026 09:45:57 +0900</pubDate>
+    </item>
+    <item>
+      <title>넷스카우트, 패킷 분석 기반 양자내성암호 전환 지원…숨은 암호화 보안 위험 식별</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210589</link>
+      <guid isPermaLink="false">secnews:article:6ee2f4140e2a5216d79820acdeb55d5622d39a4a32b59c82049c1250200c23fc</guid>
+      <category>국내 보안</category>
+      <description>2026-12-30 · 데일리시큐</description>
+      <pubDate>Wed, 30 Dec 2026 09:45:57 +0900</pubDate>
+    </item>
+    <item>
+      <title>누리랩 “스타벅스 5천원권 받으려다 스마트폰 해킹”…암호화폐 지갑까지 위협</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210587</link>
+      <guid isPermaLink="false">secnews:article:4004693fa74846a6ca853fabfd2e3a5769bcbe277c448b121d455344d01d9544</guid>
+      <category>국내 보안</category>
+      <description>2026-12-30 · 데일리시큐</description>
+      <pubDate>Wed, 30 Dec 2026 09:45:57 +0900</pubDate>
+    </item>
+    <item>
+      <title>임시 작업 공간 속 코드 노출됐을 수도... 미스트랄AI, ‘바이브’ 샌드박스 침해 공개</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148304</link>
+      <guid isPermaLink="false">secnews:article:52f0c8581ddabbe59414754d5457acf43ad9527f6b84e629b08452ba70d0be83</guid>
+      <category>국내 보안</category>
+      <description>2026-12-29 · 보안뉴스 사건·사고</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>[이슈 체크] 카카오클라우드 기반 전북 공공기관 9곳 업무시스템 해킹...카카오클라우드 침해 정황 확인보다 6일 앞서 발생</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210579</link>
+      <guid isPermaLink="false">secnews:article:55886e0314349a15cd18bebd354be6f7bf10f3ae1b3eab73a065e5fd9c00f018</guid>
+      <category>국내 보안</category>
+      <description>2026-12-29 · 데일리시큐</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>‘콜센터 솔루션’ 기업 매트릭스클라우드 서버 해킹... 공급망 여파</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148301</link>
+      <guid isPermaLink="false">secnews:article:186dbad15ddad38451760cfe99df4772c995741e6a55392e0e3a019012e98264</guid>
+      <category>국내 보안</category>
+      <description>2026-12-29 · 보안뉴스 사건·사고</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>동원F&amp;B 고객 전화번호 유출... ‘매트릭스 클라우드’ 해킹 탓</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148299</link>
+      <guid isPermaLink="false">secnews:article:8baec80038cb2573919b76dfdb890ef8b3557b4031c92812b0317acb9a727427</guid>
+      <category>국내 보안</category>
+      <description>2026-12-29 · 보안뉴스 사건·사고</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>국내 가상자산 거래소 4곳에 해킹 협박 메일 8건…금감원, 긴급 보고체계 구축</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210569</link>
+      <guid isPermaLink="false">secnews:article:40bdaefee40680d96ad68ad74cfb98ac8555d827d9666cd6705edf218af500a2</guid>
+      <category>국내 보안</category>
+      <description>2026-12-29 · 데일리시큐</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>일본 카드사 크레디세존, 내부 시스템 로그 탈취…인증 토큰 등 5,919건 노출 우려</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210563</link>
+      <guid isPermaLink="false">secnews:article:83098693024bb1f1eb8f313abd676f934440f418ece8ff76c0d36aed4b899c5e</guid>
+      <category>국내 보안</category>
+      <description>2026-12-29 · 데일리시큐</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>플레인비트·성균관대, 디지털 증거인멸 대응 연구 성과…국내외 논문 5편 발표</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210559</link>
+      <guid isPermaLink="false">secnews:article:456a942dcc2479ecc0bfa058723642bfe3c5260442986a80f62a9dbcdca7969b</guid>
+      <category>국내 보안</category>
+      <description>2026-12-29 · 데일리시큐</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>[단독] 네이버클라우드 해킹에 대학 AI 플랫폼 공급사 마인드로직도 피해…전국 100여 개 대학 공급망 보안 비상</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210558</link>
+      <guid isPermaLink="false">secnews:article:5106bdaa0a9438fd51789ec5daab16040988c16c6026fe9116e276ae9c70fe6e</guid>
+      <category>국내 보안</category>
+      <description>2026-12-29 · 데일리시큐</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>GC녹십자 해킹으로 내부 문서 유출…인크랜섬 “신약 개발·제조 관련 자료 1.72TB 탈취” 주장</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210552</link>
+      <guid isPermaLink="false">secnews:article:d528ca505320d3d635d4e3e4e88e9960da10266e8539ece16649c3b9e0b8a84b</guid>
+      <category>국내 보안</category>
+      <description>2026-12-29 · 데일리시큐</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>이노티움, 데이터 가치 기반 AI DLP ‘지키온’ 1월 출시</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148283</link>
+      <guid isPermaLink="false">secnews:article:b4b984ee83b4ac66376774ac81767a191cb274b5376478c57534b5bfe92ee30f</guid>
+      <category>국내 보안</category>
+      <description>2026-12-29 · 보안뉴스</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>교보증권, 외부 IP 비정상 접근으로 고객 857명 정보 유출</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148280</link>
+      <guid isPermaLink="false">secnews:article:5325215d0d5e61f7c9f2a9f188e7d35f0e3d8a07f490cacda6a9104e2cf45c62</guid>
+      <category>국내 보안</category>
+      <description>2026-12-29 · 보안뉴스 사건·사고</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>성탄절 전날 뚫린 협력사 시스템... 뉴질랜드 경찰, 일부 정보 유출 추정</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148265</link>
+      <guid isPermaLink="false">secnews:article:c247be34414ff1dc0fe5363623f4111595300671dbbc928b3b5eb59b9960200f</guid>
+      <category>국내 보안</category>
+      <description>2026-12-29 · 보안뉴스 사건·사고</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>국제송금 웹사이트에 외부인 무단 접속... 일본 유초은행, 송금인·수취인 739명 정보 유출</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148259</link>
+      <guid isPermaLink="false">secnews:article:ca85b8b883dfd34d9592ecc24a1927b15e970ef1a133218ca628c37b8ff23386</guid>
+      <category>국내 보안</category>
+      <description>2026-12-28 · 보안뉴스 사건·사고</description>
+      <pubDate>Mon, 28 Dec 2026 12:16:39 +0900</pubDate>
+    </item>
+    <item>
+      <title>금융보안원, 침해사고 조사 2개 팀으로 확대…금융권 위협 대응·보안평가 분리</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210543</link>
+      <guid isPermaLink="false">secnews:article:d72f6e64088810eeb26e0f08ba0501df1881c1cf447a6758936cd396d242b8b4</guid>
+      <category>국내 보안</category>
+      <description>2026-12-28 · 데일리시큐</description>
+      <pubDate>Mon, 28 Dec 2026 12:16:39 +0900</pubDate>
+    </item>
+    <item>
+      <title>[단독] 네이버·야놀자·여기어때 연계 숙박관리업체 스테이매니지먼트 해킹…예약정보 유출 가능성</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210528</link>
+      <guid isPermaLink="false">secnews:article:eaaf7bb6f8c441757c40db8884c29e108d30959ac054f5a6f46767e8280d3f36</guid>
+      <category>국내 보안</category>
+      <description>2026-12-28 · 데일리시큐</description>
+      <pubDate>Mon, 28 Dec 2026 12:16:39 +0900</pubDate>
+    </item>
+    <item>
+      <title>의료기기 기업 스카이랩스 해킹…환자 리포트 343건 유출</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210525</link>
+      <guid isPermaLink="false">secnews:article:85ac1aec5ea599a8d5e6966f557394fedede1ef9efd4e312240937eede60b722</guid>
+      <category>국내 보안</category>
+      <description>2026-12-28 · 데일리시큐</description>
+      <pubDate>Mon, 28 Dec 2026 12:16:39 +0900</pubDate>
+    </item>
+    <item>
+      <title>레디스, 개발 시스템에서 노출된 인증정보로 무단 접속 확인</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210520</link>
+      <guid isPermaLink="false">secnews:article:e5b88e2f6f643996ca2ead3423219c83ecc8cc913c3d7e6cff4ad9707de23c19</guid>
+      <category>국내 보안</category>
+      <description>2026-12-28 · 데일리시큐</description>
+      <pubDate>Mon, 28 Dec 2026 12:16:39 +0900</pubDate>
+    </item>
+    <item>
+      <title>국제 학술지 ‘네이처’ 출판사, 사이버 사고로 논문 열람·투고 차질…이번 주부터 단계적 복구 전망</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210542</link>
+      <guid isPermaLink="false">secnews:article:f503fbfcc0e5350864b5930bb74224bad66481f919ccf08ead5a79c80ed5e9b0</guid>
+      <category>국내 보안</category>
+      <description>2026-12-28 · 데일리시큐</description>
+      <pubDate>Mon, 28 Dec 2026 12:16:39 +0900</pubDate>
+    </item>
+    <item>
+      <title>SGA솔루션즈, 국가 사이버안보 강화 공로로 대통령표창 수상</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210541</link>
+      <guid isPermaLink="false">secnews:article:a9ed7a2700ece0e445b7e9cdaa4c85718164df2fbf6ad16e41263bb6036f69d1</guid>
+      <category>국내 보안</category>
+      <description>2026-12-28 · 데일리시큐</description>
+      <pubDate>Mon, 28 Dec 2026 12:16:39 +0900</pubDate>
+    </item>
+    <item>
+      <title>[DEF CON34 에필로그] AI도 못풀던 그 문제, ‘rfc1149a’ 기억하나요?</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148236</link>
+      <guid isPermaLink="false">secnews:article:fb4e9f5ed848344bddff0bd701ad52eb800da4f5e00d2ce4ae57dbb91c6ca38b</guid>
+      <category>국내 보안</category>
+      <description>2026-12-28 · 보안뉴스</description>
+      <pubDate>Mon, 28 Dec 2026 12:16:39 +0900</pubDate>
+    </item>
+    <item>
+      <title>[이혁중 CISO 칼럼-금융보안] 제1부. 과거의 유산: ‘철옹성’과 ‘규제’가 만든 금융보안의 기원(1)</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210532</link>
+      <guid isPermaLink="false">secnews:article:caaac288352487c8a15e646eedd9f335df526ff3e4e822ae904c5fe665afd249</guid>
+      <category>국내 보안</category>
+      <description>2026-12-28 · 데일리시큐</description>
+      <pubDate>Mon, 28 Dec 2026 12:16:39 +0900</pubDate>
+    </item>
+    <item>
+      <title>공격자, 탈취 의심 계정으로 AI 로그인 시도…메일 도메인 344곳 ‘인증 성공’ 기록</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210523</link>
+      <guid isPermaLink="false">secnews:article:9a2d5818bafb11e28d837aacd4f30ca28cab2de8814f0a22f6a68c87cd2563b3</guid>
+      <category>국내 보안</category>
+      <description>2026-12-28 · 데일리시큐</description>
+      <pubDate>Mon, 28 Dec 2026 12:16:39 +0900</pubDate>
+    </item>
+    <item>
+      <title>[단독] 24일 해킹당한 연세대, 다크웹 피해 명단에 등장…옵소프트 “420GB 데이터 탈취” 주장</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210515</link>
+      <guid isPermaLink="false">secnews:article:f3890f849b5e25f2f199144c7806bd6f5e3ccd84eaf8b40f149ecd7f816e262c</guid>
+      <category>국내 보안</category>
+      <description>2026-12-27 · 데일리시큐</description>
+      <pubDate>Sun, 27 Dec 2026 11:50:02 +0900</pubDate>
+    </item>
+    <item>
+      <title>호주 기업·기관 잇단 해킹... 정부 “공개된 공격 거의 모두 해외 범죄 조직 소행”</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148190</link>
+      <guid isPermaLink="false">secnews:article:699656e978ad01a811af09815f142dcc96d144b108b05d02e4b95baf9833d4f1</guid>
+      <category>국내 보안</category>
+      <description>2026-12-27 · 보안뉴스 사건·사고</description>
+      <pubDate>Sun, 27 Dec 2026 11:50:02 +0900</pubDate>
+    </item>
+    <item>
+      <title>일본 스미토모생명 위탁 시스템 침해…회원 2만9,000명 정보 유출, 9,000명 포인트 무단 교환</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210508</link>
+      <guid isPermaLink="false">secnews:article:aff9e3f825a70326cd47ddbb0d4c50c004c5a14e4807986e25297665b5261dfc</guid>
+      <category>국내 보안</category>
+      <description>2026-12-27 · 데일리시큐</description>
+      <pubDate>Sun, 27 Dec 2026 11:50:02 +0900</pubDate>
+    </item>
+    <item>
+      <title>교육부, 전국 대학에 긴급 보안권고…연세대·경희대 잇단 해킹에 악성 해외 IP 차단 요청</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210501</link>
+      <guid isPermaLink="false">secnews:article:dd54d0045356b2e0cde5fc220882fc83e50dce1157d25784682d0e3b1ef1df36</guid>
+      <category>국내 보안</category>
+      <description>2026-12-27 · 데일리시큐</description>
+      <pubDate>Sun, 27 Dec 2026 11:50:02 +0900</pubDate>
+    </item>
+    <item>
+      <title>[단독 후속-2] 네이버클라우드 해킹 이후 연세대도 침해사고…대학 90여 곳 LMS 구축, 기간계 클라우드 보안 실태 조사 시급</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210499</link>
+      <guid isPermaLink="false">secnews:article:8041b0b7bd9269b8e42ace91790ce4434092ac6d186f3e7d94487bc599e1c615</guid>
+      <category>국내 보안</category>
+      <description>2026-12-27 · 데일리시큐</description>
+      <pubDate>Sun, 27 Dec 2026 11:50:02 +0900</pubDate>
+    </item>
+    <item>
+      <title>스마트 계약 허점으로 289만달러 빼돌려... ‘노매드 브리지’ 탈취범, 미국서 유죄 인정</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148216</link>
+      <guid isPermaLink="false">secnews:article:4f9a5687f804772152d4389bfcdbc0039529c140a2d98f56b10597f3f0baacec</guid>
+      <category>국내 보안</category>
+      <description>2026-12-27 · 보안뉴스 사건·사고</description>
+      <pubDate>Sun, 27 Dec 2026 11:50:02 +0900</pubDate>
+    </item>
+    <item>
+      <title>2027년 사이버보안 대전환…AI 자율성 통제·비인간 신원 보호·양자내성암호가 핵심</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210513</link>
+      <guid isPermaLink="false">secnews:article:32ee21cacba90f19e3549b22a08fef55a085e6ec861076efd4537b2f0cff43f3</guid>
+      <category>국내 보안</category>
+      <description>2026-12-27 · 데일리시큐</description>
+      <pubDate>Sun, 27 Dec 2026 11:50:02 +0900</pubDate>
+    </item>
+    <item>
+      <title>2027년 AI 보안 8대 전망…‘AI 에이전트의 접근 권한’이 기업 보안 최대 과제로</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210512</link>
+      <guid isPermaLink="false">secnews:article:cb059a6228c7e9baf571e9d60e94741f7f7fa7d1acf63bf25df840c111f5fd9d</guid>
+      <category>국내 보안</category>
+      <description>2026-12-27 · 데일리시큐</description>
+      <pubDate>Sun, 27 Dec 2026 11:50:02 +0900</pubDate>
+    </item>
+    <item>
+      <title>SANS 전문가가 전망한 2027년 사이버보안 7대 변화…“AI 해킹 속도에 맞춰 방어체계 재설계해야”</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210511</link>
+      <guid isPermaLink="false">secnews:article:7b6ec73f28cf17a47d63eabec6f0b9c7e79fa5f2b599e1559b62508aa184a3cb</guid>
+      <category>국내 보안</category>
+      <description>2026-12-27 · 데일리시큐</description>
+      <pubDate>Sun, 27 Dec 2026 11:50:02 +0900</pubDate>
+    </item>
+    <item>
+      <title>캐나다 정부, 2027~2028 사이버 위협 전망…AI 자율형 해킹·국가 핵심 인프라 침투 경고</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210510</link>
+      <guid isPermaLink="false">secnews:article:8599b067731ea88d5ec1bdec1bd7563ea8bc4b18aa023434e2f207cfec8bafe6</guid>
+      <category>국내 보안</category>
+      <description>2026-12-27 · 데일리시큐</description>
+      <pubDate>Sun, 27 Dec 2026 11:50:02 +0900</pubDate>
+    </item>
+    <item>
+      <title>DB 관리도구 어드미너, 로그인 전 서버 코드 실행 취약점 수정…CVSS 9.8</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210507</link>
+      <guid isPermaLink="false">secnews:article:7ffa4a65f6e49e19e04c9e5c27a790359bd9205c33fd5ff70e77b21410fc75e0</guid>
+      <category>국내 보안</category>
+      <description>2026-12-27 · 데일리시큐</description>
+      <pubDate>Sun, 27 Dec 2026 11:50:02 +0900</pubDate>
+    </item>
+    <item>
+      <title>[단독 후속-1] 네이버클라우드 해킹 이후 민간·금융·공공 전체 고객 임시 인증키 비활성화…계정관리 API 긴급 제한</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210498</link>
+      <guid isPermaLink="false">secnews:article:2b07e3b8f25a72b7cd9356a30169f6371ec7726dc2b1191a83494fbda344896e</guid>
+      <category>국내 보안</category>
+      <description>2026-12-26 · 데일리시큐</description>
+      <pubDate>Sat, 26 Dec 2026 12:20:38 +0900</pubDate>
+    </item>
+    <item>
+      <title>네이버클라우드 공공기관용 서비스 해킹... 일부 고객사 관리자 정보 유출</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148245</link>
+      <guid isPermaLink="false">secnews:article:d53e27b7c0786602a8db5e9e7aa88b2e6f1c7fe94e6e0e5246ec19b90ba832df</guid>
+      <category>국내 보안</category>
+      <description>2026-12-26 · 보안뉴스 사건·사고</description>
+      <pubDate>Sat, 26 Dec 2026 12:20:38 +0900</pubDate>
+    </item>
+    <item>
+      <title>연세대, 두 달 만에 또 해킹 정황... 대표 홈페이지도 ‘먹통’</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148242</link>
+      <guid isPermaLink="false">secnews:article:40185a09f5556db8253d529b455e8fdfa55981a97919d09ad6db56e03216be69</guid>
+      <category>국내 보안</category>
+      <description>2026-12-26 · 보안뉴스 사건·사고</description>
+      <pubDate>Sat, 26 Dec 2026 12:20:38 +0900</pubDate>
+    </item>
+    <item>
+      <title>브라질 보안 시장, 인력 중심 경비에서 AI·스마트 관제로 진화 중</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148166</link>
+      <guid isPermaLink="false">secnews:article:3351f9a0ba3a2c8e0c3702ba5e9174a7525ee36a2c5683cb242e780a59797222</guid>
+      <category>국내 보안</category>
+      <description>2026-12-26 · 보안뉴스</description>
+      <pubDate>Sat, 26 Dec 2026 12:20:38 +0900</pubDate>
+    </item>
+    <item>
+      <title>결제 버튼 누르면 카드 정보 빼돌려... 디지서트 장바구니에 탈취 코드 심겨</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148213</link>
+      <guid isPermaLink="false">secnews:article:a51e2118777bc05eee82af0b4d9a6abbfb282b9b237213bedc4b6d47d9507239</guid>
+      <category>국내 보안</category>
+      <description>2026-12-26 · 보안뉴스 사건·사고</description>
+      <pubDate>Sat, 26 Dec 2026 12:20:38 +0900</pubDate>
+    </item>
+    <item>
+      <title>인기 순위 올려 개발자 유혹... 악성 AI 에이전트 스킬 9000여 개, 윈도우 정보 탈취</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148164</link>
+      <guid isPermaLink="false">secnews:article:ffd72d411a2dc7a2b230d092b8f535815f2240ef781bf940132c38da972538b6</guid>
+      <category>국내 보안</category>
+      <description>2026-12-26 · 보안뉴스 사건·사고</description>
+      <pubDate>Sat, 26 Dec 2026 12:20:38 +0900</pubDate>
+    </item>
+    <item>
+      <title>[단독] 국민체육진흥공단 사이버 침해 정황…외부 인력 모집 공고에 서버 65대 보안 위협 명시</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210488</link>
+      <guid isPermaLink="false">secnews:article:7a95828940b0f39ae5e7e1330933e0df9e0481e226fe7d6d4983b7e515979432</guid>
+      <category>국내 보안</category>
+      <description>2026-12-25 · 데일리시큐</description>
+      <pubDate>Fri, 25 Dec 2026 12:21:21 +0900</pubDate>
+    </item>
+    <item>
+      <title>시큐브, AI 기반 안티랜섬웨어 ‘rGRIFFIN 3.0’ 보안기능확인서 획득</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148237</link>
+      <guid isPermaLink="false">secnews:article:a4facf8cacba61d64ed9cfb0e57a2af4f86dff30f57b1fc24f44c029f9537da3</guid>
+      <category>국내 보안</category>
+      <description>2026-12-25 · 보안뉴스</description>
+      <pubDate>Fri, 25 Dec 2026 12:21:21 +0900</pubDate>
+    </item>
+    <item>
+      <title>이반티 연동 키로 고객사 MS 클라우드 침입…새로 만든 인증키로 재접속</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210483</link>
+      <guid isPermaLink="false">secnews:article:cae7d9be50317557f5030f5ce7a90e759180cb1ae53dbf6903722a298eb70625</guid>
+      <category>국내 보안</category>
+      <description>2026-12-25 · 데일리시큐</description>
+      <pubDate>Fri, 25 Dec 2026 12:21:21 +0900</pubDate>
+    </item>
+  </channel>
+</rss>

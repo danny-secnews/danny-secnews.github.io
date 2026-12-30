@@ -1,0 +1,53 @@
+name: 편집 일정과 포털 검증
+
+on:
+  pull_request:
+  schedule:
+    # 한국 시간 목요일 10:17. 2027-01-07부터 주간 편집 마감 확인.
+    - cron: "17 1 * * 4"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 공통 시험과 스크립트 구문
+        run: |
+          python -m unittest discover -s scripts
+          for file in docs/assets/*.js; do node --check "$file"; done
+      - name: 새 분석 글 필수 항목 확인
+        if: github.event_name == 'pull_request'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          git diff --name-only -z --diff-filter=A --no-renames "$BASE...$HEAD" -- docs/kisa-cert docs/law | python scripts/report_check.py
+      - name: 새 글이 있으면 운영 환경처럼 임시 목록과 색인 생성
+        if: github.event_name == 'pull_request'
+        run: |
+          python tools/build_manifest.py --no-nav
+          python scripts/desk.py
+          python scripts/search_index.py
+          python scripts/hub.py
+      - name: 목록·조치·검색·구독 및 내부 링크 확인
+        run: |
+          python tools/build_manifest.py --no-nav --check
+          python scripts/desk.py --check
+          python scripts/search_index.py --check
+          python scripts/hub.py --check
+          python scripts/operations.py --verify-restore
+      - name: 이번 주 편집 일정과 검토 대기 건수
+        if: github.event_name != 'pull_request'
+        run: python scripts/operations.py --output "$RUNNER_TEMP/editorial.md"

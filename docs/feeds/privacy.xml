@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel>
+    <title>SecNews · 개인정보</title>
+    <link>https://danny-secnews.github.io/topics/</link>
+    <description>개인정보 관련 새 소식과 변경 이력</description>
+    <language>ko</language>
+    <item>
+      <title>[카드뉴스] "이력서 본문도 안 열었는데 털렸다"… 이수시스템 해킹으로 드러난 '파일명'의 함정</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148348</link>
+      <guid isPermaLink="false">secnews:article:a6f47b497c82be600c818533178389d5dcffbf0186203d825d6c8bf48a433b8c</guid>
+      <category>개인정보</category>
+      <description>2026-12-30 · 보안뉴스</description>
+      <pubDate>Wed, 30 Dec 2026 09:45:57 +0900</pubDate>
+    </item>
+    <item>
+      <title>법무부 K-ETA·비자포털·하이코리아 잇단 해킹…외국인 개인정보 39만8000건 유출 추정</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210591</link>
+      <guid isPermaLink="false">secnews:article:5c8dba1a3ca0c45060ef8cb0a45b01b4f3158524d3e8b7db77f5d2269722ad8f</guid>
+      <category>개인정보</category>
+      <description>2026-12-30 · 데일리시큐</description>
+      <pubDate>Wed, 30 Dec 2026 09:45:57 +0900</pubDate>
+    </item>
+    <item>
+      <title>글로우픽, 기존 해킹과 별개로 8만3858명 개인정보 추가 유출…2021년부터 외부 수집 확인</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210590</link>
+      <guid isPermaLink="false">secnews:article:231a7bff25f550260f2cfcc08d38bdd7007bbd953e8a74f34fa63b9b5caa9655</guid>
+      <category>개인정보</category>
+      <description>2026-12-30 · 데일리시큐</description>
+      <pubDate>Wed, 30 Dec 2026 09:45:57 +0900</pubDate>
+    </item>
+    <item>
+      <title>네오위즈 피망, 클라우드 접근 키 악용으로 개인정보 유출</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148333</link>
+      <guid isPermaLink="false">secnews:article:57da4bbf97c9f363cd033e972c85708336f17326420d40de62f5f04abd0f4b40</guid>
+      <category>개인정보</category>
+      <description>2026-12-30 · 보안뉴스</description>
+      <pubDate>Wed, 30 Dec 2026 09:45:57 +0900</pubDate>
+    </item>
+    <item>
+      <title>‘엽떡’ 웹 서버 파일 업로드 공격 당했다... 개인정보 유출 가능성</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148325</link>
+      <guid isPermaLink="false">secnews:article:024184a502cbb535cbf525004ce09861a71ec68a1ad1ff70704427e371716f91</guid>
+      <category>개인정보</category>
+      <description>2026-12-30 · 보안뉴스</description>
+      <pubDate>Wed, 30 Dec 2026 09:45:57 +0900</pubDate>
+    </item>
+    <item>
+      <title>학술연구정보서비스, 회원 정보·소셜 로그인 정보 유출</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148324</link>
+      <guid isPermaLink="false">secnews:article:95900bb0a7f4c503f8595a8316e55c44253adc1f895e310e7bb9548df300a6ad</guid>
+      <category>개인정보</category>
+      <description>2026-12-30 · 보안뉴스</description>
+      <pubDate>Wed, 30 Dec 2026 09:45:57 +0900</pubDate>
+    </item>
+    <item>
+      <title>매트릭스클라우드 해킹, 오뚜기로 번졌다... 고객 개인정보 1621건 유출</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148320</link>
+      <guid isPermaLink="false">secnews:article:59d0e57ee0de24ce083200f745efcc27116aa0499b8015fd02b4fa2d061103cb</guid>
+      <category>개인정보</category>
+      <description>2026-12-30 · 보안뉴스</description>
+      <pubDate>Wed, 30 Dec 2026 09:45:57 +0900</pubDate>
+    </item>
+    <item>
+      <title>의료인 커뮤니티 플랫폼 ‘메디스태프’, 외부 공격으로 개인정보 유출</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148318</link>
+      <guid isPermaLink="false">secnews:article:eb57279d0c64e7d094e1ef2db270d0d62a41bcf700eb8a6c4682bca2ccfc56c0</guid>
+      <category>개인정보</category>
+      <description>2026-12-30 · 보안뉴스</description>
+      <pubDate>Wed, 30 Dec 2026 09:45:57 +0900</pubDate>
+    </item>
+    <item>
+      <title>토스증권 개인정보 유출... 업무 대금 지급 대상자 명단 노출 탓</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148316</link>
+      <guid isPermaLink="false">secnews:article:2a567e4fbe79cfc48fa38736c3be46679694fe95a23ce698eec6bd394cd99770</guid>
+      <category>개인정보</category>
+      <description>2026-12-30 · 보안뉴스</description>
+      <pubDate>Wed, 30 Dec 2026 09:45:57 +0900</pubDate>
+    </item>
+    <item>
+      <title>사이버차르 속도... “국가안보실 중심 사이버 보안 전담기구 구성 중”</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148315</link>
+      <guid isPermaLink="false">secnews:article:0e8e87359702a1477a9efc9c875efd43464f8a99e3b95dc805e59ec24da97c1e</guid>
+      <category>개인정보</category>
+      <description>2026-12-30 · 보안뉴스 공공·정책</description>
+      <pubDate>Wed, 30 Dec 2026 09:45:57 +0900</pubDate>
+    </item>
+    <item>
+      <title>의협, 홈페이지 해킹에 협회원 개인정보 유출</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148314</link>
+      <guid isPermaLink="false">secnews:article:0901ed5918b29ff70608d962f1a66a0c37aa3e23670d7fabdc6733dd6fc2a0d4</guid>
+      <category>개인정보</category>
+      <description>2026-12-30 · 보안뉴스</description>
+      <pubDate>Wed, 30 Dec 2026 09:45:57 +0900</pubDate>
+    </item>
+    <item>
+      <title>“묻기 전 스스로 생각하고, 개인정보 입력 금지”... 학교 생성형 AI 활용 기준 나와</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148311</link>
+      <guid isPermaLink="false">secnews:article:31a198ecd309f2a2c30d6d20c2c42af446094bc61718a0855d71a8a8af240a72</guid>
+      <category>개인정보</category>
+      <description>2026-12-29 · 보안뉴스 공공·정책</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>카카오클라우드 개인정보 유출... 접근 키·관리자 계정 탈취 정황도</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148307</link>
+      <guid isPermaLink="false">secnews:article:259cbde4d4de5e2d021e5610c18640ed4fb7902462975af33f37fe077bad170d</guid>
+      <category>개인정보</category>
+      <description>2026-12-29 · 보안뉴스</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>GS25 교육 플랫폼 운영사 ‘겟스마트’ 해킹에 GS25 가맹점주 개인정보 유출</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148306</link>
+      <guid isPermaLink="false">secnews:article:1a5c467f411e8b2f71c0526fd4c7a9d41fedf6b90ef1300faeb0f28cb9204430</guid>
+      <category>개인정보</category>
+      <description>2026-12-29 · 보안뉴스</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>카카오클라우드 해킹…개인정보 유출, 관리자 계정 탈취·인증키 유출 정황</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210575</link>
+      <guid isPermaLink="false">secnews:article:758ec9d6d4507079498a8b8046df5c8d5467ba62735cc97bf4712da6de1b9ef4</guid>
+      <category>개인정보</category>
+      <description>2026-12-29 · 데일리시큐</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>세이브더칠드런 부모 교육 사이트 개인정보 유출…외부 무단 접근·파일 전송 정황 확인</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210574</link>
+      <guid isPermaLink="false">secnews:article:17051860358782b0c41808821c8d26a93c2bdb32c7242765643afeea16d15583</guid>
+      <category>개인정보</category>
+      <description>2026-12-29 · 데일리시큐</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>콜센터 솔루션 기업 매트릭스클라우드 해킹…금융·공공기관 등 고객사 추가 피해 우려</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210573</link>
+      <guid isPermaLink="false">secnews:article:1472b3a73a25ac2b1668d22323ed31fb18c1535e309410170de5be262e00d99e</guid>
+      <category>개인정보</category>
+      <description>2026-12-29 · 데일리시큐</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>고용노동부, 개인정보 유출 급증에 12개 산하기관 긴급 보안점검</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210567</link>
+      <guid isPermaLink="false">secnews:article:a83505afd4b8f7c60f452f73091ba6a02f97172a35c8e92b4a5eb27d29a3eee4</guid>
+      <category>개인정보</category>
+      <description>2026-12-29 · 데일리시큐</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>이랜드몰 고객 문의용 챗봇 해킹... 고객 개인정보 유출 가능성</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148286</link>
+      <guid isPermaLink="false">secnews:article:ee558cf9678f30e5d372c5f35d4da66e748a3ced1d996c9a36c6ad7c3779f3a9</guid>
+      <category>개인정보</category>
+      <description>2026-12-29 · 보안뉴스</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>교보증권도 해킹…비로그인 조회 서비스 통해 고객·임직원 992명 개인정보 유출</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210565</link>
+      <guid isPermaLink="false">secnews:article:05b4dc4918cf46836396a796a726d4983ceab4c03858da3766e3266287d963f0</guid>
+      <category>개인정보</category>
+      <description>2026-12-29 · 데일리시큐</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>동원F&amp;B, 고객센터 위탁업체 해킹으로 고객 전화번호 5,168개 유출</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210564</link>
+      <guid isPermaLink="false">secnews:article:d15aa254c09e6c902f9727df97ea6959bd9131cef0fa35b6385c34533313e98b</guid>
+      <category>개인정보</category>
+      <description>2026-12-29 · 데일리시큐</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>일본무역진흥기구 해킹, 6,358개 기업 경영정보 유출…한국 진출 기업 87곳도 조사 참여</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210560</link>
+      <guid isPermaLink="false">secnews:article:9f29c130735c3e3f07b0a9d10a7a2a7c2645002622d97c3023452fe9f3105f88</guid>
+      <category>개인정보</category>
+      <description>2026-12-29 · 데일리시큐</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>CU 점주·근무자 4만8000명 개인정보 유출</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148285</link>
+      <guid isPermaLink="false">secnews:article:5427197f162074f10f23fd6f219073310f380c568a13c12a8a46e90b71298673</guid>
+      <category>개인정보</category>
+      <description>2026-12-29 · 보안뉴스</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>글로벌 커피 거래 플랫폼 티피카, 고객정보 2,101건 유출…계약 종료된 위탁업체에 개인정보 남아 있었다</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210539</link>
+      <guid isPermaLink="false">secnews:article:22be79ffd6cf9ad9ea02b4d70de1465a6f004e538429cb1e167568ad8b398955</guid>
+      <category>개인정보</category>
+      <description>2026-12-28 · 데일리시큐</description>
+      <pubDate>Mon, 28 Dec 2026 12:16:39 +0900</pubDate>
+    </item>
+    <item>
+      <title>[단독] 게임사 웹젠, ‘뮤 모나크’ 이어 글로벌 ‘뮤 온라인’도 해킹…계정 아이디·이메일 유출 확인</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210538</link>
+      <guid isPermaLink="false">secnews:article:4deb64f7cca1427798ceafd589a55a4d2cb39b1ce805979e9eadb2eea198674f</guid>
+      <category>개인정보</category>
+      <description>2026-12-28 · 데일리시큐</description>
+      <pubDate>Mon, 28 Dec 2026 12:16:39 +0900</pubDate>
+    </item>
+    <item>
+      <title>한국수산회 수산식품 수출지원 플랫폼 침해…28일간 개인정보 유출 가능성</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210537</link>
+      <guid isPermaLink="false">secnews:article:297cedf8b4aee376848cb38c870749314c4b36c5a3f7cb0c172e9abb0c135b2c</guid>
+      <category>개인정보</category>
+      <description>2026-12-28 · 데일리시큐</description>
+      <pubDate>Mon, 28 Dec 2026 12:16:39 +0900</pubDate>
+    </item>
+    <item>
+      <title>영화·드라마 소품 렌탈업체 더프롭 해킹…고객정보에 근무자 출근기록·근무표까지 유출</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210536</link>
+      <guid isPermaLink="false">secnews:article:d09739f6a0e3b0931684f64d39a8d4638d1847863a7899b6ca8cdda6bb74b5f0</guid>
+      <category>개인정보</category>
+      <description>2026-12-28 · 데일리시큐</description>
+      <pubDate>Mon, 28 Dec 2026 12:16:39 +0900</pubDate>
+    </item>
+    <item>
+      <title>서울전차 운영사 위라이드, 홈페이지 침해사고…6개월 전부터 비인가 파일 설치 흔적</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210535</link>
+      <guid isPermaLink="false">secnews:article:c2a44b80c90b0d998f33dc1ea8455aac94059c9d8059931ff19953caa9e60b68</guid>
+      <category>개인정보</category>
+      <description>2026-12-28 · 데일리시큐</description>
+      <pubDate>Mon, 28 Dec 2026 12:16:39 +0900</pubDate>
+    </item>
+    <item>
+      <title>블루칩스 기프트코인, 1년 넘게 세 차례 침해…회원 거래내역·매장 비밀키 유출</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210534</link>
+      <guid isPermaLink="false">secnews:article:6dfab05e84f82f2b8a4d6f9374127f3a9bba4408acaa25c41c375568da568f17</guid>
+      <category>개인정보</category>
+      <description>2026-12-28 · 데일리시큐</description>
+      <pubDate>Mon, 28 Dec 2026 12:16:39 +0900</pubDate>
+    </item>
+    <item>
+      <title>LG CNS, 기업용 챗GPT·스마트팩토리 기술지원 시스템 해킹…개인정보 유출 우려</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210533</link>
+      <guid isPermaLink="false">secnews:article:80c763dc6092bef41b96e3189da987fe4d2e4db4eb660a42c00d0b1e2927779e</guid>
+      <category>개인정보</category>
+      <description>2026-12-28 · 데일리시큐</description>
+      <pubDate>Mon, 28 Dec 2026 12:16:39 +0900</pubDate>
+    </item>
+    <item>
+      <title>티맥스티베로·티맥스소프트 개인정보 유출 가능성…관계사 시스템 침해 여파 주목</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210531</link>
+      <guid isPermaLink="false">secnews:article:7481fe37551b2da0d207d8e0f3538476299b63ff02492877e88acc3f8c06cde7</guid>
+      <category>개인정보</category>
+      <description>2026-12-28 · 데일리시큐</description>
+      <pubDate>Mon, 28 Dec 2026 12:16:39 +0900</pubDate>
+    </item>
+    <item>
+      <title>티맥스소프트, 관계사 시스템 침해로 개인정보 유출 가능성…사번·비밀번호 등 5개 항목</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210530</link>
+      <guid isPermaLink="false">secnews:article:18209dc51947a44b020087587738ebe2101c6aa33d3eab065012d9fc07c06202</guid>
+      <category>개인정보</category>
+      <description>2026-12-28 · 데일리시큐</description>
+      <pubDate>Mon, 28 Dec 2026 12:16:39 +0900</pubDate>
+    </item>
+    <item>
+      <title>스펙트라 해킹 여파 교원웰스까지…카카오 상담 고객 개인정보 유출 가능성</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210529</link>
+      <guid isPermaLink="false">secnews:article:9fcdb08775e3febdfb0c5e19ffce6c2030e5f71b7c52ab3916554ce13e10d1e1</guid>
+      <category>개인정보</category>
+      <description>2026-12-28 · 데일리시큐</description>
+      <pubDate>Mon, 28 Dec 2026 12:16:39 +0900</pubDate>
+    </item>
+    <item>
+      <title>개인정보보호 서비스 기업마저 해킹…지키다, 고객 개인정보 유출</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210527</link>
+      <guid isPermaLink="false">secnews:article:2ae4433ed186bed3fccb77314e51b618028665e73ec7b8d2b52bf8a69e2f1f20</guid>
+      <category>개인정보</category>
+      <description>2026-12-28 · 데일리시큐</description>
+      <pubDate>Mon, 28 Dec 2026 12:16:39 +0900</pubDate>
+    </item>
+    <item>
+      <title>플릿튠 해킹 불똥…푸드케어 고객 배송지·공동현관 출입정보 유출</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210526</link>
+      <guid isPermaLink="false">secnews:article:4aacad476be68687afca78b2865e7af5d921ef341fc9742b06055e0140c29483</guid>
+      <category>개인정보</category>
+      <description>2026-12-28 · 데일리시큐</description>
+      <pubDate>Mon, 28 Dec 2026 12:16:39 +0900</pubDate>
+    </item>
+    <item>
+      <title>하이로컬 해킹, 내부 백업 파일 탈취…회원 메시지·비밀번호·페이팔 계정 정보 유출</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210518</link>
+      <guid isPermaLink="false">secnews:article:2ed06769b199b65eda812d6f164e37f9fa3e1e10e5b9c2cd7749ea5685bd19a6</guid>
+      <category>개인정보</category>
+      <description>2026-12-27 · 데일리시큐</description>
+      <pubDate>Sun, 27 Dec 2026 11:50:02 +0900</pubDate>
+    </item>
+    <item>
+      <title>[단독] 11월 해킹당한 굿닥, 12월 두번째 다크웹에 등장…해커 조직 EXFS Team “3.3GB 데이터 탈취” 주장</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210516</link>
+      <guid isPermaLink="false">secnews:article:0510b13818d7c4592f93443b2e19842a3e1110cedec7509cfd7fa4257f63b3cd</guid>
+      <category>개인정보</category>
+      <description>2026-12-27 · 데일리시큐</description>
+      <pubDate>Sun, 27 Dec 2026 11:50:02 +0900</pubDate>
+    </item>
+    <item>
+      <title>오리온, 협력사 소통 포털 해킹으로 개인정보 2440건 유출</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148252</link>
+      <guid isPermaLink="false">secnews:article:b635c39abba1972b56c43042380f679b4ba4ba0c5866841bb16a32705a994a9d</guid>
+      <category>개인정보</category>
+      <description>2026-12-27 · 보안뉴스</description>
+      <pubDate>Sun, 27 Dec 2026 11:50:02 +0900</pubDate>
+    </item>
+    <item>
+      <title>부산도시철도 앱 개인정보 유출 의심... 이름·전화번호 등 노출 가능성</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148251</link>
+      <guid isPermaLink="false">secnews:article:f0773414b934d75afd566b6b0e6e49a557fde5b92aedb7588c359d9d06dd685f</guid>
+      <category>개인정보</category>
+      <description>2026-12-27 · 보안뉴스</description>
+      <pubDate>Sun, 27 Dec 2026 11:50:02 +0900</pubDate>
+    </item>
+    <item>
+      <title>카시오, 상품 후기 위탁사 침해로 고객정보 135만여 건 유출 가능성…일본·미국·영국 온라인몰 영향</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210509</link>
+      <guid isPermaLink="false">secnews:article:51987b7f5c670c80a023f84879ae2aaeb092bb4375c2e75676e848e58b6f3a43</guid>
+      <category>개인정보</category>
+      <description>2026-12-27 · 데일리시큐</description>
+      <pubDate>Sun, 27 Dec 2026 11:50:02 +0900</pubDate>
+    </item>
+    <item>
+      <title>일본 정부 전자민원 시스템 침해…미제출 신청서 등 약 30만 명 개인정보 유출 가능성</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210505</link>
+      <guid isPermaLink="false">secnews:article:82ea0ea2fdc6d4f4c38d861bef629f3ce8f6194bfdc7d05a06d848f705caaddf</guid>
+      <category>개인정보</category>
+      <description>2026-12-27 · 데일리시큐</description>
+      <pubDate>Sun, 27 Dec 2026 11:50:02 +0900</pubDate>
+    </item>
+    <item>
+      <title>주식교육 플랫폼 ‘나주다 스쿨’ 해킹…회원 7,017명 개인정보 유출</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210503</link>
+      <guid isPermaLink="false">secnews:article:30a19b66686e3140a7b319d13c2bb78d8df605f7e4a2fa86f9a67fb8ea94124a</guid>
+      <category>개인정보</category>
+      <description>2026-12-27 · 데일리시큐</description>
+      <pubDate>Sun, 27 Dec 2026 11:50:02 +0900</pubDate>
+    </item>
+    <item>
+      <title>중원대학교 학사시스템 해킹…주민등록번호·계좌번호·보호자 정보 유출 추정</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210502</link>
+      <guid isPermaLink="false">secnews:article:6ba04a549b601228441bb9b2df963335ee862919f4a878ae21714d5ad79c4df9</guid>
+      <category>개인정보</category>
+      <description>2026-12-27 · 데일리시큐</description>
+      <pubDate>Sun, 27 Dec 2026 11:50:02 +0900</pubDate>
+    </item>
+    <item>
+      <title>[단독] 카카오 자회사 디케이테크인 또 해킹…스마트민원행정·마을방송 관리자 비밀번호 유출</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210500</link>
+      <guid isPermaLink="false">secnews:article:187707ad7db3e030b882f4678623bb59884538b1f69ea0d338f3b2c68f309c83</guid>
+      <category>개인정보</category>
+      <description>2026-12-27 · 데일리시큐</description>
+      <pubDate>Sun, 27 Dec 2026 11:50:02 +0900</pubDate>
+    </item>
+    <item>
+      <title>GIST AI 플랫폼 해킹... 회원 329명 개인정보 유출</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148249</link>
+      <guid isPermaLink="false">secnews:article:3c27f3735863a5e07b490d7f891005dbfbd741507a9dc7e449deec351f19e170</guid>
+      <category>개인정보</category>
+      <description>2026-12-27 · 보안뉴스</description>
+      <pubDate>Sun, 27 Dec 2026 11:50:02 +0900</pubDate>
+    </item>
+    <item>
+      <title>광주과학기술원 AI 플랫폼 해킹…이용자 329명 개인정보 유출</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210497</link>
+      <guid isPermaLink="false">secnews:article:d083e31e7c7908eaa9d111a558bdf3084ca5c42f0fa7f9c3016f40edc4f0f2ff</guid>
+      <category>개인정보</category>
+      <description>2026-12-26 · 데일리시큐</description>
+      <pubDate>Sat, 26 Dec 2026 12:20:38 +0900</pubDate>
+    </item>
+    <item>
+      <title>일본골프협회 해킹... 선수 1만2400명 개인정보 유출</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148247</link>
+      <guid isPermaLink="false">secnews:article:cfa4ae6dadc87620687504cdb03ff0c25aab98cb3e15aa68f1504f0f1f4b1c83</guid>
+      <category>개인정보</category>
+      <description>2026-12-26 · 보안뉴스</description>
+      <pubDate>Sat, 26 Dec 2026 12:20:38 +0900</pubDate>
+    </item>
+    <item>
+      <title>중원대학교, 외부 해킹으로 개인정보 유출 추정... 긴급 보안조치 착수</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148246</link>
+      <guid isPermaLink="false">secnews:article:6cf57a46d1664b2ff7518dbfa532db7c7bc5e78c24c0d2e7d99853f046b28159</guid>
+      <category>개인정보</category>
+      <description>2026-12-26 · 보안뉴스</description>
+      <pubDate>Sat, 26 Dec 2026 12:20:38 +0900</pubDate>
+    </item>
+    <item>
+      <title>[단독] 네이버클라우드, 12월 22일 사이버 침해사고 발생…KISA 조사 착수</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210496</link>
+      <guid isPermaLink="false">secnews:article:20b30ce4989f7c503875ade486d11a6e1590830dc35730e0fcd56e97b73bfd4c</guid>
+      <category>개인정보</category>
+      <description>2026-12-26 · 데일리시큐</description>
+      <pubDate>Sat, 26 Dec 2026 12:20:38 +0900</pubDate>
+    </item>
+    <item>
+      <title>연말연시 사이버위협 비상... 청와대 국가안보실, 민·관·군 대응태세 점검</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148244</link>
+      <guid isPermaLink="false">secnews:article:1d0811c7cedf957eb2b3403e4543cdc4e58238ca9e8b308400debb862adc5aa1</guid>
+      <category>개인정보</category>
+      <description>2026-12-26 · 보안뉴스 공공·정책</description>
+      <pubDate>Sat, 26 Dec 2026 12:20:38 +0900</pubDate>
+    </item>
+  </channel>
+</rss>

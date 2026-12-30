@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel>
+    <title>SecNews · 해외 보안</title>
+    <link>https://danny-secnews.github.io/topics/</link>
+    <description>해외 보안 관련 새 소식과 변경 이력</description>
+    <language>ko</language>
+    <item>
+      <title>PaperCut patches seven flaws exploited in zero-day attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/</link>
+      <guid isPermaLink="false">secnews:article:4366badecf792280f1365e62063acba13fb74351a6b8b5adee54a492a2844ce7</guid>
+      <category>해외 보안</category>
+      <description>2026-12-30 · BleepingComputer</description>
+      <pubDate>Wed, 30 Dec 2026 09:45:57 +0900</pubDate>
+    </item>
+    <item>
+      <title>Hackers exploit critical RCE flaw in ByteDance AI agent</title>
+      <link>https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/</link>
+      <guid isPermaLink="false">secnews:article:eaf74871c5d0baa0cae30746b0b400a718c199e31d7422a58ee1235c3eaaafdd</guid>
+      <category>해외 보안</category>
+      <description>2026-12-30 · BleepingComputer</description>
+      <pubDate>Wed, 30 Dec 2026 09:45:57 +0900</pubDate>
+    </item>
+    <item>
+      <title>Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack</title>
+      <link>https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html</link>
+      <guid isPermaLink="false">secnews:article:c31ad91e91a569819124a5016afbe59115b5be8fbe61f5bfba182d4c3e72c250</guid>
+      <category>해외 보안</category>
+      <description>2026-12-30 · The Hacker News</description>
+      <pubDate>Wed, 30 Dec 2026 09:45:57 +0900</pubDate>
+    </item>
+    <item>
+      <title>Google confirms hackers stole Gemini 4 AI model code in breach</title>
+      <link>https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/</link>
+      <guid isPermaLink="false">secnews:article:61e898a4bad8cab8ca994124675fb75299b753b1e6140f8818e1bbd82409db75</guid>
+      <category>해외 보안</category>
+      <description>2026-12-30 · BleepingComputer</description>
+      <pubDate>Wed, 30 Dec 2026 09:45:57 +0900</pubDate>
+    </item>
+    <item>
+      <title>Red Hat takes Ansible Galaxy offline following security breach</title>
+      <link>https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/</link>
+      <guid isPermaLink="false">secnews:article:384c237ec4143596b020ac8913dd58f754919522f612684dd5a2a486f79b0d13</guid>
+      <category>해외 보안</category>
+      <description>2026-12-30 · BleepingComputer</description>
+      <pubDate>Wed, 30 Dec 2026 09:45:57 +0900</pubDate>
+    </item>
+    <item>
+      <title>CISA Adds Four Known Exploited Vulnerabilities to Catalog</title>
+      <link>https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog</link>
+      <guid isPermaLink="false">secnews:article:9a277e787e171c8d565190c317638e3748d307a732db14007d292ceb7f61e749</guid>
+      <category>해외 보안</category>
+      <description>2026-12-30 · CISA Advisories</description>
+      <pubDate>Wed, 30 Dec 2026 09:45:57 +0900</pubDate>
+    </item>
+    <item>
+      <title>Citrix discloses breach, urges customers to rotate credentials</title>
+      <link>https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/</link>
+      <guid isPermaLink="false">secnews:article:e19ccfcf9c60494b20ad6a73ebfc3b7396a61653cab9c15501f6c3573abc1052</guid>
+      <category>해외 보안</category>
+      <description>2026-12-30 · BleepingComputer</description>
+      <pubDate>Wed, 30 Dec 2026 09:45:57 +0900</pubDate>
+    </item>
+    <item>
+      <title>Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages</title>
+      <link>https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html</link>
+      <guid isPermaLink="false">secnews:article:342f77946780c1c80571b029dac980be1121ec87fce42b0d90f0095aaacdee3f</guid>
+      <category>해외 보안</category>
+      <description>2026-12-30 · The Hacker News</description>
+      <pubDate>Wed, 30 Dec 2026 09:45:57 +0900</pubDate>
+    </item>
+    <item>
+      <title>Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers</title>
+      <link>https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html</link>
+      <guid isPermaLink="false">secnews:article:456897b9712a47f61416af4fd0e4a00dc6c1ee5514b82041ff5e113b6434ccf7</guid>
+      <category>해외 보안</category>
+      <description>2026-12-29 · The Hacker News</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One</title>
+      <link>https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html</link>
+      <guid isPermaLink="false">secnews:article:3bc5bd7cdf7740126638ece6a57b0359cb66f5d0c5195fc66ce082ab1c80decf</guid>
+      <category>해외 보안</category>
+      <description>2026-12-29 · The Hacker News</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation</title>
+      <link>https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html</link>
+      <guid isPermaLink="false">secnews:article:25292a9e203e600b8c91f2aee344233399568ab7118d34e70045be2d30787d26</guid>
+      <category>해외 보안</category>
+      <description>2026-12-29 · The Hacker News</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens</title>
+      <link>https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html</link>
+      <guid isPermaLink="false">secnews:article:4421ce592d73d19df656c9f74df836577b270a3361cdbbaeb0f5785e0b9b29a3</guid>
+      <category>해외 보안</category>
+      <description>2026-12-29 · The Hacker News</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>Japan suspends some online services after My Number Portal breach</title>
+      <link>https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/</link>
+      <guid isPermaLink="false">secnews:article:60cc62fe113ab322c08d7a354c07bcfd63e0b6e86c9814051b50a1a00f9f5e51</guid>
+      <category>해외 보안</category>
+      <description>2026-12-29 · BleepingComputer</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>Blackboard confirms security breach behind global LMS outage</title>
+      <link>https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/</link>
+      <guid isPermaLink="false">secnews:article:fe0500f066b85751ee35b6d55c2c629a5dc1c6c6125b646062d4d198e56494e0</guid>
+      <category>해외 보안</category>
+      <description>2026-12-29 · BleepingComputer</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>HaloPSA urges self-hosted users to go offline amid zero-day attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/</link>
+      <guid isPermaLink="false">secnews:article:88d1867898fb0b68bf27081d0bdfe31feef6e2cce85348cba463066dc86f03bc</guid>
+      <category>해외 보안</category>
+      <description>2026-12-29 · BleepingComputer</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More</title>
+      <link>https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html</link>
+      <guid isPermaLink="false">secnews:article:38d99e058ae2809964c2550bdb4ecf7b3d3ce59cd3bd042c1364a0994141219e</guid>
+      <category>해외 보안</category>
+      <description>2026-12-29 · The Hacker News</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>Mistral AI discloses breach, asks users to rotate credentials</title>
+      <link>https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/</link>
+      <guid isPermaLink="false">secnews:article:253a7835f2b990457fa363459628a7b6055d47bd3cdb374d69355fde3cccd86e</guid>
+      <category>해외 보안</category>
+      <description>2026-12-29 · BleepingComputer</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>CISA Adds Three Known Exploited Vulnerabilities to Catalog</title>
+      <link>https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog</link>
+      <guid isPermaLink="false">secnews:article:253932536ab08d3385e1462df6961385eb57dbeb7286e22341e67a094bdea633</guid>
+      <category>해외 보안</category>
+      <description>2026-12-29 · CISA Advisories</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved</title>
+      <link>https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html</link>
+      <guid isPermaLink="false">secnews:article:c9236509423e6aa4a46ed0621d40f396762b17738c93c72b067b63f230642332</guid>
+      <category>해외 보안</category>
+      <description>2026-12-29 · The Hacker News</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution</title>
+      <link>https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html</link>
+      <guid isPermaLink="false">secnews:article:2eedbe0bb410e440b0d0d4f60c825dbfe642ea76fb2eb53c05fbb37a215fa2b5</guid>
+      <category>해외 보안</category>
+      <description>2026-12-29 · The Hacker News</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>Vodafone data breach exposes banking details of some UK customers</title>
+      <link>https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/</link>
+      <guid isPermaLink="false">secnews:article:38569d1f2dc8e07e280ab9b382d075ac629903634cb64c51b54f6927ce6cb019</guid>
+      <category>해외 보안</category>
+      <description>2026-12-28 · BleepingComputer</description>
+      <pubDate>Mon, 28 Dec 2026 12:16:39 +0900</pubDate>
+    </item>
+    <item>
+      <title>Rogers warns of data breach impacting internet and TV customers</title>
+      <link>https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/</link>
+      <guid isPermaLink="false">secnews:article:f3a6a4f5a1c8a7d8f4f8ad703a7e5a358147ab12770828e9c2412d4230142574</guid>
+      <category>해외 보안</category>
+      <description>2026-12-28 · BleepingComputer</description>
+      <pubDate>Mon, 28 Dec 2026 12:16:39 +0900</pubDate>
+    </item>
+    <item>
+      <title>Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks</title>
+      <link>https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html</link>
+      <guid isPermaLink="false">secnews:article:a7016433e97b5adcb89b71e2b639ad01685f9e258143e5945693b2b4137d6e77</guid>
+      <category>해외 보안</category>
+      <description>2026-12-28 · The Hacker News</description>
+      <pubDate>Mon, 28 Dec 2026 12:16:39 +0900</pubDate>
+    </item>
+    <item>
+      <title>Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs</title>
+      <link>https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html</link>
+      <guid isPermaLink="false">secnews:article:e2f7fc1710f01712751d2938f3dc3c78d1e1fd9ed4c7f8d73c609602b0829121</guid>
+      <category>해외 보안</category>
+      <description>2026-12-27 · The Hacker News</description>
+      <pubDate>Sun, 27 Dec 2026 11:50:02 +0900</pubDate>
+    </item>
+    <item>
+      <title>Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack</title>
+      <link>https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/</link>
+      <guid isPermaLink="false">secnews:article:d83bcec0872da0222a12bc35505da94cf78e04dc37bef72514edc61134f49d91</guid>
+      <category>해외 보안</category>
+      <description>2026-12-27 · BleepingComputer</description>
+      <pubDate>Sun, 27 Dec 2026 11:50:02 +0900</pubDate>
+    </item>
+    <item>
+      <title>Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals</title>
+      <link>https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/</link>
+      <guid isPermaLink="false">secnews:article:a5074d175fa4fdbc43be57ed2a5d9a8047e68e8aa3d7eeb0676e67c51c81d0ab</guid>
+      <category>해외 보안</category>
+      <description>2026-12-27 · BleepingComputer</description>
+      <pubDate>Sun, 27 Dec 2026 11:50:02 +0900</pubDate>
+    </item>
+    <item>
+      <title>Kali Linux 2026.4 released with 5 new tools, GNOME 51</title>
+      <link>https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/</link>
+      <guid isPermaLink="false">secnews:article:d2c15a6e4daa0fc9341d26278bba122929bceb2efa6f49749851b2826e0db707</guid>
+      <category>해외 보안</category>
+      <description>2026-12-27 · BleepingComputer</description>
+      <pubDate>Sun, 27 Dec 2026 11:50:02 +0900</pubDate>
+    </item>
+    <item>
+      <title>WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data</title>
+      <link>https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html</link>
+      <guid isPermaLink="false">secnews:article:ae7e46dbea821d3fb7302c592acd7eec5ccda7eaff5b10685ed11059e1db61b0</guid>
+      <category>해외 보안</category>
+      <description>2026-12-27 · The Hacker News</description>
+      <pubDate>Sun, 27 Dec 2026 11:50:02 +0900</pubDate>
+    </item>
+    <item>
+      <title>INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects</title>
+      <link>https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html</link>
+      <guid isPermaLink="false">secnews:article:b1b86a7fbec937cba901c49591780aa14d46f2223a5cfd29f0e5f40a705c866b</guid>
+      <category>해외 보안</category>
+      <description>2026-12-26 · The Hacker News</description>
+      <pubDate>Sat, 26 Dec 2026 12:20:38 +0900</pubDate>
+    </item>
+    <item>
+      <title>Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites</title>
+      <link>https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html</link>
+      <guid isPermaLink="false">secnews:article:b06e0d0936265cd6b40d2c6ee48dc7727858091b257269b46692d163fff6e358</guid>
+      <category>해외 보안</category>
+      <description>2026-12-26 · The Hacker News</description>
+      <pubDate>Sat, 26 Dec 2026 12:20:38 +0900</pubDate>
+    </item>
+    <item>
+      <title>Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds</title>
+      <link>https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html</link>
+      <guid isPermaLink="false">secnews:article:29356c40f4d45a359bb0c119b54725a566914082d1b249efa94a4749358fdcca</guid>
+      <category>해외 보안</category>
+      <description>2026-12-26 · The Hacker News</description>
+      <pubDate>Sat, 26 Dec 2026 12:20:38 +0900</pubDate>
+    </item>
+    <item>
+      <title>Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version</title>
+      <link>https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html</link>
+      <guid isPermaLink="false">secnews:article:6db379bbc81eb79d467da42aced22624be66a50d4d77dea66233ccd6c5bc77d2</guid>
+      <category>해외 보안</category>
+      <description>2026-12-26 · The Hacker News</description>
+      <pubDate>Sat, 26 Dec 2026 12:20:38 +0900</pubDate>
+    </item>
+    <item>
+      <title>Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux</title>
+      <link>https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/</link>
+      <guid isPermaLink="false">secnews:article:e20a35b45bf7aaf4769a86a0edd719cfd97902e39de245b571d9338b8a7e094d</guid>
+      <category>해외 보안</category>
+      <description>2026-12-26 · BleepingComputer</description>
+      <pubDate>Sat, 26 Dec 2026 12:20:38 +0900</pubDate>
+    </item>
+    <item>
+      <title>Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords</title>
+      <link>https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html</link>
+      <guid isPermaLink="false">secnews:article:1a034c3c76a420e8c96fd4e477d8be50db06060b48284455ffb6198e1c880622</guid>
+      <category>해외 보안</category>
+      <description>2026-12-26 · The Hacker News</description>
+      <pubDate>Sat, 26 Dec 2026 12:20:38 +0900</pubDate>
+    </item>
+    <item>
+      <title>Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track</title>
+      <link>https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html</link>
+      <guid isPermaLink="false">secnews:article:b53c2986a4bf29d6e1f30831fc63e8202e3c093b0f56c572867af9afdf5c54e3</guid>
+      <category>해외 보안</category>
+      <description>2026-12-26 · The Hacker News</description>
+      <pubDate>Sat, 26 Dec 2026 12:20:38 +0900</pubDate>
+    </item>
+    <item>
+      <title>iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap</title>
+      <link>https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html</link>
+      <guid isPermaLink="false">secnews:article:959925edd58a103761fdf212817470293ff52b9d13098b646b9cb07ab7e4f353</guid>
+      <category>해외 보안</category>
+      <description>2026-12-26 · The Hacker News</description>
+      <pubDate>Sat, 26 Dec 2026 12:20:38 +0900</pubDate>
+    </item>
+    <item>
+      <title>Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL</title>
+      <link>https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html</link>
+      <guid isPermaLink="false">secnews:article:7817774d5d0affaa92c82d3712a9b3c0071d05e5b617424c9ccf873138212b55</guid>
+      <category>해외 보안</category>
+      <description>2026-12-26 · The Hacker News</description>
+      <pubDate>Sat, 26 Dec 2026 12:20:38 +0900</pubDate>
+    </item>
+    <item>
+      <title>Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian</title>
+      <link>https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html</link>
+      <guid isPermaLink="false">secnews:article:b9ca2ca4fb5a1a14954c28eac44a17c1bc8e00293cc495bd7218efbb8f3c94c8</guid>
+      <category>해외 보안</category>
+      <description>2026-12-26 · The Hacker News</description>
+      <pubDate>Sat, 26 Dec 2026 12:20:38 +0900</pubDate>
+    </item>
+    <item>
+      <title>Singapore healthcare data breach impacts 1.1 million people</title>
+      <link>https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/</link>
+      <guid isPermaLink="false">secnews:article:58f4d3493225aaf308f4c88101eb4cb5e32bffef0239022464019c0ede10c519</guid>
+      <category>해외 보안</category>
+      <description>2026-12-25 · BleepingComputer</description>
+      <pubDate>Fri, 25 Dec 2026 12:21:21 +0900</pubDate>
+    </item>
+    <item>
+      <title>PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers</title>
+      <link>https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html</link>
+      <guid isPermaLink="false">secnews:article:d99f24c7d7d13030b48c91392be88056b0d1d0b5c18955c7d220c7d536bd6306</guid>
+      <category>해외 보안</category>
+      <description>2026-12-25 · The Hacker News</description>
+      <pubDate>Fri, 25 Dec 2026 12:21:21 +0900</pubDate>
+    </item>
+    <item>
+      <title>KFC Japan warns of data breach affecting up to 17.45 million customers</title>
+      <link>https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/</link>
+      <guid isPermaLink="false">secnews:article:a71864a518900ff6a13f86117dd674edd12605e6acbbd8f6cf5eebcade2e6821</guid>
+      <category>해외 보안</category>
+      <description>2026-12-25 · BleepingComputer</description>
+      <pubDate>Fri, 25 Dec 2026 12:21:21 +0900</pubDate>
+    </item>
+    <item>
+      <title>PaperCut NG, MF servers targeted in AI-assisted zero-day attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/</link>
+      <guid isPermaLink="false">secnews:article:af18d1c017e4f059956ca3658594c066b8dd9ddf95d6ae738ad19a8a4e7e6ae9</guid>
+      <category>해외 보안</category>
+      <description>2026-12-25 · BleepingComputer</description>
+      <pubDate>Fri, 25 Dec 2026 12:21:21 +0900</pubDate>
+    </item>
+    <item>
+      <title>Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw</title>
+      <link>https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html</link>
+      <guid isPermaLink="false">secnews:article:ce0a01345b9eb5a20a05eb29b748ca46cde937c8481ff8979724d34db9a57d5f</guid>
+      <category>해외 보안</category>
+      <description>2026-12-25 · The Hacker News</description>
+      <pubDate>Fri, 25 Dec 2026 12:21:21 +0900</pubDate>
+    </item>
+    <item>
+      <title>Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files</title>
+      <link>https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html</link>
+      <guid isPermaLink="false">secnews:article:345cdcb168dd43d053d430519ad95aa035df5fe5f4bf44af0a9e58d9c4702c31</guid>
+      <category>해외 보안</category>
+      <description>2026-12-25 · The Hacker News</description>
+      <pubDate>Fri, 25 Dec 2026 12:21:21 +0900</pubDate>
+    </item>
+    <item>
+      <title>Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals</title>
+      <link>https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html</link>
+      <guid isPermaLink="false">secnews:article:355e25057fd518ae5f96e14cec366ca5554952e9f13c9c905b19785f8d26451a</guid>
+      <category>해외 보안</category>
+      <description>2026-12-25 · The Hacker News</description>
+      <pubDate>Fri, 25 Dec 2026 12:21:21 +0900</pubDate>
+    </item>
+    <item>
+      <title>ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories</title>
+      <link>https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html</link>
+      <guid isPermaLink="false">secnews:article:08ed2dd594a42345258aff3e3a8ed1fec76a7f465705d05a02e6cc2f66f178a8</guid>
+      <category>해외 보안</category>
+      <description>2026-12-25 · The Hacker News</description>
+      <pubDate>Fri, 25 Dec 2026 12:21:21 +0900</pubDate>
+    </item>
+    <item>
+      <title>Microsoft shares mitigations for unpatched Windows SMB flaw</title>
+      <link>https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/</link>
+      <guid isPermaLink="false">secnews:article:149133e2d413c7a46f70c0a3a52f71ccb8dc80fe1bfa21d1c409f8c58945bd31</guid>
+      <category>해외 보안</category>
+      <description>2026-12-25 · BleepingComputer</description>
+      <pubDate>Fri, 25 Dec 2026 12:21:21 +0900</pubDate>
+    </item>
+    <item>
+      <title>MongoDB warns of critical flaw enabling admin password resets</title>
+      <link>https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/</link>
+      <guid isPermaLink="false">secnews:article:1b7ae7f779631e123a84f23d591c7f763babcf0ba67de549739a9ac842bd9665</guid>
+      <category>해외 보안</category>
+      <description>2026-12-25 · BleepingComputer</description>
+      <pubDate>Fri, 25 Dec 2026 12:21:21 +0900</pubDate>
+    </item>
+    <item>
+      <title>Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure</title>
+      <link>https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html</link>
+      <guid isPermaLink="false">secnews:article:512773064f91325065acc40b250154451eaf91d8f8735cedea90553d9fd7d9b0</guid>
+      <category>해외 보안</category>
+      <description>2026-12-25 · The Hacker News</description>
+      <pubDate>Fri, 25 Dec 2026 12:21:21 +0900</pubDate>
+    </item>
+    <item>
+      <title>Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server</title>
+      <link>https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html</link>
+      <guid isPermaLink="false">secnews:article:1d81e82624abee63893b676d1c4affce2779b5756880f793cbdc593370391c80</guid>
+      <category>해외 보안</category>
+      <description>2026-12-25 · The Hacker News</description>
+      <pubDate>Fri, 25 Dec 2026 12:21:21 +0900</pubDate>
+    </item>
+  </channel>
+</rss>

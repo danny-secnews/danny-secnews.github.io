@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel>
+    <title>SecNews · 고객 정보 조회 API</title>
+    <link>https://danny-secnews.github.io/topics/</link>
+    <description>고객 정보 조회 API 관련 새 소식과 변경 이력</description>
+    <language>ko</language>
+    <item>
+      <title>[보강] 담당자별 조회 권한·경보 점검표</title>
+      <link>https://danny-secnews.github.io/law/2026-12-30-api-access-review.html</link>
+      <guid isPermaLink="false">secnews:change:api-report</guid>
+      <category>보강</category>
+      <description>2026-12-30 · SecNews 사례 분석에 가상 고객 자료로 확인할 항목과 증빙 예시를 담았습니다.</description>
+    </item>
+    <item>
+      <title>[최초 공지] 고객 정보 조회 API 접근통제 점검 권고</title>
+      <link>https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&amp;mCode=C020010000&amp;nttId=12759</link>
+      <guid isPermaLink="false">secnews:change:api-pipc</guid>
+      <category>최초 공지</category>
+      <description>2026-12-24 · 개인정보위가 델인터내셔널 조사 결과를 발표하고 접근 권한과 이상 조회 탐지 체계를 점검하도록 권고했습니다.</description>
+    </item>
+    <item>
+      <title>[보강] 보안뉴스의 조회 권한 관련 보도</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148224</link>
+      <guid isPermaLink="false">secnews:change:api-boan</guid>
+      <category>보강</category>
+      <description>2026-12-24 · 같은 조사 결과를 다룬 보도입니다. 권고의 근거는 개인정보위 발표에서 확인하세요.</description>
+    </item>
+    <item>
+      <title>[보강] 데일리시큐의 호출량 이상 탐지 관련 보도</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210484</link>
+      <guid isPermaLink="false">secnews:change:api-daily</guid>
+      <category>보강</category>
+      <description>2026-12-24 · 같은 사건에서 대량 조회 탐지가 늦어진 경위를 다룬 보도입니다.</description>
+    </item>
+    <item>
+      <title>용인 다보스병원 홈페이지 해킹…이용자 개인정보 조회·추출 정황 확인</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=209823</link>
+      <guid isPermaLink="false">secnews:article:3c04b5dc635d435fd34ba306433fd273cd3bdea5e64317ea48b6e5613e14950f</guid>
+      <category>개인정보</category>
+      <description>2026-11-29 · 데일리시큐</description>
+      <pubDate>Sun, 29 Nov 2026 12:55:18 +0900</pubDate>
+    </item>
+    <item>
+      <title>[이슈 진단] ARTEX로 금융권 광범위 공격, 무신사·강남언니·신한은행까지…AI가 파고든 ‘API 권한검증’ 허점</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=208718</link>
+      <guid isPermaLink="false">secnews:article:700343477f1cb730e606d22cb64c826481433ecdcc13f919b9df86ec68e71703</guid>
+      <category>국내 보안</category>
+      <description>2026-10-03 · 데일리시큐</description>
+      <pubDate>Sat, 03 Oct 2026 08:48:38 +0900</pubDate>
+    </item>
+  </channel>
+</rss>
