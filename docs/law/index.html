@@ -4,57 +4,51 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<title>법령·제도 분석 | 보안정보 브리핑</title>
-<meta name="description" content="정보보호·개인정보 관련 법령·제도와 주요 가이드의 내용 및 실무 영향을 분석합니다. 중요한 개정·공지가 있을 때 게시합니다.">
+<title>법령·제도 분석 | SecNews</title>
+<meta name="description" content="정보보호와 개인정보 관련 정책 소식을 모으고, 법령 개정과 주요 안내서가 실무에 미치는 영향을 정리했습니다.">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="보안정보 브리핑">
+<meta property="og:site_name" content="SecNews">
 <meta property="og:title" content="법령·제도 분석">
-<meta property="og:description" content="정보보호·개인정보 관련 법령·제도와 주요 가이드의 내용 및 실무 영향을 분석합니다. 중요한 개정·공지가 있을 때 게시합니다.">
+<meta property="og:description" content="정보보호와 개인정보 관련 정책 소식을 모으고, 법령 개정과 주요 안내서가 실무에 미치는 영향을 정리했습니다.">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231f4e8c'/%3E%3Cpath d='M7 10h18M7 16h18M7 22h11' stroke='%23fff' stroke-width='2.6'/%3E%3C/svg%3E">
+<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
 <link rel="stylesheet" href="../assets/portal.css">
+<script src="../assets/site-nav.js" defer data-site-nav></script>
+<script src="../assets/briefings.js" defer></script>
 <script src="../assets/portal.js" defer></script>
 </head>
 <body>
-<div class="page">
-
-  <header class="masthead">
-    <p class="crumb"><a href="../">보안정보 브리핑</a></p>
-    <h1 class="site-title">법령·제도 분석</h1>
-    <p class="site-desc">정보보호·개인정보 관련 법령·제도와 주요 가이드의 내용 및 실무 영향을 분석합니다. 중요한 개정·공지가 있을 때 게시합니다.</p>
-    <nav class="series-nav" aria-label="발행물">
-      <a href="../daily/">오늘의 보안이슈</a>
-      <a href="../kisa-cert/">KISA 보안공지 주간 리포트</a>
-      <a href="./" aria-current="page">법령·제도 분석</a>
-    </nav>
+<div class="wrap">
+  <header class="site">
+    <h1>법령·제도 분석</h1>
+    <p class="description">정보보호와 개인정보 관련 정책 소식을 모으고, 법령 개정과 주요 안내서가 실무에 미치는 영향을 정리했습니다.</p>
   </header>
 
   <main>
-    <section class="block" aria-labelledby="h-latest">
-      <h2 class="block-title" id="h-latest">최근 분석</h2>
-      <dl class="form">
-        <div><dt>게시일</dt><dd id="lead-date">불러오는 중</dd></div>
-        <div><dt>제목</dt><dd id="lead-title" class="headline">-</dd></div>
-      </dl>
-      <a class="button" id="lead-link" href="./">분석 보기</a>
-      <p class="notice" id="notice" hidden></p>
-      <noscript><p class="notice">목록을 보려면 자바스크립트를 켜 주세요.</p></noscript>
+    <noscript><p>자료 목록을 보려면 자바스크립트를 켜 주세요. <a href="../">홈으로 이동</a></p></noscript>
+    <p id="notice" role="status"></p>
+    <section class="block" id="week" aria-labelledby="h-week" hidden>
+      <div class="section-head">
+        <h2 id="h-week">최근 7일 정책 소식 <span id="week-count" class="count"></span></h2>
+        <a href="../daily/">데일리 브리핑 보기</a>
+      </div>
+      <p class="sub"><span id="period"></span>데일리 발행일 기준 · 출처와 제목으로 자동 선별 · 원문 날짜순</p>
+      <p id="week-status" role="status"></p>
+      <ul id="weekly" class="entries"></ul>
+      <button id="week-more" type="button" aria-controls="weekly" aria-expanded="false" hidden>더 보기</button>
     </section>
 
-    <section class="block" aria-labelledby="h-all">
-      <h2 class="block-title" id="h-all">전체 목록</h2>
-      <table class="ledger" id="archive">
-        <thead><tr><th scope="col">일자</th><th scope="col">제목</th></tr></thead>
-        <tbody><tr><td colspan="2" class="empty">불러오는 중</td></tr></tbody>
-      </table>
+    <section class="block" id="collection" aria-labelledby="h-all" hidden>
+      <h2 id="h-all">분석 자료 전체 목록 <span class="count" id="total"></span></h2>
+      <div id="archive" class="entries"></div>
     </section>
   </main>
 
-  <footer class="colophon">
-    <p>공개된 자료만 정리해 게시합니다. 각 항목의 원문 출처를 함께 확인하세요.</p>
+  <footer class="site">
+    <p>분석 자료는 게시 당시의 기준으로 작성했습니다. 현행 내용은 각 자료에 연결된 원문에서 확인하세요.</p>
     <p>정리 Danny Kim</p>
   </footer>
-
 </div>
 </body>
 </html>

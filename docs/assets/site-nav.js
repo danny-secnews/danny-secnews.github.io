@@ -11,11 +11,12 @@
 (function () {
   "use strict";
 
-  var SITE_NAME = "보안정보 브리핑";
+  var SITE_NAME = "SecNews";
   var SECTIONS = [
-    ["daily", "데일리"],
+    ["", "홈"],
+    ["daily", "데일리 브리핑"],
     ["kisa-cert", "KISA 주간"],
-    ["law", "법령·제도 분석"]
+    ["law", "법령·제도"]
   ];
 
   var me = document.currentScript;
@@ -29,32 +30,51 @@
   var path = location.pathname;
   var rel = path.indexOf(root.pathname) === 0 ? path.slice(root.pathname.length) : "";  // 예: daily/2026-10-02.html
   var current = rel.split("/")[0];
+  if (!document.querySelector('link[rel~="icon"]')) {
+    var favicon = document.createElement("link");
+    favicon.rel = "icon";
+    favicon.href = new URL("assets/mark.svg", root).href;
+    document.head.appendChild(favicon);
+  }
 
   // 상단 바와 발행일 이동 줄이 함께 쓰는 글꼴·색
   var FONT = "400 14px/1.45 \"Pretendard\",\"Apple SD Gothic Neo\",\"Malgun Gothic\",\"맑은 고딕\"," +
     "\"Noto Sans KR\",\"Noto Sans CJK KR\",system-ui,sans-serif";
   var TONES =
-    ".light{--ink:#1a1d23;--ink2:#3b414b;--rule:#cdd2d9;--accent:#1f4e8c}" +
-    ".dark{--ink:#e6e8eb;--ink2:#c7ccd3;--rule:#353b45;--accent:#8fb3ec}";
+    ".light{--ink:#142239;--ink2:#43526a;--rule:#e1e7ef;--accent:#2563eb;--card:#fff}" +
+    ".dark{--ink:#eef3fc;--ink2:#c1cde1;--rule:#2a3952;--accent:#8bb4ff;--card:#172237}";
 
-  var css =
-    ":host{display:block}" +
-    "@media print{:host{display:none!important}}" +
-    ".bar{font:" + FONT + ";color:var(--ink2);" +
-    "border-bottom:1px solid var(--rule);-webkit-text-size-adjust:100%;text-size-adjust:100%;" +
-    "word-break:keep-all;text-align:left;letter-spacing:normal}" +
-    ".in{box-sizing:border-box;max-width:736px;margin:0 auto;display:flex;flex-wrap:wrap;" +
-    "align-items:baseline;justify-content:space-between;gap:4px 16px;" +
-    "padding:calc(10px + env(safe-area-inset-top,0px)) calc(20px + env(safe-area-inset-right,0px))" +
-    " 10px calc(20px + env(safe-area-inset-left,0px))}" +
-    "a{color:inherit;text-decoration:none}" +
-    "a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}" +
-    "a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}" +
-    ".home{font-weight:700;color:var(--ink)}" +
-    ".links{display:flex;flex-wrap:wrap;gap:4px 14px}" +
-    ".links a{padding:2px 0;border-bottom:2px solid transparent}" +
-    ".links a[aria-current=page]{color:var(--ink);font-weight:700;border-bottom-color:currentColor}" +
-    TONES;
+  var css = `
+    :host {display:block}
+    @media print {:host {display:none!important}}
+    .bar {
+      font:${FONT}; color:var(--ink2); background:var(--card);
+      box-shadow:0 1px var(--rule); -webkit-text-size-adjust:100%; text-size-adjust:100%;
+      word-break:keep-all; text-align:left; letter-spacing:-.02em;
+      padding:env(safe-area-inset-top,0px) calc(24px + env(safe-area-inset-right,0px))
+              0 calc(24px + env(safe-area-inset-left,0px));
+    }
+    .in {max-width:1200px; margin:auto; display:flex; align-items:center; gap:52px}
+    a {color:inherit; text-decoration:none; display:flex; align-items:center}
+    a:hover {color:var(--accent)}
+    a:focus-visible {outline:2px solid var(--accent); outline-offset:2px}
+    .home {font-size:24px; font-weight:820; color:var(--ink); letter-spacing:-.05em}
+    .home img {margin-right:9px}
+    .home span {color:var(--accent)}
+    .links {display:flex; gap:32px; flex-wrap:wrap}
+    .links a {min-height:76px; font-size:16px; font-weight:620}
+    .links a[aria-current=page] {color:var(--accent); font-weight:720; box-shadow:inset 0 -3px}
+    .rss {gap:7px; margin-left:auto; font-weight:620; min-height:40px}
+    .rss svg {color:var(--accent)}
+    @media (max-width:799px) {
+      .bar {padding-left:calc(16px + env(safe-area-inset-left,0px));padding-right:calc(16px + env(safe-area-inset-right,0px))}
+      .in {gap:0; flex-wrap:wrap}
+      .home {min-height:58px; font-size:22px}
+      .home img {width:27px; height:auto; margin-right:7px}
+      .links {order:1; width:100%; justify-content:space-between; gap:0 8px}
+      .links a {min-height:44px; font-size:clamp(13px,3.8vw,16px)}
+    }
+  ` + TONES;
 
   var host = document.createElement("site-nav-bar");
   var shadow = host.attachShadow({ mode: "open" });
@@ -69,18 +89,40 @@
   var home = document.createElement("a");
   home.className = "home";
   home.href = root.href;
-  home.textContent = SITE_NAME;
+  home.setAttribute("aria-label", SITE_NAME + " 홈");
+  var mark = document.createElement("img");
+  mark.src = new URL("assets/mark.svg", root).href;
+  mark.width = 32;
+  mark.height = 36;
+  mark.alt = "";
+  home.append(mark, "Sec", make("span", "", "News"));
   var links = document.createElement("span");
   links.className = "links";
   SECTIONS.forEach(function (s) {
     var a = document.createElement("a");
-    a.href = new URL(s[0] + "/", root).href;
+    a.href = s[0] ? new URL(s[0] + "/", root).href : root.href;
     a.textContent = s[1];
     if (s[0] === current) a.setAttribute("aria-current", "page");
     links.appendChild(a);
   });
   inner.appendChild(home);
   inner.appendChild(links);
+  var rss = make("a", "rss", "RSS 구독");
+  rss.href = new URL("rss.xml", root).href;
+  var icon = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  icon.setAttribute("viewBox", "0 0 20 20");
+  icon.setAttribute("width", "18");
+  icon.setAttribute("height", "18");
+  icon.setAttribute("aria-hidden", "true");
+  var waves = document.createElementNS(icon.namespaceURI, "path");
+  waves.setAttribute("d", "M3 3a14 14 0 0 1 14 14M3 9a8 8 0 0 1 8 8M4 16h.1");
+  waves.setAttribute("fill", "none");
+  waves.setAttribute("stroke", "currentColor");
+  waves.setAttribute("stroke-width", "2.5");
+  waves.setAttribute("stroke-linecap", "round");
+  icon.appendChild(waves);
+  rss.prepend(icon);
+  inner.appendChild(rss);
   nav.appendChild(inner);
   shadow.appendChild(nav);
   body.insertBefore(host, body.firstChild);
@@ -111,7 +153,21 @@
     nav.className = "bar " + tone;
     dateBars.forEach(function (n) { n.className = "dn " + tone; });
   }
-  paint();
+  function applyTheme() {
+    // 예전 리포트 본문의 독립된 색상 설정은 유지한다.
+    if (document.querySelector('link[href$="/assets/style.css"]')) {
+      var theme;
+      try { theme = localStorage.getItem("secnews:theme"); } catch (e) { /* 로컬 저장소 차단 */ }
+      if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
+      else document.documentElement.removeAttribute("data-theme");
+    }
+    paint();
+  }
+  applyTheme();
+  window.addEventListener("pageshow", applyTheme);
+  window.addEventListener("storage", function (e) {
+    if (!e.key || e.key === "secnews:theme") applyTheme();
+  });
   if (window.matchMedia) {
     var mq = window.matchMedia("(prefers-color-scheme: dark)");
     if (mq.addEventListener) mq.addEventListener("change", paint);
@@ -133,18 +189,18 @@
     // 양옆은 글자 폭 아래로 줄지 않고(줄바꿈 없음), 모자라면 가운데 목록이 줄어듦
     // (달 묶음 때문에 목록 칸에 20px쯤 여유가 있어 글자는 가려지지 않음)
     "grid-template-columns:minmax(max-content,1fr) auto minmax(max-content,1fr);align-items:center;gap:8px}" +
-    ".light{--mute:#5f6670;color-scheme:light}.dark{--mute:#9ba3ad;color-scheme:dark}" +
+    ".light{--mute:#63728a;color-scheme:light}.dark{--mute:#a4b4cd;color-scheme:dark}" +
     "a{color:inherit;text-decoration:none}" +
-    "a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}" +
+    "a:hover{color:var(--accent)}" +
     "a:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}" +
-    ".prev,.next{padding:6px 0;white-space:nowrap}" +
+    ".prev,.next{padding:10px 0;white-space:nowrap;font-weight:600}" +
     ".prev{justify-self:start}" +
     ".next{justify-self:end;text-align:right}" +
     ".end{color:var(--mute)}" +
     ".pick{position:relative;display:flex;min-width:0}" +
-    "select{font:inherit;font-weight:600;color:var(--ink);background:transparent;margin:0;" +
-    "min-width:0;max-width:100%;border:1px solid var(--rule);border-radius:999px;" +
-    "padding:5px 30px 5px 14px;cursor:pointer;-webkit-appearance:none;-moz-appearance:none;appearance:none}" +
+    "select{font:inherit;font-weight:650;color:var(--ink);background:var(--card);margin:0;" +
+    "min-width:0;max-width:100%;border:1px solid var(--rule);border-radius:10px;" +
+    "padding:9px 30px 9px 14px;cursor:pointer;-webkit-appearance:none;-moz-appearance:none;appearance:none}" +
     "select:hover{border-color:var(--ink2)}" +
     "option{font-weight:400}option,optgroup{color:CanvasText;background:Canvas}" +
     ".pick::after{content:\"\";position:absolute;top:50%;right:14px;width:5px;height:5px;margin-top:-4px;" +
@@ -173,11 +229,12 @@
   function sideLink(dir, p) {  // dir: "prev"(이전 호, 왼쪽) | "next"(다음 호, 오른쪽)
     var a = make("a", dir);
     a.href = issueUrl(p.key);
-    a.setAttribute("aria-label", (dir === "prev" ? "이전 호: " : "다음 호: ") + full(p));
+    a.title = full(p);
     if (dir === "prev") a.appendChild(document.createTextNode("‹ "));
     a.appendChild(document.createTextNode(p.m + ". " + p.d + "."));
     a.appendChild(make("span", "wd", "(" + p.w + ")"));  // 좁은 화면에서는 숨김
     if (dir === "next") a.appendChild(document.createTextNode(" ›"));
+    a.setAttribute("aria-label", (dir === "prev" ? "이전 호 " : "다음 호 ") + a.textContent);
     return a;
   }
   function picker(list, cur) {  // 전체 발행일, 최신 → 과거, 달마다 묶음
@@ -209,6 +266,13 @@
 
   var issue = /^daily\/(?:(\d{4}-\d{2}-\d{2})(?:\.html)?|(?:index\.html)?)$/.exec(rel);
   if (!issue || !window.fetch || (issue[1] && !day(issue[1]))) return;  // 데일리 호가 아니면 여기까지
+
+  // 기존 발행본은 다시 만들지 않고 날짜 전용 자료의 수집 마감 시각을 화면에서 뺀다.
+  document.querySelectorAll(".items .sub").forEach(function (node) {
+    if (/^(KISA 보안공지|KISA 보고서·가이드|개인정보보호위원회 보도자료) · \d\d\/\d\d 23:59$/.test(node.textContent)) {
+      node.textContent = node.textContent.slice(0, -6);
+    }
+  });
 
   function mount(pos, label, parent, before) {
     var h = document.createElement("site-date-nav");

@@ -19,11 +19,15 @@ DAILY_DIR = os.path.join(DOCS, "daily")
 E = html.escape
 
 
-def fmt_time(iso: str | None) -> str:
+def fmt_time(iso: str | None, source: str = "") -> str:
     if not iso:
         return ""
     try:
-        return datetime.fromisoformat(iso).astimezone(KST).strftime("%m/%d %H:%M")
+        stamp = datetime.fromisoformat(iso).astimezone(KST)
+        # 날짜 전용 공지의 수집 마감값(23:59)은 실제 게시 시각이 아니다.
+        if source in {"KISA 보안공지", "KISA 보고서·가이드", "개인정보보호위원회 보도자료"} and (stamp.hour, stamp.minute) == (23, 59):
+            return stamp.strftime("%m/%d")
+        return stamp.strftime("%m/%d %H:%M")
     except Exception:  # noqa: BLE001
         return ""
 
@@ -49,7 +53,7 @@ def render_items(items: list[dict]) -> str:
         rows.append(
             f'<li class="{"hot" if it.get("highlight") else ""}">'
             f'<a class="t" href="{E(it["link"])}" target="_blank" rel="noopener noreferrer">{E(it["title"])}</a>'
-            f'<div class="sub">{E(it["source"])} · {fmt_time(it.get("published"))}</div>'
+            f'<div class="sub">{E(it["source"])} · {fmt_time(it.get("published"), it["source"])}</div>'
             f"{badge_html}</li>"
         )
     return f'<ul class="items">{"".join(rows)}</ul>'
@@ -87,6 +91,7 @@ PAGE = """<!doctype html>
 <meta property="og:site_name" content="{site_title}">
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="{url}">
+<link rel="icon" href="{assets}/mark.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="{site_title}" href="{base}/rss.xml">
 <link rel="stylesheet" href="{assets}/style.css">
 <script src="{assets}/site-nav.js" defer data-site-nav></script>
@@ -123,6 +128,7 @@ function copyLink(btn) {{
 
 def write_page(path: str, **kw) -> None:
     os.makedirs(os.path.dirname(path), exist_ok=True)
+    kw["desc"] = E(kw["desc"])
     with open(path, "w", encoding="utf-8") as fp:
         fp.write(PAGE.format(**kw))
 

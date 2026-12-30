@@ -1,166 +1,134 @@
-/* 보안정보 브리핑 — data/manifest.json을 읽어 포털·목록 페이지를 채운다.
-   - 외부 요청 없음. 경로는 전부 상대경로(저장소 이전·하위 경로 배포에도 그대로 동작)
-   - 화면에 넣는 값은 textContent로만 다룬다(innerHTML 미사용)
-   - <html data-root="" data-page="portal|kisa-cert|law"> 로 페이지를 구분 */
+/* 최근 데일리 발행분에서 뽑은 원문과 별도로 작성한 자료 목록을 분리한다. */
 (function () {
   "use strict";
 
-  var LABELS = { "daily": "데일리", "kisa-cert": "KISA 주간", "law": "법령·제도 분석" };
-  var DOW = ["일", "월", "화", "수", "목", "금", "토"];
-  var root = document.documentElement;
-  var ROOT = root.getAttribute("data-root") || "";
-  var PAGE = root.getAttribute("data-page") || "portal";
+  const { root, page } = document.documentElement.dataset;
+  const byId = id => document.getElementById(id);
+  const notice = byId("notice");
+  const archive = byId("archive");
+  const fullDate = new Intl.DateTimeFormat("ko-KR", { dateStyle: "full", timeZone: "UTC" });
 
-  function byId(id) { return document.getElementById(id); }
-
-  function append(node, children) {
-    [].concat(children == null ? [] : children).forEach(function (c) {
-      node.appendChild(typeof c === "string" ? document.createTextNode(c) : c);
-    });
+  function element(tag, text) {
+    const node = document.createElement(tag);
+    if (text) node.textContent = text;
     return node;
   }
 
-  function el(tag, attrs, children) {
-    var node = document.createElement(tag);
-    Object.keys(attrs || {}).forEach(function (k) { node.setAttribute(k, attrs[k]); });
-    return append(node, children);
-  }
-
-  function fill(id, children) {
-    var node = byId(id);
-    if (!node) return;
-    node.textContent = "";
-    append(node, children);
-  }
-
-  function ymd(d) {
-    var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(d || "");
-    return m ? [+m[1], +m[2], +m[3]] : null;
-  }
-  function two(n) { return (n < 10 ? "0" : "") + n; }
-  function dow(p) { return DOW[new Date(Date.UTC(p[0], p[1] - 1, p[2])).getUTCDay()]; }
-  // 공문서 날짜 표기: 2026. 10. 1.(목)
-  function longDate(d) { var p = ymd(d); return p ? p[0] + ". " + p[1] + ". " + p[2] + ".(" + dow(p) + ")" : "날짜 미상"; }
-  function monthDay(d) { var p = ymd(d); return p ? p[1] + ". " + p[2] + ".(" + dow(p) + ")" : ""; }
-  function shortDate(d) { var p = ymd(d); return p ? two(p[1]) + "." + two(p[2]) : "-"; }
-  function todayKST() { return new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10); }
-  function href(item) { return ROOT + item.url; }
-  function only(items, cat) { return items.filter(function (i) { return i.cat === cat; }); }
-
-  function newestFirst(a, b) {
-    if (a.date !== b.date) return a.date < b.date ? 1 : -1;
-    return a.url < b.url ? 1 : -1;
-  }
-
-  function row(item, withCat) {
-    var cells = [el("td", { "class": "d" }, el("time", { datetime: item.date, title: longDate(item.date) }, shortDate(item.date)))];
-    if (withCat) {
-      cells.push(el("td", { "class": "c" }, el("span", { "class": "tag", "data-cat": item.cat }, LABELS[item.cat] || item.cat)));
+  function dateLabel(date) {
+    if (!/^\d{4}-\d\d-\d\d$/.test(date) || !Number.isFinite(Date.parse(date))) {
+      return element("span", "날짜 미상");
     }
-    var title = [el("a", { href: href(item) }, item.title)];
-    if (!withCat && item.desc) title.push(el("span", { "class": "sub" }, item.desc));
-    cells.push(el("td", { "class": "t" }, title));
-    return el("tr", null, cells);
+    const time = element("time", date.slice(5).replace("-", "."));
+    time.dateTime = date;
+    time.title = fullDate.format(new Date(date));
+    return time;
   }
 
-  function renderPortal(items) {
-    var d = only(items, "daily")[0];
-    var link = byId("lead-link");
-    if (d) {
-      var fresh = d.date === todayKST();
-      fill("lead-date", [
-        el("span", { "class": "big" }, longDate(d.date)),
-        el("span", { "class": fresh ? "state now" : "state" }, fresh ? "오늘" : "최신")
-      ]);
-      fill("lead-count", d.total != null ? d.total + "건" + (d.major != null ? " (주요 " + d.major + "건)" : "") : "-");
-      fill("lead-headline", d.headline || d.desc || "-");
-      link.href = href(d);
-      link.textContent = fresh ? "오늘의 보안이슈 보기" : longDate(d.date) + " 호 보기";
+  function entry(item, external) {
+    const row = element("li");
+    const link = element("a");
+    const title = element("span");
+    const date = external ? item.published.slice(0, 10) : item.date;
+    const detail = external ? item.source : item.desc;
+    if (external) {
+      // readWeek에서 HTTP(S) 원문만 통과한다.
+      link.href = item.link;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
     } else {
-      fill("lead-date", "아직 발행된 호가 없습니다.");
+      link.href = root + item.url;
     }
-
-    ["daily", "kisa-cert", "law"].forEach(function (cat) {
-      var slot = document.querySelector('[data-latest="' + cat + '"]');
-      if (!slot) return;
-      var list = only(items, cat);
-      slot.textContent = "";
-      if (!list.length) { slot.textContent = "아직 발행된 자료가 없습니다."; return; }
-      var it = list[0];
-      append(slot, [
-        "최근 ",
-        el("a", { href: href(it) }, cat === "daily" ? longDate(it.date) + " 호" : it.title),
-        el("span", { "class": "count" }, "전체 " + list.length + "건")
-      ]);
-    });
-
-    // 데일리는 위에서 따로 보여 주므로 여기서는 분석 자료(KISA 주간·법령)만
-    var body = byId("ledger-body");
-    var rows = items.filter(function (i) { return i.cat !== "daily"; }).slice(0, 8);
-    body.textContent = "";
-    if (!rows.length) {
-      body.appendChild(el("tr", null, el("td", { colspan: "3", "class": "empty" }, "아직 게시된 분석 자료가 없습니다.")));
+    const text = item.source === "개인정보보호위원회 보도자료" ? item.title.replace(/\s+N$/, "") : item.title;
+    title.append(element("strong", text));
+    if (detail) {
+      const desc = element("span", detail);
+      desc.className = "sub";
+      title.append(desc);
     }
-    rows.forEach(function (it) { body.appendChild(row(it, true)); });
+    link.append(dateLabel(date), title);
+    row.append(link);
+    return row;
   }
 
-  function renderSeries(items) {
-    var it = items[0];
-    var link = byId("lead-link");
-    if (it) {
-      var lead = [el("span", { "class": "big" }, longDate(it.date))];
-      var s = ymd(it.date), u = ymd(it.until);
-      if (s && u) lead.push(" ", el("span", { "class": "range" }, "~ " + (u[0] !== s[0] ? longDate(it.until) : monthDay(it.until))));
-      fill("lead-date", lead);
-      fill("lead-title", it.title);
-      link.href = href(it);
-    } else {
-      fill("lead-date", "아직 게시된 자료가 없습니다.");
-      fill("lead-title", "-");
-      link.hidden = true;
-    }
-
-    var table = byId("archive");
-    Array.prototype.slice.call(table.tBodies).forEach(function (tb) { table.removeChild(tb); });
+  function renderArchive(items) {
     if (!items.length) {
-      table.appendChild(el("tbody", null, el("tr", null, el("td", { colspan: "2", "class": "empty" }, "아직 게시된 자료가 없습니다."))));
+      notice.textContent = "아직 게시된 분석 자료가 없습니다.";
       return;
     }
-    var group = null;
-    items.forEach(function (i) {
-      var key = i.date ? i.date.slice(0, 7) : "";
-      if (!group || group.key !== key) {
-        var p = /^(\d{4})-(\d{2})$/.exec(key);
-        group = { key: key, body: el("tbody") };
-        group.body.appendChild(el("tr", { "class": "month" },
-          el("th", { colspan: "2", scope: "rowgroup" }, p ? p[1] + "년 " + (+p[2]) + "월" : "날짜 미상")));
-        table.appendChild(group.body);
+    byId("total").textContent = items.length;
+    let month, list;
+    for (const item of items) {
+      const key = (item.date || "").slice(0, 7);
+      if (month !== key) {
+        month = key;
+        const [year, number] = month.split("-");
+        list = element("ul");
+        archive.append(element("h3", number ? year + "년 " + Number(number) + "월" : "날짜 미상"), list);
       }
-      group.body.appendChild(row(i, false));
-    });
-  }
-
-  function fail(err) {
-    if (window.console) console.error("manifest", err);
-    var note = byId("notice");
-    if (note) {
-      note.textContent = "발행 목록을 불러오지 못했습니다. 잠시 뒤 새로고침하거나 위·아래 메뉴로 각 발행물에 들어가세요.";
-      note.hidden = false;
+      list.append(entry(item, false));
     }
-    fill("lead-date", "-");
-    var body = byId("ledger-body");
-    if (body) body.textContent = "";
+    notice.textContent = "";
+    byId("collection").hidden = false;
   }
 
-  fetch(ROOT + "data/manifest.json", { cache: "no-cache" })
-    .then(function (r) {
-      if (!r.ok) throw new Error("HTTP " + r.status);
-      return r.json();
+  function relevant(item) {
+    if (page === "kisa-cert") return item.cat === "kisa";
+    if (!["privacy", "domestic"].includes(item.cat)) return false;
+    return /개인정보보호위원회|PIPC|보안뉴스 공공·정책/i.test(item.source)
+      || /개인정보위|개인정보보호위원회|과징금|과태료|시정명령|행정처분|법안|법령|개정|시행령|시행규칙|의무화|가이드라인|금감원|금융위원회|과기정통부/.test(item.title);
+  }
+
+  async function renderWeek(dates) {
+    const latest = dates.values().next().value;
+    if (!latest) return;
+    const status = byId("week-status");
+    byId("week").hidden = false;
+    status.textContent = "최근 발행분을 불러오는 중입니다.";
+    try {
+      const { keys, weekly, incomplete } = await window.Briefings.readWeek(latest, dates);
+      byId("period").textContent = [keys[0], keys[6]].map(key => key.replaceAll("-", ".")).join(" – ");
+      const rows = weekly.filter(relevant).map(item => entry(item, true));
+      if (incomplete.length) {
+        status.textContent = incomplete.map(key => key.slice(5).replace("-", ".")).join(", ") +
+          " 발행분을 불러오지 못했습니다.";
+      } else {
+        status.textContent = rows.length ? "" : "이 기간에 수집한 관련 자료가 없습니다.";
+      }
+      if (!rows.length && incomplete.length) return;
+      byId("week-count").textContent = rows.length;
+      byId("weekly").replaceChildren(...rows);
+      const extra = rows.slice(5);
+      if (!extra.length) return;
+      const button = byId("week-more");
+      function expand(open) {
+        for (const row of extra) row.hidden = !open;
+        button.setAttribute("aria-expanded", String(open));
+        button.textContent = open ? "접기" : extra.length + "건 더 보기";
+        if (open) extra[0].querySelector("a").focus();
+      }
+      expand(false);
+      button.hidden = false;
+      button.onclick = () => expand(extra[0].hidden);
+    } catch (error) {
+      console.error("week", error);
+      status.textContent = "최근 발행분을 불러오지 못했습니다. 잠시 후 새로고침해 주세요.";
+    }
+  }
+
+  notice.textContent = "발행 목록을 불러오는 중입니다.";
+  fetch(root + "data/manifest.json", { cache: "no-cache" })
+    .then(response => {
+      if (!response.ok) throw new Error("HTTP " + response.status);
+      return response.json();
     })
-    .then(function (m) {
-      var items = ((m && m.items) || []).slice().sort(newestFirst);
-      if (PAGE === "portal") renderPortal(items);
-      else renderSeries(only(items, PAGE));
+    .then(manifest => {
+      // manifest는 발행일 내림차순이다. 주간 기사 조회가 실패해도 분석 자료는 유지한다.
+      renderArchive(manifest.items.filter(item => item.cat === page));
+      const daily = manifest.items.filter(item => item.cat === "daily" && /^\d{4}-\d\d-\d\d$/.test(item.date));
+      renderWeek(new Set(daily.map(item => item.date)));
     })
-    .catch(fail);
+    .catch(error => {
+      console.error("manifest", error);
+      notice.textContent = "발행 목록을 불러오지 못했습니다. 잠시 후 새로고침해 주세요.";
+    });
 })();

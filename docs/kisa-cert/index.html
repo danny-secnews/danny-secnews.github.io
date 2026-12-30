@@ -4,57 +4,51 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<title>KISA 보안공지 주간 리포트 | 보안정보 브리핑</title>
-<meta name="description" content="한 주의 보호나라 보안공지를 모아 취약점별 조치 방법과 조치 확인 방법을 정리합니다. 매주 월요일에 발행합니다.">
+<title>KISA 보안공지와 주간 리포트 | SecNews</title>
+<meta name="description" content="보호나라의 업데이트 권고와 보안 자료, 취약점별 조치 방법을 정리한 주간 리포트를 모았습니다.">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="보안정보 브리핑">
-<meta property="og:title" content="KISA 보안공지 주간 리포트">
-<meta property="og:description" content="한 주의 보호나라 보안공지를 모아 취약점별 조치 방법과 조치 확인 방법을 정리합니다. 매주 월요일에 발행합니다.">
+<meta property="og:site_name" content="SecNews">
+<meta property="og:title" content="KISA 보안공지와 주간 리포트">
+<meta property="og:description" content="보호나라의 업데이트 권고와 보안 자료, 취약점별 조치 방법을 정리한 주간 리포트를 모았습니다.">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231f4e8c'/%3E%3Cpath d='M7 10h18M7 16h18M7 22h11' stroke='%23fff' stroke-width='2.6'/%3E%3C/svg%3E">
+<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
 <link rel="stylesheet" href="../assets/portal.css">
+<script src="../assets/site-nav.js" defer data-site-nav></script>
+<script src="../assets/briefings.js" defer></script>
 <script src="../assets/portal.js" defer></script>
 </head>
 <body>
-<div class="page">
-
-  <header class="masthead">
-    <p class="crumb"><a href="../">보안정보 브리핑</a></p>
-    <h1 class="site-title">KISA 보안공지 주간 리포트</h1>
-    <p class="site-desc">한 주의 보호나라 보안공지를 모아 취약점별 조치 방법과 조치 확인 방법을 정리합니다. 매주 월요일에 발행합니다.</p>
-    <nav class="series-nav" aria-label="발행물">
-      <a href="../daily/">오늘의 보안이슈</a>
-      <a href="./" aria-current="page">KISA 보안공지 주간 리포트</a>
-      <a href="../law/">법령·제도 분석</a>
-    </nav>
+<div class="wrap">
+  <header class="site">
+    <h1>KISA 보안공지와 주간 리포트</h1>
+    <p class="description">보호나라의 업데이트 권고와 보안 자료, 취약점별 조치 방법을 정리한 주간 리포트를 모았습니다.</p>
   </header>
 
   <main>
-    <section class="block" aria-labelledby="h-latest">
-      <h2 class="block-title" id="h-latest">최신호</h2>
-      <dl class="form">
-        <div><dt>발행일</dt><dd id="lead-date">불러오는 중</dd></div>
-        <div><dt>제목</dt><dd id="lead-title" class="headline">-</dd></div>
-      </dl>
-      <a class="button" id="lead-link" href="./">최신호 보기</a>
-      <p class="notice" id="notice" hidden></p>
-      <noscript><p class="notice">목록을 보려면 자바스크립트를 켜 주세요.</p></noscript>
+    <noscript><p>자료 목록을 보려면 자바스크립트를 켜 주세요. <a href="../">홈으로 이동</a></p></noscript>
+    <p id="notice" role="status"></p>
+    <section class="block" id="week" aria-labelledby="h-week" hidden>
+      <div class="section-head">
+        <h2 id="h-week">최근 7일 보안공지 <span id="week-count" class="count"></span></h2>
+        <a href="../#kisa">홈에서 공지 보기</a>
+      </div>
+      <p class="sub"><span id="period"></span>데일리 발행일 기준 · KISA 공지와 자료 자동 선별 · 원문 날짜순</p>
+      <p id="week-status" role="status"></p>
+      <ul id="weekly" class="entries"></ul>
+      <button id="week-more" type="button" aria-controls="weekly" aria-expanded="false" hidden>더 보기</button>
     </section>
 
-    <section class="block" aria-labelledby="h-all">
-      <h2 class="block-title" id="h-all">전체 목록</h2>
-      <table class="ledger" id="archive">
-        <thead><tr><th scope="col">일자</th><th scope="col">제목</th></tr></thead>
-        <tbody><tr><td colspan="2" class="empty">불러오는 중</td></tr></tbody>
-      </table>
+    <section class="block" id="collection" aria-labelledby="h-all" hidden>
+      <h2 id="h-all">주간 리포트 전체 목록 <span class="count" id="total"></span></h2>
+      <div id="archive" class="entries"></div>
     </section>
   </main>
 
-  <footer class="colophon">
-    <p>본 페이지는 공개된 원문을 바탕으로 작성한 개인 정리 자료이며, 한국인터넷진흥원(KISA)의 공식 발행물이 아닙니다. 관련 원문은 <a href="https://www.boho.or.kr/kr/bbs/list.do?menuNo=205020&amp;bbsId=B0000133">보호나라 보안공지</a> 등 공식 출처에서 확인할 수 있습니다.</p>
+  <footer class="site">
+    <p>개인이 공개 자료를 정리한 리포트이며 한국인터넷진흥원(KISA)의 공식 발행물이 아닙니다. 최신 권고는 <a href="https://www.boho.or.kr/kr/bbs/list.do?menuNo=205020&amp;bbsId=B0000133">보호나라 보안공지</a>에서 확인하세요.</p>
     <p>정리 Danny Kim</p>
   </footer>
-
 </div>
 </body>
 </html>
