@@ -1,0 +1,624 @@
+{
+  "2026-09-07": {
+    "reviewed": "2026-12-30",
+    "title": "9월 이후 달라진 지원 범위와 미적용 장비 확인",
+    "target": "Windows·DB·Linux 관리자, 전자상거래 담당자와 방화벽·개발 플랫폼 운영팀",
+    "action": "9월 7~13일에는 KISA 공지 4건을 다뤘고 Fortinet과 GitLab은 14일에 추가했습니다. 월별 업데이트 누락과 제품 지원 종료를 구분하세요. PostgreSQL 14는 지원이 끝났고 GitLab은 구형 계열에도 별도 수정이 나왔습니다.",
+    "evidence": "자산별 제품·계열, 실제 구동 버전, 적용한 보안 업데이트와 확인 시각을 남기세요. 9월 19일과 26일은 모두 토요일로 요일을 바로잡았습니다. 표의 두 날짜는 당시 편집자가 제안한 일정입니다.",
+    "rows": [
+      {
+        "name": "Windows · 9월 정기 업데이트",
+        "change": "CVE-2026-81963과 CVE-2026-85880은 9월 8일 KEV에 등재됐습니다. 현재는 12월 정기 공지와 제품별 지원 상태를 먼저 확인하고 누적 업데이트에서 9월 수정까지 반영됐는지 확인하세요.",
+        "proof": "대상 OS와 제품별 설치 기록을 관리 도구의 미완료·재시작 대기 목록과 대조합니다.",
+        "links": [
+          [
+            "KISA 9월",
+            "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72180"
+          ],
+          [
+            "KISA 12월",
+            "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73308"
+          ],
+          [
+            "CISA KEV 원본",
+            "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json"
+          ]
+        ]
+      },
+      {
+        "name": "Adobe Commerce · Magento",
+        "change": "CVE-2026-75650용 보안 수정은 9월 APSB26-146에서 확인합니다. 8월 APSB26-92와는 적용 대상이 달라 8월 패치 기록만으로 닫을 수 없습니다.",
+        "proof": "운영 패키지와 적용한 핫픽스를 대조하고 주문·결제 기능의 정상 여부를 기록합니다.",
+        "links": [
+          [
+            "KISA 공지",
+            "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72181"
+          ],
+          [
+            "Adobe APSB26-146",
+            "https://www.adobe.com/trust/security/products/commerce/apsb26-146.html"
+          ],
+          [
+            "Adobe Commerce 적용 안내",
+            "https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/announcements/commerce-apsb26-146"
+          ]
+        ]
+      },
+      {
+        "name": "PostgreSQL · 지원 종료 계열 분리",
+        "change": "공식 표에서 버전 14는 11월 12일 지원이 끝났습니다. 보안 수정이 필요하면 지원 중인 계열로 이전을 계획하세요. 12월 30일 기준 15~18 계열은 각각 15.20, 16.16, 17.12, 18.7이 게시돼 있습니다.",
+        "proof": "서버와 libpq·pg_dump가 설치된 작업 호스트를 나눕니다. 백업의 시험 복원과 연결 호환성 확인 결과를 남깁니다.",
+        "links": [
+          [
+            "KISA 공지",
+            "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72184"
+          ],
+          [
+            "CVE-2026-6473",
+            "https://www.postgresql.org/support/security/CVE-2026-6473/"
+          ],
+          [
+            "PostgreSQL 지원 버전표",
+            "https://www.postgresql.org/support/versioning/"
+          ],
+          [
+            "보호나라 11/17 후속 공지",
+            "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72310"
+          ]
+        ]
+      },
+      {
+        "name": "Linux · 배포판별 수정 확인",
+        "change": "CVE-2026-31554는 같은 커널 번호라도 배포판에서 수정 사항을 별도로 반영할 수 있습니다. 설치 패키지와 실제 동작 중인 커널을 함께 확인하세요.",
+        "proof": "호스트별 배포판 보안 공지와 패키지 수정 이력, 재시작 후 활성 커널을 연결합니다.",
+        "links": [
+          [
+            "KISA 공지",
+            "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72185"
+          ],
+          [
+            "Debian CVE-2026-31554",
+            "https://security-tracker.debian.org/tracker/CVE-2026-31554"
+          ]
+        ]
+      },
+      {
+        "name": "Fortinet · 9월 14일 추가",
+        "change": "FortiOS와 FortiSwitchManager의 CVE-2025-25249는 수정 계열이 서로 다릅니다. FortiOS 6.4처럼 이전이 필요한 계열은 별도 일정으로 관리하세요.",
+        "proof": "대기 장비까지 포함해 제품명·지원 계열·실행 버전을 확인하고 관리 접근 이력을 검토합니다.",
+        "links": [
+          [
+            "KISA 공지",
+            "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72187"
+          ],
+          [
+            "FortiOS 7.2.12 릴리스 노트",
+            "https://docs.fortinet.com/document/fortigate/7.2.12/fortios-release-notes/289806"
+          ]
+        ]
+      },
+      {
+        "name": "GitLab CE·EE · 9월 23일 추가 배포",
+        "change": "GitLab은 CVE-2026-85706 관련 수정을 19.0.9와 18.11.12에도 반영했습니다. 자체 운영 환경은 기존 수정 이력과 현재 지원되는 설치 목표를 구분하세요.",
+        "proof": "모든 노드의 실행 버전과 저장소 접근·백업 정상 여부를 기록합니다.",
+        "links": [
+          [
+            "KISA 공지",
+            "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72186"
+          ],
+          [
+            "GitLab 9/10 공지와 9/23 추가 수정",
+            "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-3-2-released/"
+          ],
+          [
+            "GitLab 패치 목록",
+            "https://docs.gitlab.com/releases/patches/"
+          ]
+        ]
+      }
+    ]
+  },
+  "2026-09-14": {
+    "reviewed": "2026-12-30",
+    "title": "Cisco 메일 장비의 추가 수정과 Check Point 후속 등재",
+    "target": "네트워크 인증·메일 보안 담당자, 서버·호스팅·단말 운영자",
+    "action": "메일 장비는 9월에 권고된 빌드라도 추가 확인이 필요합니다. 당시 미확인으로 분류한 Check Point 항목도 9월 22일에 악용 확인 목록에 올랐습니다. 9월 14~20일 KEV 신규 등재는 7건이며 그 이후의 변경은 아래에 따로 표시했습니다.",
+    "evidence": "제품명과 버전만 적은 항목은 실제 실행 중인 엔진·정책·서버 역할을 추가로 확인하세요. 미해당인 경우에도 판단에 사용한 구성과 확인일을 기록합니다.",
+    "rows": [
+      {
+        "name": "Cisco Secure Email Gateway · 추가 수정",
+        "change": "Cisco가 10월 31일 15.5.5-014에 대한 수정본을 갱신했습니다. 이 빌드는 CVE-2026-76461 대응을 위해 Retro Remediation Engine 4.0.2 이상인지 확인해야 합니다.",
+        "proof": "각 메일 장비의 AsyncOS와 엔진 버전을 한 쌍으로 남기고 정상 메일 처리 여부를 확인합니다.",
+        "links": [
+          [
+            "KISA 공지",
+            "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72193"
+          ],
+          [
+            "Cisco 개정 권고",
+            "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-inj-2bLVGmhX"
+          ]
+        ]
+      },
+      {
+        "name": "Cisco ISE·ISE-PIC",
+        "change": "CVE-2026-76460의 최초 수정 패치는 3.1부터 3.5까지 각각 12·11·12·7·4입니다. 3.0은 지원 중인 계열로 전환하세요.",
+        "proof": "관리·정책 서비스 등 역할별 노드의 릴리스와 패치 번호를 각각 비교합니다.",
+        "links": [
+          [
+            "KISA 공지",
+            "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72193"
+          ],
+          [
+            "Cisco ISE 9/16 권고",
+            "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ISE-ABP-VNSW7Tn5"
+          ]
+        ]
+      },
+      {
+        "name": "Check Point · 9월 22일 등재 확인",
+        "change": "9월 18일 공지에 포함된 CVE-2026-85102가 이후 KEV에 등재됐습니다. 게이트웨이의 수정 여부와 관리 서버용 별도 패치 여부를 나눠 확인하세요.",
+        "proof": "장비 역할·릴리스·핫픽스 번호를 남깁니다. Spark 등 적용 경계가 불명확한 제품은 제조사 확인 결과를 첨부합니다.",
+        "links": [
+          [
+            "KISA 공지",
+            "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72192"
+          ],
+          [
+            "CISA KEV 원본",
+            "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json"
+          ]
+        ]
+      },
+      {
+        "name": "Gitea",
+        "change": "CVE-2026-60004의 영향 범위는 1.17 이상 1.27.1 미만입니다. 자체 구축 환경과 배포용 이미지에 포함된 버전도 대조합니다.",
+        "proof": "운영 이미지 식별자와 서비스의 실행 버전, 교체 뒤 기존 인스턴스 잔존 여부를 확인합니다.",
+        "links": [
+          [
+            "KISA 공지",
+            "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72188"
+          ],
+          [
+            "Gitea 권고",
+            "https://github.com/go-gitea/gitea/security/advisories/GHSA-rcr6-4jqh-j84m"
+          ]
+        ]
+      },
+      {
+        "name": "Linux · 9월 21일 후속 공지",
+        "change": "CVE-2025-39682, CVE-2025-39964, CVE-2026-53266은 9월 18일 KEV에 등재됐고 KISA는 21일에 공지했습니다. 배포판별 수정 반영 상태를 따로 확인하세요.",
+        "proof": "아래 Debian·Ubuntu 자료는 예시입니다. 실제 배포판 기준으로 세 항목별 패키지와 구동 커널을 기록합니다.",
+        "links": [
+          [
+            "KISA 공지",
+            "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72195"
+          ],
+          [
+            "Debian CVE-2025-39682",
+            "https://security-tracker.debian.org/tracker/CVE-2025-39682"
+          ],
+          [
+            "Ubuntu CVE-2025-39964",
+            "https://ubuntu.com/security/CVE-2025-39964"
+          ],
+          [
+            "Ubuntu CVE-2026-53266",
+            "https://ubuntu.com/security/CVE-2026-53266"
+          ]
+        ]
+      },
+      {
+        "name": "Acronis Backup · 플러그인과 확장",
+        "change": "CVE-2026-87886 검토 시 백업 서버와 호스팅 패널의 확장을 구분합니다. DirectAdmin의 버전 기준을 다른 패널에 그대로 적용하지 마세요.",
+        "proof": "패널별 확장 모듈명과 설치 버전, 정상 백업·복원 시험 결과를 남깁니다. 제조사 원문은 동적 페이지입니다.",
+        "links": [
+          [
+            "Acronis SEC-10986",
+            "https://security-advisory.acronis.com/advisories/SEC-10986"
+          ],
+          [
+            "CISA KEV 원본",
+            "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json"
+          ]
+        ]
+      },
+      {
+        "name": "Google Pixel",
+        "change": "Pixel 9월 공지에서 적용 기준은 보안 패치 수준 2026-09-05입니다. 현재 지원되는 기기라면 이후 제공된 보안 업데이트도 확인하세요.",
+        "proof": "기기 모델과 패치 수준을 기록하고 지원이 끝난 기기는 교체 계획으로 분리합니다.",
+        "links": [
+          [
+            "Pixel 9월 업데이트 공지",
+            "https://source.android.com/docs/security/bulletin/pixel/2026/2026-09-01"
+          ]
+        ]
+      },
+      {
+        "name": "이전 호 긴급 추가분 · Fortinet과 GitLab",
+        "change": "9월 14일 공지 두 건은 지난 호에 미리 반영했습니다. 중복 점검 대신 아직 처리하지 못한 장비와 GitLab의 후속 수정 적용 여부를 확인하세요.",
+        "proof": "지난 호 점검표에 잔여 장비, 처리일과 담당자를 이어서 기록합니다.",
+        "links": [
+          [
+            "KISA Fortinet",
+            "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72187"
+          ],
+          [
+            "KISA GitLab",
+            "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72186"
+          ],
+          [
+            "GitLab 후속 수정",
+            "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-3-2-released/"
+          ]
+        ]
+      },
+      {
+        "name": "9월 17일 일반 권고 · 연휴 대응",
+        "change": "제품별 패치와 별개로 연휴 전 비상 연락망과 신고 경로를 확인하고 사칭 메시지 주의 안내가 직원에게 전달됐는지 점검합니다.",
+        "proof": "당직 연락 확인과 사내 안내 일자를 남깁니다.",
+        "links": [
+          [
+            "KISA 기업 점검",
+            "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72189"
+          ],
+          [
+            "KISA 사기 주의",
+            "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72191"
+          ]
+        ]
+      }
+    ]
+  },
+  "2026-09-21": {
+    "reviewed": "2026-12-30",
+    "title": "WordPress 악용 이력 정정과 9월 27일 추가 등재",
+    "target": "웹·전자상거래, 네트워크 장비, 협업 시스템 및 API 운영팀",
+    "action": "CVE-2026-60137은 7월 21일에 이미 미국 CISA의 악용 확인 목록(KEV)에 올랐습니다. 초판의 미등재 표기를 바로잡았습니다. 9월 25일판 집계 이후 NetScaler 2건이 추가돼 9월 21~27일 신규 등재는 총 12건입니다. 여러 취약점을 한 제품으로 묶은 본문 항목 수와는 집계 단위가 다릅니다.",
+    "evidence": "동일 제품이라도 취약점마다 영향 조건과 조치 근거를 한 줄씩 기록하세요. 조치 전 노출 기간의 이상 징후와 패치 후 구동 상태는 별도로 검토합니다.",
+    "rows": [
+      {
+        "name": "WordPress · 서로 다른 두 보안 수정",
+        "change": "CVE-2026-60137은 7월 수정 건입니다. CVE-2026-87902의 7.1 계열은 7.1.2 미만이 영향 범위이고 7.1.2부터 수정됐습니다. 재확인한 KISA 표와 WordPress 권고가 일치합니다.",
+        "proof": "운영 사이트별 코어 버전, 두 수정의 반영 여부와 플러그인·테마 호환성 확인 결과를 보관합니다.",
+        "links": [
+          [
+            "KISA 9월 22일",
+            "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72196"
+          ],
+          [
+            "WordPress 7/17 권고",
+            "https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-fpp7-x2x2-2mjf"
+          ],
+          [
+            "KISA 9월 23일",
+            "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72197"
+          ],
+          [
+            "WordPress 7.1.2 발표",
+            "https://wordpress.org/news/2026/09/wordpress-7-1-2-release/"
+          ],
+          [
+            "WordPress 배포 이력",
+            "https://wordpress.org/download/releases/"
+          ],
+          [
+            "CISA KEV 원본",
+            "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json"
+          ]
+        ]
+      },
+      {
+        "name": "NetScaler · 9월 27일 추가",
+        "change": "CVE-2026-88771과 CVE-2026-88772가 추가됐습니다. KISA 후속 공지는 9월 29일입니다. 9월 장비 점검이 끝났어도 이후의 별도 공지까지 대조하세요.",
+        "proof": "ADC·Gateway의 배포 방식, 빌드 계열과 모든 노드의 실제 버전을 확인합니다.",
+        "links": [
+          [
+            "KISA 후속 공지",
+            "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72201"
+          ],
+          [
+            "Citrix CTX697096",
+            "https://support.citrix.com/external/article/CTX697096"
+          ],
+          [
+            "Citrix 후속 공지",
+            "https://support.citrix.com/external/article/CTX697390/"
+          ]
+        ]
+      },
+      {
+        "name": "Check Point · 서버와 게이트웨이 분리",
+        "change": "9월 23일 공지의 CVE-2026-93616은 관리·로그 서버 등과 관련됩니다. R82.10은 Take 45, R82는 Take 127, R81.20은 Take 170이 당시 기준입니다. 게이트웨이의 CVE-2026-85102는 9월 18일 공지를 확인하세요.",
+        "proof": "역할별 제품군과 핫픽스 적용 이력을 나눕니다. R82.20은 전용 보안 핫픽스 적용 여부를 확인하세요.",
+        "links": [
+          [
+            "KISA 관리 서버",
+            "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72198"
+          ],
+          [
+            "KISA 게이트웨이",
+            "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72192"
+          ]
+        ]
+      },
+      {
+        "name": "F5 BIG-IP APM",
+        "change": "CVE-2026-94127은 APM 접근 정책과 OAuth 프로필 구성을 확인한 뒤 해당 계열의 수정판을 대조하세요. 제조사 포털에서 보안 공지 K000162605를 확인할 수 있습니다.",
+        "proof": "서비스별 정책 연결 상태와 운영·대기 장비의 빌드 대조 결과를 기록합니다.",
+        "links": [
+          [
+            "F5 K000162605",
+            "https://my.f5.com/manage/s/article/K000162605"
+          ],
+          [
+            "CVE 공식 기록",
+            "https://www.cve.org/CVERecord?id=CVE-2026-94127"
+          ]
+        ]
+      },
+      {
+        "name": "WSO2 · API 관리 제품",
+        "change": "CVE-2026-5430에 대해 API Manager, API Control Plane, Traffic Manager, Universal Gateway는 제품별 수정 기준이 다릅니다. 버전 번호 외에 업데이트 수준도 확인하세요.",
+        "proof": "클러스터 노드마다 제품명·버전·업데이트 수준을 해당 공지의 행과 대조합니다.",
+        "links": [
+          [
+            "WSO2-2026-5328",
+            "https://security.docs.wso2.com/en/latest/security-announcements/security-advisories/2026/WSO2-2026-5328/"
+          ]
+        ]
+      },
+      {
+        "name": "Arista VeloCloud Orchestrator",
+        "change": "CVE-2026-93952에 대해 자체 운영 환경은 영향받는 계열과 권고된 전환 계열을 구분합니다. 서비스형은 제공사의 적용 확인을 받으세요.",
+        "proof": "자체 운영은 적용 버전과 변경 기록을, 위탁 운영은 조치 확인서와 확인일을 남깁니다.",
+        "links": [
+          [
+            "Arista 보안 권고 0183",
+            "https://www.arista.com/en/support/advisories-notices/security-advisory/24765-security-advisory-0183"
+          ]
+        ]
+      },
+      {
+        "name": "MikroTik RouterOS",
+        "change": "이 호의 대상은 CVE-2026-67279입니다. 10월 6일 제조사 정정은 함께 공지한 CVE-2026-67278의 수정 누락에 관한 내용입니다. 두 건의 수정 이력을 따로 대조하세요.",
+        "proof": "운영 장비의 업데이트 채널과 실제 버전을 기록하고 보완판 적용 여부를 확인합니다.",
+        "links": [
+          [
+            "MikroTik 9월 공지·10/6 정정",
+            "https://mikrotik.com/supportsec/september-2026-vulnerability"
+          ]
+        ]
+      },
+      {
+        "name": "Microsoft SharePoint Server",
+        "change": "CVE-2026-65660의 수정 이력은 에디션별로 구분합니다. 8월 업데이트 문서는 해당 수정의 근거이며 운영 환경에서는 지원 여부와 후속 보안 업데이트를 함께 확인합니다.",
+        "proof": "팜에 속하는 모든 서버의 패치 수준과 구성 작업 결과를 기록합니다.",
+        "links": [
+          [
+            "2016 · KB5002905",
+            "https://support.microsoft.com/en-us/servicing/office/hotfix/sharepoint/5002905"
+          ],
+          [
+            "2019 · KB5002894",
+            "https://support.microsoft.com/en-us/servicing/office/hotfix/sharepoint/5002894"
+          ],
+          [
+            "Subscription Edition · KB5002893",
+            "https://support.microsoft.com/en-us/servicing/office/hotfix/sharepoint/5002893"
+          ]
+        ]
+      },
+      {
+        "name": "Adobe Commerce · Magento",
+        "change": "CVE-2026-71362는 9월 24일 KEV에 등재됐고 9월 29일 KISA 공지가 나왔습니다. 9월 7일 호의 별도 수정인 CVE-2026-75650과 구분하세요.",
+        "proof": "상점별 패키지와 B2B 확장 모듈을 구분해 두 보안 수정의 적용 기록을 남깁니다.",
+        "links": [
+          [
+            "KISA 후속 공지",
+            "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72200"
+          ],
+          [
+            "Adobe APSB26-92",
+            "https://helpx.adobe.com/security/products/magento/apsb26-92.html"
+          ],
+          [
+            "Adobe 적용 안내",
+            "https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-40380"
+          ]
+        ]
+      },
+      {
+        "name": "Zyxel GS1900",
+        "change": "CVE-2026-7273은 모델별 펌웨어 식별자가 다릅니다. 한 장비의 해결 버전을 다른 모델의 기준으로 사용하지 마세요.",
+        "proof": "세부 모델명과 펌웨어 식별자, 재부팅 후 구동 버전을 장비별로 기록합니다.",
+        "links": [
+          [
+            "Zyxel GS1900 보안 공지",
+            "https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-stack-based-buffer-overflow-vulnerability-in-gs1900-series-switches-06-16-2026"
+          ],
+          [
+            "CVE 공식 기록",
+            "https://www.cve.org/CVERecord?id=CVE-2026-7273"
+          ]
+        ]
+      },
+      {
+        "name": "Linux 커널 · 이전 호 후속 확인",
+        "change": "9월 18일 KEV에 등재된 3건이 21일 KISA에 공지됐습니다. 이전 호에서 조치를 시작한 서버는 미완료 내역을 이어서 확인하세요.",
+        "proof": "서버와 컨테이너 호스트별로 실행 중인 커널과 배포판의 보안 수정 적용 기록을 비교합니다.",
+        "links": [
+          [
+            "KISA 공지",
+            "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72195"
+          ]
+        ]
+      }
+    ]
+  },
+  "2026-09-28": {
+    "reviewed": "2026-12-30",
+    "title": "10월 초 추가 등재 3건과 보안 장비의 후속 조치",
+    "target": "네트워크·메일·헬프데스크 운영팀, 단말 관리팀과 전자상거래·웹 서비스 담당자",
+    "action": "10월 1일에 집계를 마친 초판에서 확인한 KEV는 3건입니다. CISA 12월 29일판에서 9월 28일~10월 4일의 등재일을 다시 계산하면 Zammad 2건과 NetScaler 1건이 추가돼 총 6건입니다. 아래 발행 당시 표의 미확인 사항 중 Apple과 파이오링크 제품의 영향 범위도 보완했습니다.",
+    "evidence": "이중화된 장비는 두 노드의 구동 빌드를 각각 기록합니다. 조치 전 노출 기간에 대한 로그 검토 결과와 조치 후 서비스 정상 여부를 변경 기록에 따로 남기세요.",
+    "rows": [
+      {
+        "name": "NetScaler ADC·Gateway · 10월 4일 추가 등재",
+        "change": "CVE-2026-88779에는 별도 공지 CTX697174가 적용됩니다. 9월의 수정 버전으로 종료한 장비도 후속 공지 CTX697390을 확인하세요. 이 공지의 일반판 수정 기준은 14.1-73.64와 13.1-64.43입니다. FIPS·NDcPP는 표가 다릅니다.",
+        "proof": "기종과 빌드 계열을 대조하고, CVE-2026-88778 해당 장비는 TCP 설정 변경 여부까지 기록합니다.",
+        "links": [
+          [
+            "KISA 공지",
+            "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72201"
+          ],
+          [
+            "Citrix 9월 공지",
+            "https://support.citrix.com/external/article/CTX697096/citrix-netscaler-adc-and-citrix-netscale.htm"
+          ],
+          [
+            "Citrix CTX697174",
+            "https://support.citrix.com/external/article/CTX697174"
+          ],
+          [
+            "Citrix 후속 공지",
+            "https://support.citrix.com/external/article/CTX697390/"
+          ]
+        ]
+      },
+      {
+        "name": "Zammad · 10월 2일 추가 등재",
+        "change": "CVE-2026-102489의 영향은 제조사 기준 6.5 이하입니다. 7.0 이상도 별도 건인 CVE-2026-102490을 따로 검토하세요. 자체 운영 환경은 패키지 설치 방식과 후속 보안 릴리스를 함께 확인합니다.",
+        "proof": "배포 방식과 지원 버전 전환 내역을 보관합니다. DEB·RPM 설치본은 10월 패키지 수정 반영 여부도 확인합니다.",
+        "links": [
+          [
+            "CISA KEV 원본",
+            "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json"
+          ],
+          [
+            "Zammad 권고",
+            "https://zammad.com/en/advisories/cve-2026-102489-cve-2026-102490"
+          ],
+          [
+            "패키지 수정",
+            "https://zammad.com/en/product/releases/7-2-2"
+          ],
+          [
+            "12월 보안 릴리스",
+            "https://zammad.com/en/product/releases/7-3-1"
+          ]
+        ]
+      },
+      {
+        "name": "Cisco Catalyst SD-WAN Manager",
+        "change": "CVE-2026-76504는 관리 서버의 릴리스 계열별로 수정 버전이 다릅니다. 20.12 계열은 20.12.8.2, 20.18은 20.18.4.1이 최초 수정판입니다. 오래된 지원 종료 계열은 이전 계획이 필요합니다.",
+        "proof": "클러스터 내 관리 서버별 실행 버전과 관리 계정·설정 변경 검토 결과를 남깁니다.",
+        "links": [
+          [
+            "KISA 공지",
+            "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72206"
+          ],
+          [
+            "Cisco 수정표",
+            "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-webauth-xr8beuuU"
+          ]
+        ]
+      },
+      {
+        "name": "FortiMail · 메일 보안 담당",
+        "change": "CVE-2026-104286의 영향 범위에는 8.0.0~8.0.1, 7.6.0~7.6.6, 7.4.0~7.4.8, 7.2.0~7.2.9 및 7.0 전체가 포함됩니다. 7.0은 지원되는 수정 계열로 이전하세요.",
+        "proof": "인터넷에 노출됐던 기간의 이상 변경 검토와 메일 송수신 확인을 각각 남깁니다.",
+        "links": [
+          [
+            "CVE 공식 기록",
+            "https://www.cve.org/CVERecord?id=CVE-2026-104286"
+          ],
+          [
+            "CISA KEV 원본",
+            "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json"
+          ]
+        ]
+      },
+      {
+        "name": "파이오링크 PAS-K",
+        "change": "제조사는 2016년 배포 PLOS 중 세 구간을 구분하며 2.x의 해결 버전으로 2.2.2.1.0 이상을 명시합니다. 구형 모델은 해당 모델과 지원 가능 버전을 함께 확인하세요.",
+        "proof": "모델명·현재 PLOS·변경 후 버전과 이중화 전환 결과를 대조합니다.",
+        "links": [
+          [
+            "KISA 공지",
+            "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72204"
+          ],
+          [
+            "파이오링크 원문",
+            "https://www.piolink.com/kr/company/News.php?bbsCode=media_press&idx=922&page=1&vType=view"
+          ]
+        ]
+      },
+      {
+        "name": "Apple 단말 · macOS Sequoia 추가 확인",
+        "change": "당시 열람하지 못한 Apple 문서 149229에서도 CVE-2026-86950 수정을 확인했습니다. Sequoia 15.8.1이 해당되며 12월 21일 보안 릴리스에는 Sequoia 15.8.5와 Tahoe 26.7.5가 있습니다. 기기별 적용 가능한 후속판을 확인하세요.",
+        "proof": "관리 단말별 OS 계열·적용 버전, 미접속 기기의 재확인 날짜를 기록합니다.",
+        "links": [
+          [
+            "iOS·iPadOS",
+            "https://support.apple.com/en-us/149226"
+          ],
+          [
+            "Tahoe",
+            "https://support.apple.com/en-us/149228"
+          ],
+          [
+            "Sequoia",
+            "https://support.apple.com/en-us/149229"
+          ],
+          [
+            "보안 릴리스",
+            "https://support.apple.com/en-us/100100"
+          ]
+        ]
+      },
+      {
+        "name": "Adobe Commerce · Magento",
+        "change": "CVE-2026-71362는 9월 24일 KEV에 이미 등재됐습니다. 10월 8일 정정을 유지합니다. 본체와 B2B 확장 구성의 보안 패치 이력을 각각 확인하세요.",
+        "proof": "운영에 배포된 패키지 버전, 적용된 보안 수정 식별자와 주문·권한 확인 결과를 함께 보관합니다.",
+        "links": [
+          [
+            "KISA 공지",
+            "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72200"
+          ],
+          [
+            "Adobe APSB26-92",
+            "https://helpx.adobe.com/security/products/magento/apsb26-92.html"
+          ],
+          [
+            "Adobe 적용 안내",
+            "https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-40380"
+          ]
+        ]
+      },
+      {
+        "name": "Apache Tomcat",
+        "change": "CVE-2026-86350의 9월 수정 이후에도 보안 공지가 추가됐습니다. 구성 관리 목록의 설치 버전과 실제 애플리케이션이 사용하는 내장 Tomcat 버전을 분리해 각 계열의 후속 공지를 확인하세요.",
+        "proof": "재시작 후 프로세스별 실행 버전과 서비스 정상 확인 결과를 남깁니다.",
+        "links": [
+          [
+            "KISA 공지",
+            "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72203"
+          ],
+          [
+            "Tomcat 9",
+            "https://tomcat.apache.org/security-9.html"
+          ],
+          [
+            "Tomcat 10",
+            "https://tomcat.apache.org/security-10.html"
+          ],
+          [
+            "Tomcat 11",
+            "https://tomcat.apache.org/security-11.html"
+          ]
+        ]
+      }
+    ]
+  }
+}

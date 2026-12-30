@@ -8,7 +8,8 @@
 <meta name="description" content="2026년 9월 11일 시행된 개정 개인정보 보호법(법률 제21445호)과 시행령(대통령령 제36671호)의 주요 개정사항, 제재·경과조치, 실무 대응 체크리스트를 정리했습니다.">
 <meta property="og:type" content="article">
 <meta property="og:title" content="개인정보보호법·시행령 개정사항 리포트 (2026. 9. 11. 시행)">
-<meta property="og:description" content="유출 가능성 통지(72시간), 유출등 범위 확대, 반복·중대 위반 과징금 10%, 투자 감경, CEO 책임과 CPO 이사회 의결·신고 정리">
+<meta property="og:description" content="개인정보 유출등의 통지와 신고, CPO 신고 기한, 과징금 요건과 12월 29일 변경된 인증 심사 절차를 정리했습니다.">
+<meta property="article:modified_time" content="2026-12-30">
 <meta property="article:published_time" content="2026-10-01">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -180,12 +181,12 @@ tbody th{font-weight:600}
 
 <header>
   <h1>개인정보보호법·시행령 개정사항 리포트</h1>
-  <p class="subtitle">「개인정보 보호법」과 같은 법 시행령·고시 중 2026년 9월 11일 시행분</p>
+  <p class="subtitle">「개인정보 보호법」과 같은 법 시행령의 2026년 9월 11일 시행분 및 후속 개정</p>
   <dl class="meta">
     <div><dt>시행일</dt><dd><time datetime="2026-09-11">2026. 9. 11.</time></dd></div>
     <div><dt>법률</dt><dd>제21445호<span class="sub">2026. 3. 10. 공포</span></dd></div>
     <div><dt>시행령</dt><dd>대통령령 제36671호<span class="sub">2026. 9. 10. 공포</span></dd></div>
-    <div><dt>소관</dt><dd>개인정보보호위원회<span class="sub">고시 3종 동시 시행</span></dd></div>
+    <div><dt>소관</dt><dd>개인정보보호위원회<span class="sub">2026. 12. 30. 재확인</span></dd></div>
   </dl>
   <nav class="toc" aria-label="목차">
     <ul>
@@ -201,156 +202,131 @@ tbody th{font-weight:600}
 
 <section id="overview" aria-labelledby="h-overview">
   <h2 id="h-overview">개요</h2>
-  <p class="lede">2026년 9월 11일, 개정 개인정보 보호법(법률 제21445호)과 시행령(대통령령 제36671호), 관련 고시 3종이 함께 시행됐다. 핵심은 유출 가능성 통지제 신설과 '유출등' 범위 확대(위조·변조·훼손 포함), 반복·중대 위반 과징금 상한 10%, 투자 연계 과징금 의무 감경, CEO 최종 책임 명시와 CPO 이사회 의결·신고 의무화다.</p>
-
-  <h3>입법 경과와 시행 일정</h3>
+  <p class="lede" data-report-field="target">개인정보를 처리하는 기업과 공공기관의 사고 대응팀은 세 가지 판단을 분리해야 합니다. 유출등의 가능성을 누구에게 알릴지, 실제 유출등을 확인한 뒤 누구에게 통지할지, 개인정보보호위원회나 한국인터넷진흥원에 신고할지를 각각 기록하세요. 수탁자는 법 제26조제8항의 준용 범위도 확인합니다.</p>
+  <div class="note-box">
+    <p><b>12월 30일 정정</b> 초판의 기존 개인정보 보호책임자(CPO) 신고 기한인 ‘2027년 3월 11일’은 확정일로 사용하지 마세요. <a href="https://www.law.go.kr/lsRvsDocListP.do?lsId=011468">대통령령 제36671호 부칙 제2조</a>는 시행일부터 6개월 이내로 정합니다. 아래에 기산 방법을 덧붙였습니다. 회수·삭제에 따른 신고 예외는 이번에 신설된 규정이 아니며, 정보통신망법 과징금 제외에도 별도 요건이 있습니다.</p>
+  </div>
+  <h3>시행일과 확인일</h3>
   <ol class="rail">
-    <li class="done"><time datetime="2026-02-12">2026. 2. 12.</time><span class="mark" aria-hidden="true"></span><div class="body"><p class="ev">국회 본회의 통과</p></div></li>
-    <li class="done"><time datetime="2026-03-10">2026. 3. 10.</time><span class="mark" aria-hidden="true"></span><div class="body"><p class="ev">법률 공포</p><p class="note">법률 제21445호</p></div></li>
-    <li class="done"><time datetime="2026-06-01">2026. 6. 1.·2.</time><span class="mark" aria-hidden="true"></span><div class="body"><p class="ev">시행령 개정안 입법예고(2회)</p><p class="note">6. 2. 안은 7. 13.까지 의견 수렴</p></div></li>
-    <li class="done"><time datetime="2026-09-10">2026. 9. 10.</time><span class="mark" aria-hidden="true"></span><div class="body"><p class="ev">시행령 공포</p><p class="note">대통령령 제36671호</p></div></li>
-    <li class="now"><time datetime="2026-09-11">2026. 9. 11.</time><span class="mark" aria-hidden="true"></span><div class="body"><p class="ev">법·시행령·고시 시행</p><p class="note">과징금 부과기준(제2026-12호), 과태료 부과기준(제2026-14호), CPO 지정·경력 인정(제2026-11호) 고시</p></div></li>
-    <li class="next"><time datetime="2027-03-11">2027. 3. 11.</time><span class="mark" aria-hidden="true"></span><div class="body"><p class="ev">기존 CPO 신고 기한</p><p class="note">시행 전 지정된 CPO는 이사회 의결 없이 신고만</p></div></li>
-    <li class="next"><time datetime="2027-07-01">2027. 7. 1.</time><span class="mark" aria-hidden="true"></span><div class="body"><p class="ev">ISMS-P 인증 의무화 시행</p><p class="note">의무 대상 기준은 시행령 후속 개정 예정</p></div></li>
-    <li class="next"><time datetime="2027-12-31">2027. 12. 31.</time><span class="mark" aria-hidden="true"></span><div class="body"><p class="ev">CPO 관련 과태료 계도기간 종료</p><p class="note">미지정·자격 미비·이사회 의결 누락·신고 해태</p></div></li>
+    <li class="done"><time datetime="2026-03-10">2026. 3. 10.</time><span class="mark" aria-hidden="true"></span><div class="body"><p class="ev">법률 제21445호 공포</p><p class="note">국회가 개정한 유출등 대응·책임 체계와 과징금 규정입니다.</p></div></li>
+    <li class="done"><time datetime="2026-09-11">2026. 9. 11.</time><span class="mark" aria-hidden="true"></span><div class="body"><p class="ev">개정법과 시행령 시행</p><p class="note">9월 10일 공포된 대통령령 제36671호가 신고 대상과 통지 절차를 구체화했습니다.</p></div></li>
+    <li class="done"><time datetime="2026-10-01">2026. 10. 1.</time><span class="mark" aria-hidden="true"></span><div class="body"><p class="ev">초판 발행</p><p class="note">9월 11일 시행분을 처음 정리했습니다.</p></div></li>
+    <li class="done"><time datetime="2026-12-29">2026. 12. 29.</time><span class="mark" aria-hidden="true"></span><div class="body"><p class="ev">개인정보 보호 인증 심사 방식 변경</p><p class="note">대통령령 제37018호가 인증심사와 사후관리 심사 방식을 바꿨습니다.</p></div></li>
+    <li class="now"><time data-report-field="reviewed" datetime="2026-12-30">2026. 12. 30.</time><span class="mark" aria-hidden="true"></span><div class="body"><p class="ev">법령과 부칙 재확인</p><p class="note">현재 적용되는 사고 대응 절차와 앞으로 시행될 인증 의무를 구분했습니다.</p></div></li>
+    <li class="next"><time datetime="2027-07-01">2027. 7. 1.</time><span class="mark" aria-hidden="true"></span><div class="body"><p class="ev">인증 의무와 관련 과태료 시행 예정</p><p class="note">법 제32조의2제1항 단서·제75조제2항제15호. 적용 대상은 하위법령으로 정합니다.</p></div></li>
   </ol>
-
-  <p>국민 일상과 밀접한 분야에서 대규모 유출사고가 잇따르자 사전 예방과 피해구제를 강화하려는 개정이다. 주요 개인정보처리자의 ISMS-P 인증 의무화도 법에 담겼지만, 예산 확보 기간을 고려해 2027년 7월 1일 시행되고 의무 대상 기준은 아직 정해지지 않았다.</p>
-  <p class="src">출처: <a href="https://www.djournal.co.kr/news/article.html?no=112431">개인정보위 보도자료 전재(외교저널, 2026. 9. 10.)</a>, <a href="https://pieinc.co.kr/guide/personal-info-protection-act-amendment-2026-09">PIEinc 보안지식센터</a>, <a href="https://www.lawtimes.co.kr/news/articleView.html?idxno=226491">법무법인 광장(법률신문, 2026. 9. 17.)</a>, <a href="https://jipyong.com/kr/board/news_view.php?seq=15016">지평 법률정보(2026. 3. 16.)</a>, <a href="https://byline.network/2026/06/2-421/">바이라인네트워크(2026. 6. 2.)</a></p>
 </section>
 
 <section id="act" aria-labelledby="h-act">
   <h2 id="h-act">법률 주요 개정사항</h2>
-  <p>개정법은 유출 대응을 '확인 후 통지'에서 '가능성 단계 통지'로 앞당기고, 반복·중대 위반의 과징금 상한을 매출 10%까지 올리는 대신 예방 투자에는 감경을 보장했다. 대표자와 CPO의 책임도 조문으로 명시했다.</p>
+  <p>9월 11일 이후에는 분실·도난·유출과 함께 위조·변조·훼손도 ‘유출등’에 포함합니다. 외부 반출 증거가 없더라도 개인정보가 훼손됐다면 대응 여부를 판단해야 합니다. 예를 들어 랜섬웨어 사고에서는 암호화된 파일에 개인정보가 있었는지, 훼손 범위가 어디까지인지 확인합니다.</p>
   <div class="table-wrap">
-    <table class="compare">
-      <caption>법률 주요 개정사항 신구 비교</caption>
-      <thead><tr><th scope="col">분야</th><th scope="col">조문</th><th scope="col">개정 전</th><th scope="col">개정 후</th></tr></thead>
+    <table class="kv">
+      <caption>법률 제21445호에 따라 달라진 업무</caption>
+      <thead><tr><th scope="col">근거</th><th scope="col">실무에 미치는 영향</th></tr></thead>
       <tbody>
-        <tr><th scope="rowgroup" class="grp">유출 개념</th><td class="art">제23조제2항 등</td><td class="old">분실·도난·유출</td><td>위조·변조·훼손까지 묶어 '유출등'으로 정의. 랜섬웨어 암호화 같은 훼손도 통지·신고 검토 대상</td></tr>
-        <tr><th scope="rowgroup" rowspan="3" class="grp">유출 통지</th><td class="art">제34조제1항</td><td class="old">통지 항목 5개</td><td>손해배상·법정손해배상 청구, 분쟁조정 등 법적 권리와 행사 방법(제6호), 대통령령 사항(제7호) 추가</td></tr>
-        <tr><td class="art">제34조제2항</td><td class="old"><span class="new">〈신설〉</span></td><td>대통령령으로 정하는 유출등 가능성을 알게 되면 가능성 있는 정보주체 모두에게 지체 없이 통지</td></tr>
-        <tr><td class="art">제34조 제3항·제4항</td><td class="old">피해 최소화 조치(제2항), 신고(제3항)</td><td>항 번호가 하나씩 밀려 피해 최소화는 제3항, 신고는 제4항</td></tr>
-        <tr><th scope="rowgroup" rowspan="3" class="grp">거버넌스</th><td class="art">제30조의3</td><td class="old"><span class="new">〈신설〉</span></td><td>사업주·대표자를 최종 책임자로 명시. 전문 인력과 충분한 예산 지원 등 총괄 관리 의무</td></tr>
-        <tr><td class="art">제31조제3항</td><td class="old"><span class="new">〈신설〉</span></td><td>일정 기준 이상 처리자는 CPO 지정·변경·해제 시 이사회 의결(법인) 후 개인정보위에 신고</td></tr>
-        <tr><td class="art">제31조제4항</td><td class="old">CPO 업무 7개(종전 제3항)</td><td>전문 인력 관리·예산 확보(제2호), 대표자·이사회 보고(제3호)를 더해 9개</td></tr>
-        <tr><th scope="rowgroup" rowspan="2" class="grp">과징금</th><td class="art">제64조의2제2항</td><td class="old">상한 전체 매출 3%(매출 산정 곤란 시 20억원)</td><td>특례 상한 10%(곤란 시 50억원)<br>① 처분 후 3년 내 같은 호 반복<br>② 피해 1천만명 이상<br>③ 시정조치 명령 불이행으로 유출<br>①②는 고의·중과실 한정</td></tr>
-        <tr><td class="art">제64조의2제6항</td><td class="old">투자 연계 감경 규정 없음</td><td>예산·인력·설비·장치 투자 등 요건 충족 시 '감경한다'(의무). 고의·중과실 위반은 제외</td></tr>
-        <tr><th scope="rowgroup" class="grp">인증</th><td class="art">제32조의2제1항 단서</td><td class="old">임의 인증</td><td>대통령령 기준 해당 처리자는 ISMS-P 인증 의무<span class="due">2027. 7. 1. 시행</span></td></tr>
-        <tr><th scope="rowgroup" rowspan="2" class="grp">과태료</th><td class="art">제75조제2항 제14호의2~4</td><td class="old">CPO 관련 과태료 없음</td><td>CPO 미지정·자격 미달 지정, 이사회 의결 누락, 신고 누락에 각 3천만원 이하. 수탁자에도 준용</td></tr>
-        <tr><td class="art">제75조제2항 제15호</td><td class="old"><span class="new">〈신설〉</span></td><td>ISMS-P 미인증 과태료<span class="due">2027. 7. 1. 시행</span></td></tr>
+        <tr><th scope="row">법 제23조제2항·제29조</th><td>유출등의 범위를 반영해 안전조치 점검표와 사고 분류 기준을 바꿉니다. 복구에 성공했다는 이유만으로 통지나 신고 검토를 끝내지 않습니다.</td></tr>
+        <tr><th scope="row">법 제30조의3·제31조제4항</th><td>사업주·대표자는 최종 책임자로서 전문인력과 예산을 지원합니다. CPO는 인력과 예산을 관리·확보하고 보호 현황과 주요 사항을 사업주 또는 대표자와 이사회에 보고합니다.</td></tr>
+        <tr><th scope="row">법 제31조제3항</th><td>시행령 기준에 드는 처리자는 CPO 지정·변경·해제 사실을 신고합니다. 해당 처리자가 법인이면 이사회 의결도 거칩니다.</td></tr>
+        <tr><th scope="row">법 제28조의7</th><td>법 제28조의2 또는 제28조의3에 따라 처리한 가명정보에는 제34조제1항의 실제 유출등 통지와 제2항의 가능성 통지가 적용되지 않습니다. 제3항의 피해 최소화 조치와 제4항의 기관 신고는 이 예외에 포함되지 않습니다.</td></tr>
+        <tr><th scope="row">법 제34조제1항·제2항</th><td>실제 유출등의 통지에는 손해배상·법정손해배상 청구와 분쟁조정 등 권리 행사 방법도 담습니다. 통지 의무가 적용되는 정보에 법정 유출등 가능성이 있으면 영향받을 수 있는 정보주체 모두에게 지체 없이 알립니다.</td></tr>
+        <tr><th scope="row">법 제34조제3항·제4항</th><td>제3항은 회수·삭제 등 피해 확산 방지 조치입니다. 제4항이 신고 근거입니다. 계약서와 사고 절차서에서 종전의 제3항을 신고 근거로 인용한 부분을 고칩니다.</td></tr>
       </tbody>
     </table>
   </div>
-  <div class="note-box">
-    <p>항 번호 이동은 실무에서 놓치기 쉽다. 절차서·위수탁 계약서에 '법 제34조제3항에 따른 신고'라고 적어 두었다면 지금은 피해 최소화 조치를 가리키므로 제34조제4항으로 고쳐야 한다. CPO 업무 인용(종전 제31조제3항)도 같은 이유로 점검이 필요하다.</p>
-  </div>
-  <p class="src">출처: <a href="https://pieinc.co.kr/guide/personal-info-protection-act-amendment-2026-09">PIEinc 보안지식센터(법령 원문 수록)</a>, <a href="https://www.djournal.co.kr/news/article.html?no=112431">개인정보위 보도자료 전재(외교저널, 2026. 9. 10.)</a>, <a href="https://jipyong.com/kr/board/news_view.php?seq=15016">지평 법률정보(2026. 3. 16.)</a></p>
+  <p class="src">근거 · <a href="https://www.law.go.kr/lsRvsDocListP.do?lsId=011357">개인정보 보호법 제21445호 개정문·부칙</a> · <a href="https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&amp;mCode=C010010000&amp;nttId=12459">개인정보위 9월 10일 시행 안내</a></p>
 </section>
 
 <section id="decree" aria-labelledby="h-decree">
   <h2 id="h-decree">시행령 주요 개정사항</h2>
-  <p>시행령(대통령령 제36671호)은 CPO 신고 대상과 기한, 유출 가능성 통지 요건, 과징금 산정·투자감경 기준, 과태료 부과기준을 정했다. 입법예고안과 달리 CPO 신고 기한은 1개월에서 6개월로 늘었고, ISMS-P 의무 대상 기준은 최종안에서 빠졌다.</p>
+  <h3>통지와 신고의 기산점을 따로 기록하세요</h3>
+  <p><b>먼저 정보별로 적용 범위를 구분하세요.</b> <a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1034516307">법 제28조의7의 가명정보 예외</a>는 제28조의2 또는 제28조의3에 따라 처리한 가명정보에 한합니다. 예를 들어 연구용 가명정보와 원본 고객정보가 함께 영향을 받았다면 원본의 통지 여부는 따로 판단합니다. 가명정보도 영 제40조의 신고 요건에 해당하는지 확인하세요.</p>
+  <p>법 제34조의 원칙은 지체 없는 대응입니다. 72시간은 통지나 신고를 미뤄도 되는 대기 시간이 아닙니다. 인지한 사실과 시각, 담당자, 판단 근거와 후속 발송 시각을 남깁니다.</p>
   <div class="table-wrap">
     <table class="kv">
-      <caption>시행령 주요 개정 내용</caption>
-      <thead><tr><th scope="col">항목</th><th scope="col">시행령 주요 내용</th></tr></thead>
+      <caption>통지·신고별 판단 기준과 후속 절차</caption>
+      <thead><tr><th scope="col">구분과 근거</th><th scope="col">대상·기산점·조치</th></tr></thead>
       <tbody>
-        <tr><th scope="row">CPO 이사회 의결·신고 대상<span class="ref">제32조제3항</span></th><td>연간 매출액등 1,800억원 초과이면서 민감·고유식별정보 5만명 이상 또는 개인정보 100만명 이상 처리자, 재학생 2만명 이상 대학, 상급종합병원, 공공시스템운영기관. 기존 전문 CPO 지정 의무 대상과 같음</td></tr>
-        <tr><th scope="row">CPO 신고 기한·방법<span class="ref">제32조제4항, 부칙 제2조</span></th><td>사유 발생일부터 6개월 이내 신고서 제출, 부득이한 사유 시 1년 범위 연장. 시행 전 지정된 CPO는 2027. 3. 11.까지 신고. 개인정보 포털 'CPO 신고' 메뉴 이용</td></tr>
-        <tr><th scope="row">유출등 범위</th><td>분실·도난·유출에 위조·변조·훼손 추가</td></tr>
-        <tr><th scope="row">가능성 통지 대상<span class="ref">제39조의2제1항</span></th><td>① 시스템·취급자 기기에 불법 접근이 있어 유출이 의심되나 정보주체를 특정하기 어려운 경우: 불법 접근을 안 때부터<br>② 불법 거래 등으로 일부 유출이 확인돼 다른 정보주체도 유출됐을 수 있는 경우: 그 사실을 안 때부터</td></tr>
-        <tr><th scope="row">가능성 통지 시기·항목<span class="ref">제39조의2제2항, 제39조의3</span></th><td>72시간 이내 서면등으로 통지. 항목은 해당 개인정보 항목, 의심 시점·경위, 피해 최소화 방법·대응조치·담당부서, 확정 시 추가 통지 예정 사실. 지연은 천재지변 등 부득이한 사유만 인정(긴급조치는 지연 사유 아님)</td></tr>
-        <tr><th scope="row">가능성 통지 후속 조치<span class="ref">제39조의3</span></th><td>기한 내 유출이 확정되면 확정 통지로 갈음. 유출이 없었다고 확인되면 즉시 다시 통지. 연락처를 모르면 홈페이지에 30일 이상 게시</td></tr>
-        <tr><th scope="row">유출 신고<span class="ref">제40조제1항</span></th><td>1천명 이상, 민감·고유식별정보, 외부 불법 접근 중 하나면 72시간 이내 신고(유지). 경로 확인 후 회수·삭제로 권익 침해 가능성이 현저히 낮아지면 신고하지 않을 수 있음 <span class="new">〈신설〉</span></td></tr>
-        <tr><th scope="row">과징금 기준 매출액<span class="ref">제60조의2제1항·제3항</span></th><td>직전 사업연도 매출과 직전 3개 사업연도 연평균 중 큰 금액. 개인정보 처리와 관련 없는 매출은 제외</td></tr>
-        <tr><th scope="row">부과기준율<span class="ref">별표 1의5</span></th><td>매우 중대 2.1~2.7%, 중대 1.5~2.1%, 보통 0.9~1.5%, 약한 0.03~0.9%. 10% 특례는 부과기준율×가중비율 8.91% 이하(매출 산정 곤란 시 기준금액 45억원 이하)</td></tr>
-        <tr><th scope="row">투자감경<span class="ref">제60조의2제5항</span></th><td>기준금액의 40% 범위. 투자 규모·비율·지속성, 대표자 책임 이행, CPO 조직·인력 등 보호체계 수준, 추가 안전조치 노력 고려</td></tr>
-        <tr><th scope="row">과태료<span class="ref">별표 2</span></th><td>3천만원 이하 구간 대부분을 1회 900만원, 2회 1,800만원, 3회 이상 3,000만원으로 상향. 경미 위반으로 면제·경고한 이력도 위반 횟수에 반영</td></tr>
+        <tr><th scope="row">가능성 통지<br>영 제39조의2·제39조의3</th><td>① 시스템이나 취급자의 처리 기기에 불법 접근이 있어 유출등이 의심되지만 대상자를 특정하기 어려우면 <b>불법 접근을 안 때</b>부터 계산합니다. ② 불법 거래 등 일부 유출등이 확인돼 다른 사람의 정보도 영향받았을 수 있다면 <b>그 사실을 안 때</b>부터 계산합니다. 법 제28조의7의 예외를 구분한 뒤 유출등 가능성이 있는 정보주체 모두에게 72시간 이내 서면 등으로 알립니다.</td></tr>
+        <tr><th scope="row">가능성 통지의 내용과 후속 절차</th><td>정보 항목, 의심 시점과 경위, 피해 최소화 방법, 대응·구제 조치, 담당 부서와 연락처, 확정 시 추가 안내 계획을 담습니다. 기한 안에 실제 유출등을 확인하면 확정 통지로 대신합니다. 가능성을 알린 뒤 유출등이 없었다고 확인하면 즉시 그 사실을 알립니다.</td></tr>
+        <tr><th scope="row">실제 유출등 통지<br>영 제39조</th><td>실제 유출등을 안 때부터 72시간 이내에 해당 정보주체에게 개인정보 항목, 시점·경위, 구체적 대응 방법과 구제 조치, 담당 부서·연락처, 법적 권리와 행사 방법 등을 알립니다. 항목이나 시점·경위가 미확정이면 확인분과 법 제34조제1항제3호부터 제6호까지의 사항을 먼저 알리고 추가 확인 즉시 보완합니다.</td></tr>
+        <tr><th scope="row">기관 신고<br>영 제40조</th><td>실제 유출등을 안 때부터 72시간 이내 개인정보위 또는 한국인터넷진흥원(KISA)에 신고합니다. 대상은 ① 1천 명 이상이거나 ② 민감정보·고유식별정보가 포함되거나 ③ 개인정보처리시스템이나 취급자의 처리 기기에 대한 외부의 불법 접근 때문에 유출등이 일어난 경우입니다. 세 조건 중 하나면 해당합니다. 항목이나 시점·경위가 미확정이면 확인분과 법 제34조제1항제3호부터 제5호까지의 사항을 먼저 신고하고 추가 확인 즉시 보완합니다.</td></tr>
+        <tr><th scope="row">예외를 판단할 때</th><td>천재지변 등 부득이한 사유로 기한을 지키기 곤란하면 해소 후 즉시 처리합니다. 확정 통지의 긴급 확산 방지 조치 예외를 가능성 통지에 그대로 적용하지 마세요. 연락처 불명 등 정당한 사유가 있으면 영 제39조·제39조의3에 따른 30일 이상 게시 요건을 따릅니다.</td></tr>
+        <tr><th scope="row">기관 신고 생략 여부</th><td>경로가 확인되고 회수·삭제 등으로 권익 침해 가능성이 현저히 낮아진 경우에는 신고하지 않을 수 있습니다. 회수했다는 사실만으로 충분하지 않습니다. 정보주체 통지 의무는 따로 판단합니다. 제36671호는 제40조제1항의 인용 조문과 지연 사유 해소 뒤 신고 시점을 고쳤습니다.</td></tr>
       </tbody>
     </table>
   </div>
-
-  <h3>과징금 산정 단계</h3>
-  <p>과징금은 별표 1의5에 따라 다음 순서로 산정한다.</p>
+  <p class="src">근거 · <a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=900080824">확정 통지 절차</a> · <a href="https://www.law.go.kr/lsRvsDocListP.do?lsId=011468">제36671호 제39조의2·제39조의3 신설문</a> · <a href="https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lspttninfSeq=182181">신고 요건과 예외</a></p>
+  <h3>CPO 신고 대상과 기한</h3>
+  <p>시행령 제32조제3항은 다음 네 유형을 정합니다. 공공기관은 먼저 영 제2조제2호·제3호·제3호의2·제4호·제5호의 범위를 확인합니다. CPO 신고 대상 밖이어도 일반 지정 의무는 법 제31조와 영 제32조에 따라 별도로 검토합니다.</p>
   <ol class="steps">
-    <li><span><b>기준금액</b>관련 매출 × 부과기준율(위반 중대성 4단계)</span></li>
-    <li><span><b>투자감경</b>기준금액의 40% 범위</span></li>
-    <li><span><b>1차 조정</b>위반 기간·횟수, 취득 이익, 업무 형태·규모로 90% 범위 가감</span></li>
-    <li><span><b>2차 조정</b>시정 협조, 피해 회복, 인증·자율 보호 활동, 자진신고 등으로 50% 범위 가감</span></li>
-    <li><span><b>부과과징금 결정</b>현실적 부담능력 등을 고려해 90% 범위 감경</span></li>
+    <li><span><b>매출액등과 처리 인원</b>연간 매출액등이 1,800억 원을 초과하고, 민감정보 또는 고유식별정보를 5만 명 이상에 대해 처리하거나 개인정보를 100만 명 이상에 대해 처리하는 경우입니다. 영 제2조제5호 학교와 의료법상 의료기관은 이 유형에서 제외합니다.</span></li>
+    <li><span><b>학교</b>고등교육법 제2조에 따른 학교로 전년도 말 재학생이 대학원생을 포함해 2만 명 이상인 경우입니다.</span></li>
+    <li><span><b>상급종합병원</b>의료법 제3조의4에 따른 지정 여부를 확인합니다.</span></li>
+    <li><span><b>공공시스템운영기관</b>영 제30조의2에 따른 시스템을 운영하는 기관인지 확인합니다.</span></li>
   </ol>
-  <p>'매우 중대한 위반행위'는 1·2차 조정의 감경을 일부 또는 전부 배제할 수 있다. 개인정보위는 고시 개정으로 신고·통지 기한을 어기고 확산 방지도 하지 않으면 최대 30% 가중하고, 사고 대응 체계를 갖추고 신속히 신고·통지한 경우 최대 40% 감경한다고 밝혔다. 다만 투자감경 세부 기준 고시는 9월 중순까지 개정이 확인되지 않았다는 로펌 분석도 있어, 고시 원문을 확인해야 한다.</p>
-  <p class="src">출처: <a href="https://pieinc.co.kr/guide/personal-info-protection-act-amendment-2026-09">PIEinc 보안지식센터(시행령 원문 수록)</a>, <a href="https://www.djournal.co.kr/news/article.html?no=112431">개인정보위 보도자료 전재(외교저널, 2026. 9. 10.)</a>, <a href="https://www.lawtimes.co.kr/news/articleView.html?idxno=226491">법무법인 광장(법률신문, 2026. 9. 17.)</a></p>
+  <p><b>시행 전 지정한 CPO</b>는 부칙 제2조에 따라 시행일부터 6개월 이내에 신고합니다. <a href="https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1019432691">행정기본법 제6조</a>와 <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EB%AF%BC%EB%B2%95/%EC%A0%9C157%EC%A1%B0">민법 제157조</a>·<a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EB%AF%BC%EB%B2%95/%EC%A0%9C160%EC%A1%B0">제160조</a>에 따라 시행일 0시부터 첫날을 포함해 계산하면 2027년 3월 10일이 됩니다. 이는 기간을 계산한 결과입니다. 늦어도 이날까지 접수되도록 관리하고 개별 사정이 있으면 개인정보위에 확인하세요.</p>
+  <p><b>시행 이후 지정·변경·해제</b>는 사유 발생일부터 6개월 이내에 신고서를 제출합니다. 부득이한 사유가 있고 개인정보위가 요청을 인정한 경우에만 1년 범위에서 연장할 수 있습니다. 계도기간을 이유로 법정 신고 기한을 미루지 마세요.</p>
 </section>
 
 <section id="sanctions" aria-labelledby="h-sanctions">
   <h2 id="h-sanctions">제재 및 경과조치</h2>
-  <p>과징금은 3% 원칙 위에 10% 특례가 얹힌 구조이고, 과태료는 CPO 관련 항목이 새로 생기며 전반적으로 올랐다. 특례 중 '대규모 피해' 요건은 시행 당시 끝나지 않은 위반에도 적용되므로 진행 중인 위반 상태부터 정리해야 한다.</p>
+  <p>실제 부과액은 위반의 내용과 관련 매출 등에 따라 달라집니다. 아래 금액은 상한입니다.</p>
   <div class="table-wrap">
     <table class="sanction">
-      <caption>위반행위별 제재</caption>
-      <thead><tr><th scope="col">위반행위</th><th scope="col">제재</th><th scope="col">근거</th></tr></thead>
+      <caption>과징금·과태료와 적용 시점</caption>
+      <thead><tr><th scope="col">요건</th><th scope="col">상한</th><th scope="col">근거</th></tr></thead>
       <tbody>
-        <tr><td>동의 없는 처리, 유출등 등 과징금 대상 위반(9개 유형)</td><td>전체 매출 3% 이하<span class="ref">산정 곤란 시 20억원</span></td><td>제64조의2제1항</td></tr>
-        <tr><td>처분 후 3년 내 같은 호 반복(고의·중과실)</td><td>전체 매출 10% 이하<span class="ref">산정 곤란 시 50억원</span></td><td>제64조의2제2항제1호</td></tr>
-        <tr><td>고의·중과실 위반으로 피해 1천만명 이상</td><td>전체 매출 10% 이하</td><td>제64조의2제2항제2호</td></tr>
-        <tr><td>시정조치 명령 불이행으로 유출등 발생</td><td>전체 매출 10% 이하</td><td>제64조의2제2항제3호</td></tr>
-        <tr><td>과징금 미납</td><td>연 6% 가산금<span class="ref">최대 60개월</span></td><td>제64조의2제9항</td></tr>
-        <tr><td>CPO 미지정·자격 미달 지정, 이사회 의결 누락, 신고 누락</td><td>각 3천만원 이하 과태료<span class="ref">1회 900만원</span></td><td>제75조제2항제14호의2~4</td></tr>
-        <tr><td>유출등 통지 또는 가능성 통지 누락</td><td>3천만원 이하 과태료<span class="ref">1회 900만원</span></td><td>제75조제2항제17호</td></tr>
-        <tr><td>유출등 신고 누락</td><td>3천만원 이하 과태료<span class="ref">1회 900만원</span></td><td>제75조제2항제18호</td></tr>
-        <tr><td>안전성 확보 조치 미이행</td><td>3천만원 이하 과태료<span class="ref">1회 900만원</span></td><td>제75조제2항제5호</td></tr>
-        <tr><td>ISMS-P 인증 미취득</td><td>3천만원 이하 과태료<span class="due">2027. 7. 1. 시행</span><span class="ref">부과기준 미정</span></td><td>제75조제2항제15호</td></tr>
+        <tr><th scope="row">법 제64조의2제1항에 해당하는 위반. 제9호는 안전성 확보에 필요한 조치를 다한 경우를 제외합니다.</th><td>전체 매출액의 3%</td><td>제64조의2제1항</td></tr>
+        <tr><th scope="row">과징금 처분일부터 3년이 지나기 전 같은 호를 다시 위반하고 두 위반 모두 고의·중과실인 경우. 시행 이후 발생한 첫 위반에 대한 처분부터 따집니다.</th><td>전체 매출액의 10%</td><td>제2항제1호</td></tr>
+        <tr><th scope="row">고의·중과실 위반으로 피해 규모가 1천만 명 이상인 경우. 시행 당시 끝나지 않은 위반도 포함합니다.</th><td>전체 매출액의 10%</td><td>제2항제2호</td></tr>
+        <tr><th scope="row">시행 이후 받은 법 제64조제1항 시정조치 명령을 따르지 않아 제64조의2제1항제9호를 위반한 경우입니다.</th><td>전체 매출액의 10%</td><td>제2항제3호</td></tr>
+        <tr><th scope="row">안전조치 미이행, CPO 미지정·자격 미비, 의결·신고 누락, 유출등 통지·가능성 통지·신고 누락 등</th><td>각 3천만 원</td><td>제75조제2항</td></tr>
       </tbody>
     </table>
   </div>
-
-  <h3>적용례·경과조치</h3>
-  <ul class="clauses">
-    <li><b>반복 위반 특례<span class="ref">법 부칙 제3조제1항</span></b><span>시행 이후 발생한 위반으로 과징금 처분을 받은 뒤 다시 같은 호를 위반한 경우부터 적용한다. 시행 전 처분 이력은 반복 산정에 들어가지 않는다.</span></li>
-    <li><b>대규모 피해 특례<span class="ref">법 부칙 제3조제2항</span></b><span>시행 당시 종료되지 않은 위반행위에도 적용한다.</span></li>
-    <li><b>시정명령 불이행 특례<span class="ref">법 부칙 제3조제3항</span></b><span>시행 이후 시정조치 명령을 받은 경우부터 적용한다.</span></li>
-    <li><b>기존 CPO 신고<span class="ref">시행령 부칙 제2조</span></b><span>시행 전 지정된 CPO는 이사회 의결 없이 <time datetime="2027-03-11">2027. 3. 11.</time>까지 신고하면 된다.</span></li>
-    <li><b>CPO 과태료 계도기간<span class="ref">개인정보위 발표</span></b><span>개인정보위는 <time datetime="2027-12-31">2027. 12. 31.</time>까지 CPO 미지정, 자격 미비, 이사회 의결 위반, 신고 해태에 과태료를 부과하지 않겠다고 밝혔다.</span></li>
-    <li><b>ISMS-P 의무화<span class="ref">법 부칙 제1조 단서</span></b><span>의무 규정과 미인증 과태료는 <time datetime="2027-07-01">2027. 7. 1.</time>부터 시행한다. 의무 대상 기준은 시행령 후속 개정으로 정해진다.</span></li>
-  </ul>
-
-  <div class="caution">
-    <h3>입법예고안의 ISMS-P 의무 대상 기준(미확정)</h3>
-    <p>입법예고안에서 제시됐다가 빠진 ISMS-P 의무 대상 기준은 공공시스템운영기관 중 고시 기관, 이동통신사업자, 본인확인기관, 그리고 매출 1조원·정보통신서비스 매출 100억원·일평균 국내 정보주체 3천만명 이상인 사업자였고 인증 기한은 2028. 12. 31.이었다. 확정된 기준이 아니므로 참고로만 봐야 한다.</p>
-  </div>
-
-  <p style="margin-top:1.25rem">10월 1일 시행된 개정 정보통신망법은 개인정보 유출에 해당하는 침해사고에 망법 과징금을 적용하지 않도록 해, 유출 사고의 과징금은 이 법으로 처리된다.</p>
-  <p class="src">출처: <a href="https://pieinc.co.kr/guide/personal-info-protection-act-amendment-2026-09">PIEinc 보안지식센터(부칙 원문 수록)</a>, <a href="https://www.djournal.co.kr/news/article.html?no=112431">개인정보위 보도자료 전재(외교저널, 2026. 9. 10.)</a>, <a href="https://byline.network/2026/06/2-421/">바이라인네트워크(2026. 6. 2.)</a>, <a href="https://www.e-focus.co.kr/news/articleView.html?idxno=3002962">이포커스(2026. 10. 1.)</a></p>
+  <p>매출이 없거나 산정이 어려운 경우 중 시행령이 정한 사유에 해당하면 일반 과징금은 20억 원, 특례는 50억 원이 상한입니다. 실제 기준금액은 위반과 무관한 매출액을 제외하고 위반의 중대성 등을 반영해 산정합니다. 법 제64조의2제6항과 영 제60조의2제5항의 예방 투자 감경 요건을 충족하면 <a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=171314619#page=1">영 별표 1의5(과징금 산정기준, PDF)</a>에 따라 기준금액의 40% 범위에서 감경합니다. 투자 규모·비율·지속성, 경영진의 책임 이행과 보호 조직 운영을 확인하며 고의·중과실 위반은 제외됩니다.</p>
+  <p><b>사고가 9월 11일 전후에 걸쳤다면</b> 법률 제21445호 부칙 제2조에 따라 통지·신고는 시행 이후 실제 유출등 또는 그 가능성을 안 경우부터, 피해 최소화 조치 개정분은 시행 이후 유출등이 발생한 경우부터 판단합니다.</p>
+  <p><b>정보통신망법과의 관계</b>는 <a href="https://www.law.go.kr/lsRvsDocListP.do?lsId=000030">정보통신망법 제48조의8제4항</a>을 확인합니다. <a href="https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1034515055">개인정보 보호법 제64조의2제1항제9호</a>에 해당할 때 반복 침해사고 과징금을 적용하지 않습니다. 개인정보가 관련됐다는 사실만으로 망법의 신고·통지나 피해구제까지 면제되지 않습니다.</p>
+  <h3>이미 바뀐 인증 심사와 향후 인증 의무</h3>
+  <p>2026년 12월 29일부터 영 제34조의2·제34조의5에 따라 개인정보 보호 인증(ISMS-P) 심사와 사후관리 심사는 서면과 현장 심사를 병행합니다. 인증 유효기간 중 신고 사유나 침해사고가 발생한 기관 등은 현장심사에 자격을 갖춘 기술인력이 참여할 수 있습니다.</p>
+  <p>인증 의무와 미인증 과태료 조항은 2027년 7월 1일 시행 예정입니다. 12월 29일 개정문은 심사 방식을 바꿨으며 의무 대상과 취득 시한을 정한 조항은 이번 확인 범위에서 찾지 못했습니다. 초판에 소개했던 입법예고안의 수치와 날짜는 대상 판정에 사용하지 마세요.</p>
 </section>
 
 <section id="checklist" aria-labelledby="h-checklist">
   <h2 id="h-checklist">실무 대응 체크리스트</h2>
-  <p>가장 급한 일은 사고 대응 문서를 새 개념(유출등, 가능성 통지)과 바뀐 조문 번호에 맞추는 것이다. 기한이 정해진 항목은 기존 CPO 신고(<time datetime="2027-03-11">2027. 3. 11.</time>)와 ISMS-P 의무화 대비(<time datetime="2027-07-01">2027. 7. 1.</time>)다.</p>
+  <p>사고 대응 기록에는 불필요한 개인정보를 남기지 말고 증빙 접근 권한을 제한합니다. 아래 담당 구분과 증빙은 실무 예시입니다. 체크 표시만으로 법령 준수 여부가 결정되지는 않습니다.</p>
   <ul class="checklist">
-    <li><label><input type="checkbox"><span><b>용어·조문 정비</b>절차서·처리방침·위수탁 계약서의 '유출'을 '유출등'으로, '법 제34조제3항(신고)' 인용을 제34조제4항으로, CPO 업무 인용을 제31조제4항으로 수정</span></label></li>
-    <li><label><input type="checkbox"><span><b>가능성 통지 트리거 정의</b>불법 접근을 '알게 된 때'의 판단 기준과 기록 방법, 72시간 기산점을 절차에 명시</span></label></li>
-    <li><label><input type="checkbox"><span><b>통지문 템플릿 3종</b>가능성 통지, 확정 통지(손해배상·분쟁조정 안내 포함), 유출 없음 확인 통지</span></label></li>
-    <li><label><input type="checkbox"><span><b>대응·통지 인력 분리</b>가능성 통지는 긴급조치를 이유로 늦출 수 없으므로 사고 대응과 통지 담당을 나눠 72시간 체계 운영</span></label></li>
-    <li><label><input type="checkbox"><span><b>랜섬웨어 시나리오 반영</b>암호화·훼손만 발생한 경우의 통지·신고 판단 기준과 회수·삭제 증빙 절차 마련</span></label></li>
-    <li><label><input type="checkbox"><span><b>CPO 대상 판정</b>연간 매출액등 1,800억원 초과와 5만명·100만명 요건 등 이사회 의결·신고 대상 여부 확인</span></label></li>
-    <li><label><input type="checkbox"><span><b>기존 CPO 신고</b>대상이면 기한 안에 개인정보 포털 'CPO 신고' 메뉴로 신고</span></label></li>
-    <li><label><input type="checkbox"><span><b>이사회 의결 절차 규정화</b>CPO 지정·변경·해제 시 이사회 의결과 6개월 내 신고를 사내 규정에 반영</span></label></li>
-    <li><label><input type="checkbox"><span><b>CPO 권한 문서화</b>예산 확보 권한과 대표자·이사회 보고 주기·경로를 확정하고 CISO의 이사회 보고 체계와 겹치지 않게 조율</span></label></li>
-    <li><label><input type="checkbox"><span><b>과징금 대비 자료</b>개인정보 보호 투자를 연도별 계정으로 분리해 지속성을 입증하고, 대표자 보고·승인 기록과 사업부문별 매출 구분 자료 정비</span></label></li>
-    <li><label><input type="checkbox"><span><b>진행 중인 위반 해소</b>시행 당시 계속 중인 위반에도 대규모 피해 특례가 적용되므로 안전조치 미흡 등 위반 상태를 즉시 시정</span></label></li>
-    <li><label><input type="checkbox"><span><b>수탁자 점검</b>수탁자도 CPO·통지 관련 과태료 규정을 준용받으므로 위탁계약과 수탁자 점검 항목에 반영</span></label></li>
-    <li><label><input type="checkbox"><span><b>ISMS-P 대비</b>의무 대상 기준이 정해지기 전이라도 대상 가능성이 있으면 사전 진단 착수</span></label></li>
+    <li><label><input type="checkbox"><span><b>사고 대응팀 · 인지 시각 구분</b><span data-report-field="action">불법 접근, 유출등 의심, 실제 확인 시각을 분리해 통지·신고 대상과 기한을 계산합니다.</span><br><span data-report-field="evidence">완료 확인 · 사고 기록의 각 시각과 분류 근거를 원본 로그 및 발송 기록과 대조합니다.</span></span></label></li>
+    <li><label><input type="checkbox"><span><b>개인정보 담당 · 가명정보 적용 범위</b>자료별로 가명정보 처리·결합 근거와 원본의 영향 여부를 확인합니다.<br>완료 확인 · 제28조의7에 따라 통지에서 제외한 범위, 피해 최소화 조치 내역과 영 제40조의 신고 판단 기록을 각각 대조합니다.</span></label></li>
+    <li><label><input type="checkbox"><span><b>개인정보 담당 · 통지와 신고</b><span>가능성·확정·유출 없음 안내문과 기관 신고서를 각각 준비합니다. 연락처를 모르는 경우의 게시 절차도 확인합니다.</span><br><span>완료 확인 · 모의 사고로 대상자 수, 발송·게시 이력과 신고 접수번호, 추가 안내 결과를 대조합니다.</span></span></label></li>
+    <li><label><input type="checkbox"><span><b>운영팀 · 피해 확산 방지</b><span>영향받은 계정과 시스템을 보호하고 회수·삭제, 서비스 복구와 이용자 지원을 진행합니다.</span><br><span>완료 확인 · 조치 전후 기록과 복구 확인서, 잔여 위험을 정리합니다. 신고 생략 시 별도 판단 근거를 남깁니다.</span></span></label></li>
+    <li><label><input type="checkbox"><span><b>인사·법무 · CPO 지정 및 신고</b><span>기관 유형과 인원·매출을 확인하고 기존 지정과 신규 지정·변경·해제를 구분합니다.</span><br><span>완료 확인 · 산정표, 자격 증빙, 해당 시 의결서와 신고 접수증을 대조합니다. 연장은 승인 문서를 확인합니다.</span></span></label></li>
+    <li><label><input type="checkbox"><span><b>대표자·CPO · 예산과 감독</b><span>보호 인력과 예산을 배정하고 위탁 계약의 조문과 수탁자의 대응 책임을 점검합니다.</span><br><span>완료 확인 · 경영진 보고 기록, 연도별 투자 집행 내역, 수정 계약과 수탁자 시정 완료 기록을 확인합니다.</span></span></label></li>
+    <li><label><input type="checkbox"><span><b>인증 담당 · 심사 준비</b><span>인증 범위와 유효기간을 확인하고 서면 증빙과 실제 운영 상태를 대조합니다.</span><br><span>완료 확인 · 심사 대상 목록, 현장 확인표와 개선 이력을 보관하고 의무 대상 후속 법령 확인일을 남깁니다.</span></span></label></li>
   </ul>
 </section>
 
 <section id="sources" aria-labelledby="h-sources">
   <h2 id="h-sources">참고자료</h2>
-  <p>조문 원문은 <a href="https://www.law.go.kr">국가법령정보센터</a>에서 「개인정보 보호법」(법률 제21445호)과 같은 법 시행령(대통령령 제36671호)을 검색해 확인할 수 있다. 개인정보위가 함께 낸 'CPO 지정·신고 실무 매뉴얼', '과징금 투자 감경제도 안내서', 개정 '개인정보 유출등 대응 안내서'도 실무에 참고할 만하다. 아래는 이 리포트 작성에 직접 확인한 자료다.</p>
+  <p>법률과 시행령의 개정 연혁에서 시행일과 공포 번호를 함께 확인하세요. 2027년 3월 9일 시행 예정인 법률 제21910호의 인공지능 기술 개발 특례는 이 글의 적용 범위에서 제외했습니다.</p>
   <div class="table-wrap">
     <table class="refs">
-      <caption>참고자료 목록</caption>
+      <caption>2026년 12월 30일 대조한 공식 자료</caption>
+      <thead><tr><th scope="col">원문</th><th scope="col">제공</th><th scope="col">적용·발표일</th></tr></thead>
+      <tbody>
+        <tr><td><a data-report-field="source" href="https://www.law.go.kr/lsRvsDocListP.do?lsId=011357">개인정보 보호법 제21445호와 부칙</a></td><td>국가법령정보센터</td><td>2026. 9. 11.</td></tr>
+        <tr><td><a href="https://www.law.go.kr/lsRvsDocListP.do?lsId=011468">시행령 제36671호·제37018호와 부칙</a></td><td>국가법령정보센터</td><td>2026. 9. 11. · 12. 29.</td></tr>
+        <tr><td><a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1029332387">개인정보 보호법 제75조 과태료</a></td><td>국가법령정보센터</td><td>2026. 9. 11.</td></tr>
+        <tr><td><a href="https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&amp;mCode=C010010000&amp;nttId=12459">개인정보 유출 예방과 피해구제 강화 안내</a></td><td>개인정보보호위원회</td><td>2026. 9. 10.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <details>
+    <summary>2026년 10월 1일 초판의 보조 자료</summary>
+  <div class="table-wrap">
+    <table class="refs">
+      <caption>초판 작성 당시 참고자료</caption>
       <thead><tr><th scope="col">자료</th><th scope="col">발행</th><th scope="col">일자</th></tr></thead>
       <tbody>
         <tr><td><a href="https://www.e-focus.co.kr/news/articleView.html?idxno=3002962">과기정통부, 반복 침해사고 과징금 시행…KT 상한 5628억</a></td><td>이포커스</td><td>2026. 10. 1.</td></tr>
@@ -361,11 +337,12 @@ tbody th{font-weight:600}
       </tbody>
     </table>
   </div>
+  </details>
 </section>
 
 <footer class="foot">
-  <p>2026. 10. 1. 기준으로 개인정보위 보도자료, 법령 원문 정리 자료, 법무법인 분석을 정리한 문서이며 법률 자문이 아닙니다.</p>
-  <p>시행령 세부 조문과 고시는 국가법령정보센터 원문으로 확인하세요.</p>
+  <p>초판 발행 2026. 10. 1. · 원문 재확인 2026. 12. 30.</p>
+  <p>이 글은 담당자의 검토를 돕는 요약입니다. 개별 사건에는 발생일과 인지일에 적용되는 법령·부칙, 소관 기관 안내를 함께 확인하세요.</p>
 </footer>
 
 </main>

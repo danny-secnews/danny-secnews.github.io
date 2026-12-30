@@ -41,6 +41,7 @@ TEMPLATE = REPO / "templates" / "kisa-cert" / "page.html"
 
 sys.path.insert(0, str(REPO / "tools"))
 from build_manifest import NAV_TAG  # noqa: E402  상단 바 줄은 한 곳에서만 정의
+from kisa.reviews import with_review  # noqa: E402
 
 DOW = "월화수목금토일"
 UNVERIFIED = "[미확인]"
@@ -440,7 +441,7 @@ def render(data: dict, source_path: str = "") -> str:
         custom = data.get("boilerplate") or {}
         footnote = custom.get("priority_footnote")
         notice = custom.get("footer_notice")
-        return Template(page).substitute(
+        result = Template(page).substitute(
             title=esc(title_of(start)),
             published_date=published.isoformat(),
             source_path=esc(source_path or f"content/kisa-cert/{data['week_start']}.json"),
@@ -459,6 +460,7 @@ def render(data: dict, source_path: str = "") -> str:
             priority_footnote="    " + inline(footnote, "    ") if footnote else STANDARD_PRIORITY_FOOTNOTE,
             footer_notice="    " + inline(notice, "    ") if notice else STANDARD_FOOTER_NOTICE,
         )
+        return with_review(result, data["week_start"])
     except KeyError as e:
         raise RenderError(f"필수 칸 없음: {e.args[0]}") from None
 

@@ -8,7 +8,8 @@
 <meta name="description" content="2026년 10월 1일 시행된 개정 정보통신망법(법률 제21500호)과 시행령(대통령령 제36735호)의 주요 개정사항, 제재·경과조치, 실무 대응 체크리스트를 정리했습니다.">
 <meta property="og:type" content="article">
 <meta property="og:title" content="정보통신망법·시행령 개정사항 리포트 (2026. 10. 1. 시행)">
-<meta property="og:description" content="CISO 임원화, 정보보호위원회, ISMS 강화인증, 반복 침해사고 과징금(매출 3%), 이행강제금, 불법스팸 과징금(매출 6%) 정리">
+<meta property="og:description" content="침해사고 신고·이용자 통지·피해구제의 서로 다른 기한과 CISO 지정, 정보보호위원회, 인증 및 제재 기준을 정리했습니다.">
+<meta property="article:modified_time" content="2026-12-30">
 <meta property="article:published_time" content="2026-10-01">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -189,157 +190,146 @@ tbody th{font-weight:600}
 
 <section id="overview" aria-labelledby="h-overview">
   <h2 id="h-overview">개요</h2>
-  <p class="lede">2026년 10월 1일, 침해사고 예방·대응 체계를 전면 개편한 개정 정보통신망법(법률 제21500호)과 후속 시행령(대통령령 제36735호)이 함께 시행됐다. 핵심은 CISO 임원화와 정보보호위원회 의무화, 침해사고 이용자 통지, 반복 사고 과징금(매출 3%)·이행강제금, 불법스팸 과징금(매출 6%) 도입이다.</p>
-
-  <h3>입법 경과와 시행 일정</h3>
+  <p class="lede" data-report-field="target">정보통신서비스 제공자는 침해사고 발생 사실을 알게 된 때부터 24시간 안에 신고해야 합니다. 이용자 통지와 피해구제 결과 제출은 대상과 기한이 다릅니다. 사고 대응팀은 신고, 고객 안내, 피해구제의 담당자를 정하고 각 절차를 따로 추적하세요.</p>
+  <p><b>12월 30일 정정</b> 초판에서 입법예고안으로 소개한 내용 중 <a href="https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lspttninfSeq=202319">이용자 통지 기준</a>과 <a href="https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lspttninfSeq=202337">신고 후 피해구제 자료 제출 기한</a>은 시행령에 확정됐습니다. 통지 대상인 이용자 정보를 ‘개인정보 외’로 제한한 설명을 바로잡습니다. 개인정보가 관련된 사고라고 해서 과징금이 일괄 제외되거나 망법의 다른 의무까지 사라지지는 않습니다.</p>
+  <h3>시행일과 확인일</h3>
   <ol class="rail">
-    <li class="done"><time datetime="2026-03-12">2026. 3. 12.</time><span class="mark" aria-hidden="true"></span><div class="body"><p class="ev">국회 본회의 통과</p><p class="note">침해사고 대응·불법스팸 규제 통합 개정</p></div></li>
-    <li class="done"><time datetime="2026-03-24">2026. 3. 24.</time><span class="mark" aria-hidden="true"></span><div class="body"><p class="ev">국무회의 의결</p></div></li>
-    <li class="done"><time datetime="2026-03-31">2026. 3. 31.</time><span class="mark" aria-hidden="true"></span><div class="body"><p class="ev">법률 공포</p><p class="note">법률 제21500호</p></div></li>
-    <li class="done"><time datetime="2026-07-09">2026. 7. 9.</time><span class="mark" aria-hidden="true"></span><div class="body"><p class="ev">시행령 개정안 입법예고</p><p class="note">과기정통부, 8. 18.까지 의견 수렴</p></div></li>
-    <li class="done"><time datetime="2026-09-30">2026. 9. 30.</time><span class="mark" aria-hidden="true"></span><div class="body"><p class="ev">시행령 개정</p><p class="note">대통령령 제36735호</p></div></li>
-    <li class="now"><time datetime="2026-10-01">2026. 10. 1.</time><span class="mark" aria-hidden="true"></span><div class="body"><p class="ev">법·시행령 시행</p><p class="note">과징금·이행강제금 적용 시작</p></div></li>
-    <li class="next"><time datetime="2027-03-31">2027. 3. 31.</time><span class="mark" aria-hidden="true"></span><div class="body"><p class="ev">부서장 CISO 유예 만료</p><p class="note">부서장을 CISO로 신고한 기업은 임원으로 재지정·신고</p></div></li>
-    <li class="next"><time datetime="2027-04-01">2027. 4. 1.</time><span class="mark" aria-hidden="true"></span><div class="body"><p class="ev">정보보호 수준 평가 시행</p><p class="note">제45조의5 및 관련 과태료</p></div></li>
+    <li class="done"><time datetime="2026-03-31">2026. 3. 31.</time><span class="mark" aria-hidden="true"></span><div class="body"><p class="ev">법률 제21500호 공포</p><p class="note">경영진의 보안 책임, 이용자 통지, 반복 침해사고 과징금과 광고성 정보 전송 규제를 담았습니다.</p></div></li>
+    <li class="done"><time datetime="2026-09-30">2026. 9. 30.</time><span class="mark" aria-hidden="true"></span><div class="body"><p class="ev">대통령령 제36735호 공포</p><p class="note">7월 입법예고 이후 최종 공포된 기준으로 대조했습니다.</p></div></li>
+    <li class="done"><time datetime="2026-10-01">2026. 10. 1.</time><span class="mark" aria-hidden="true"></span><div class="body"><p class="ev">법률·시행령 시행 및 초판 발행</p><p class="note">이용자 통지, 피해구제와 제재는 각각 부칙의 적용 시점을 확인합니다.</p></div></li>
+    <li class="done"><time datetime="2026-10-02">2026. 10. 2.</time><span class="mark" aria-hidden="true"></span><div class="body"><p class="ev">후속 개정 시행</p><p class="note">법률 제21988호와 대통령령 제36728호가 반영된 본문을 확인했습니다.</p></div></li>
+    <li class="now"><time data-report-field="reviewed" datetime="2026-12-30">2026. 12. 30.</time><span class="mark" aria-hidden="true"></span><div class="body"><p class="ev">현행 조문 재확인</p><p class="note">시행령과 부칙에 따라 통지 조건과 신고 기한, 책임자 요건을 갱신했습니다.</p></div></li>
+    <li class="next"><time datetime="2027-04-01">2027. 4. 1.</time><span class="mark" aria-hidden="true"></span><div class="body"><p class="ev">정보보호수준 평가 제도 시행 예정</p><p class="note">법 제45조의5와 제76조제2항제6호의4의 시행일입니다. 개별 사업자의 자료 제출 마감일과 구분합니다.</p></div></li>
   </ol>
-
-  <p>2025년 잇단 대형 침해사고 뒤 나온 범부처 정보보호 종합대책을 법령으로 뒷받침한 개정이다. 사업자 신고가 있어야 조사가 시작되던 구조를 고쳐, 정부가 의심 정황 단계부터 개입할 수 있게 했다.</p>
-  <p>이번 개정은 2026년 7월 7일 먼저 시행된 허위조작정보 대응 개정(대규모 플랫폼 운영정책, 가중 손해배상)과는 별개다(<a href="https://www.bkl.co.kr/law/insight/newsletter/6642">태평양 BKL</a>).</p>
-  <p class="src">출처: <a href="https://www.e-focus.co.kr/news/articleView.html?idxno=3002962">이포커스(2026. 10. 1.)</a>, <a href="https://m.boannews.com/html/detail.html?idx=142785">보안뉴스(2026. 3. 24.)</a>, <a href="https://news.nate.com/view/20260710n16922">아이뉴스24(2026. 7. 10.)</a>, <a href="https://www.bkl.co.kr/law/insight/newsletter/6518">태평양 BKL Legal Update</a>, <a href="https://digitalpolicyalert.org/event/39260-obligations-on-annual-information-security-level-evaluation-enters-into-force">Digital Policy Alert</a></p>
 </section>
 
 <section id="act" aria-labelledby="h-act">
   <h2 id="h-act">법률 주요 개정사항</h2>
-  <p>개정법은 정보보호를 경영진 책임으로 끌어올리고, 정부의 침해사고 조사·제재 수단을 늘리며, 불법스팸 제재를 과태료에서 과징금 체계로 바꿨다. 정보보호 수준 평가(제45조의5)와 그 과태료 규정만 2027년 4월 1일 시행되고, 나머지는 2026년 10월 1일부터 적용된다.</p>
+  <p>사고 인지 시각, 통지 요건을 확인한 시각, 신고 일자를 각각 기록합니다. 장애가 2시간 지속됐는지는 이용자 통지 기준 중 하나입니다. 신고 여부를 판단하기 위해 2시간을 기다리지 마세요.</p>
   <div class="table-wrap">
-    <table class="compare">
-      <caption>법률 주요 개정사항 신구 비교</caption>
-      <thead><tr><th scope="col">분야</th><th scope="col">조문</th><th scope="col">개정 전</th><th scope="col">개정 후</th></tr></thead>
+    <table class="kv">
+      <caption>사고를 인지한 뒤 진행할 네 가지 업무</caption>
+      <thead><tr><th scope="col">담당과 근거</th><th scope="col">대상·기산점·조치</th></tr></thead>
       <tbody>
-        <tr><th scope="rowgroup" rowspan="2" class="grp">거버넌스</th><td class="art">제45조의3</td><td class="old">임원급 원칙, 시행령상 일부 중소기업은 부장급 CISO 허용</td><td>임원을 CISO로 지정(중기업은 시행령으로 별도 규정). 인력 관리·예산 편성, 이사회 보고가 CISO 업무에 추가</td></tr>
-        <tr><td class="art">제45조의4</td><td class="old"><span class="new">〈신설〉</span></td><td>일정 기준 이상 사업자는 정보보호위원회 설치·운영, 위원장은 CISO</td></tr>
-        <tr><th scope="rowgroup" rowspan="2" class="grp">정부 감독</th><td class="art">제45조의5</td><td class="old"><span class="new">〈신설〉</span></td><td>과기정통부가 매년 정보보호 수준 평가·결과 공개, 미흡 시 개선 권고 및 조치결과 제출<span class="due">2027. 4. 1. 시행</span></td></tr>
-        <tr><td class="art">제47조의7제2항</td><td class="old">차등 적용 근거 없음</td><td>정보 규모·사회적 파급력이 큰 사업자에 강화된 ISMS 인증 기준·절차 적용</td></tr>
-        <tr><th scope="rowgroup" rowspan="3" class="grp">침해사고 대응</th><td class="art">제48조의2 제7항·제8항</td><td class="old"><span class="new">〈신설〉</span></td><td>침해사고조사심의위원회 신설(의심 정황의 조사 필요성 등 심의)</td></tr>
-        <tr><td class="art">제48조의3제4항</td><td class="old">정부 신고 의무만 규정</td><td>일정 기준의 침해사고 발생 시 이용자에게 지체 없이 통지</td></tr>
-        <tr><td class="art">제48조의4 제1항·제2항</td><td class="old">사고 발생 후 원인 분석</td><td>발생 의심 정황만으로도 심의위 인정 시 발생 여부·원인 조사, 조치 이행 명령</td></tr>
-        <tr><th scope="rowgroup" rowspan="2" class="grp">제재</th><td class="art">제48조의7</td><td class="old"><span class="new">〈신설〉</span></td><td>자료 미제출·허위 제출, 조사 방해, 시정명령 불이행 시 재명령 후 1일 평균매출액 0.03% 이내 이행강제금(1일당)</td></tr>
-        <tr><td class="art">제48조의8</td><td class="old"><span class="new">〈신설〉</span></td><td>고의·중과실로 5년 내 2회 이상 침해사고 시 매출액 3% 이하 과징금</td></tr>
-        <tr><th scope="rowgroup" rowspan="2" class="grp">불법스팸</th><td class="art">제50조의3제1항</td><td class="old">위탁 대상 제한 없음</td><td>문자 발송 부가통신역무로 광고 전송 위탁 시 전송자격인증 받은 자에게만 위탁</td></tr>
-        <tr><td class="art">제50조의9제1항</td><td class="old">과태료</td><td>사전 동의 등 광고성 정보 전송 규정 위반 시 매출액 6% 이하 과징금</td></tr>
+        <tr><th scope="row">사고 대응팀 · 최초 신고<br>법 제48조의3제1항<br>영 제58조의8</th><td>정보통신서비스 제공자는 침해사고 발생 사실을 안 때부터 <b>24시간 이내</b>에 과학기술정보통신부장관 또는 한국인터넷진흥원(KISA)에 신고합니다. 발생 일시, 원인과 피해, 대응 현황, 담당 부서와 연락처를 정리합니다.</td></tr>
+        <tr><th scope="row">사고 대응팀 · 추가 신고<br>영 제58조의8제2항</th><td>최초 신고 뒤 추가로 확인한 사실은 <b>확인한 때부터 24시간 이내</b>에 신고합니다. 최초 접수번호와 추가 사실의 확인 시각을 묶어서 관리합니다.</td></tr>
+        <tr><th scope="row">고객 보호팀 · 이용자 통지<br>법 제48조의3제4항<br>영 제58조의9</th><td>아래 세 유형 중 하나에 해당하는 침해사고 발생을 확인하면 <b>지체 없이</b> 해당 서비스 이용자에게 알립니다. 기관에 신고했다는 사실만으로 이용자 통지를 마친 것으로 보지 않습니다.</td></tr>
+        <tr><th scope="row">고객 보호팀 · 피해구제<br>법 제48조의10<br>영 제60조의16</th><td>망 운영자는 피해 확산 방지와 신속한 구제 조치를 합니다. 정보통신서비스 제공자는 <b>신고한 날부터 14일 이내</b>에 구제 조치의 내용, 대상·범위, 결과 등 관련 사항을 과기정통부장관에게 제출합니다. 신청 후 부득이한 사유를 인정받으면 한 차례, 최대 14일 연장할 수 있습니다.</td></tr>
       </tbody>
     </table>
   </div>
-
-  <p>이 밖에 다음 조항도 새로 생기거나 바뀌었다(<a href="https://jipyong.com/kr/board/news_view.php?seq=15016">지평 법률정보</a>).</p>
-  <ul class="clauses">
-    <li><b class="art">제48조의9</b><span>시행령으로 정하는 사업자는 과기정통부 표준안에 따라 침해사고 관리·대응 매뉴얼을 작성해 과기정통부·KISA에 제출</span></li>
-    <li><b class="art">제48조의10</b><span>침해사고 시 피해 확산 방지·신속한 피해구제 조치를 하고 그 내용·결과를 과기정통부에 제출</span></li>
-    <li><b class="art">제48조의2</b><span>침해사고조사심의위원회는 2030년까지 한시 운영하며 조사 필요성, 민관합동조사단 구성, 사업장 출입조사를 심의</span></li>
-    <li><b>ISMS 인증</b><span>정보보호 관련 법령을 중대하게 위반하면 인증 취소 가능</span></li>
-    <li><b class="art">제50조의4제4항</b><span>자사 서비스가 광고성 정보 전송에 쓰이면 즉시 중단, 이용계약 해지, 취약점 점검·개선, 약관 개선, 재발방지 계획 수립</span></li>
+  <h3>이용자에게 알려야 하는 침해사고</h3>
+  <ul>
+    <li>침해사고로 서비스에 장애가 생기거나 기능이 중단된 상태가 2시간 이상 지속된 경우</li>
+    <li>이용자 정보의 분실·도난·유출·변조·훼손·유용이 발생했거나 그런 가능성이 있는 경우</li>
+    <li>앞의 두 유형에 준하고 이용자 정보 보호에 중대한 영향을 미칠 우려가 있는 경우</li>
   </ul>
-  <p class="src">출처: <a href="https://www.bkl.co.kr/law/insight/newsletter/6518">태평양 BKL Legal Update(2026. 3. 18.)</a>, <a href="https://shinkim.com/kor/media/newsletter/3178">세종 뉴스레터(2026. 3. 19.)</a>, <a href="https://newstomato.com/ReadNews.aspx?no=1048436">뉴스토마토(2021. 6. 1.)</a></p>
+  <p>발생 일시·원인·피해, 현재 대응, 이용자의 피해 최소화 방법, 피해구제 조치, 민원 담당 부서와 연락처를 알립니다. 발생 일시·원인·피해의 세부 사항이 확인되지 않으면 사고 사실, 확인한 내용과 나머지 항목을 먼저 보내고 추가 확인 즉시 보완합니다. 서면, 전화, 이메일, 팩스, 문자 등으로 통지합니다. 연락처 불명 등 정당한 사유가 있으면 홈페이지에 30일 이상 게시해 대신할 수 있습니다.</p>
+  <p><b>다른 법에 따라 이미 처리한 경우</b>에는 각 조항의 요건을 대조하세요. 제48조의3제1항은 다른 법에 따른 침해사고 통지 또는 신고를, 제4항은 다른 법에 따른 침해사고 통지를 각각 인정합니다. 대상자와 실제 이행 내용·시각을 확인하지 않고 중복으로 판단하지 마세요. 개인정보 유출등이라면 <a href="2026-09-11-pipa-amendment.html#decree">개인정보 보호법의 가능성 통지·확정 통지·신고</a>도 함께 검토합니다.</p>
+  <p class="src">근거 · <a href="https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1035227629">망법 신고 의무</a> · <a href="https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lspttninfSeq=202319">이용자 통지 대상과 방법</a> · <a href="https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lspttninfSeq=202337">피해구제 자료 제출</a></p>
 </section>
 
 <section id="decree" aria-labelledby="h-decree">
   <h2 id="h-decree">시행령 주요 개정사항</h2>
-  <p>시행령(대통령령 제36735호)은 법이 위임한 적용 대상과 제재 산정 기준을 정했다. 실무 영향이 가장 큰 부분은 CISO 직급 요건, 정보보호위원회, ISMS 강화인증, 과징금·이행강제금 산식이다.</p>
+  <h3>정보보호 최고책임자(CISO)와 정보보호위원회</h3>
+  <p>회사의 규모와 업무를 <a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&amp;lspttninfSeq=202295">시행령 제36조의7</a>의 각 호에 대입하세요. CISO를 신고하는 기업이 모두 같은 직급 요건과 위원회 의무를 지는 것은 아닙니다.</p>
   <div class="table-wrap">
     <table class="kv">
-      <caption>시행령 주요 개정 내용</caption>
-      <thead><tr><th scope="col">항목</th><th scope="col">시행령 주요 내용</th></tr></thead>
+      <caption>영 제36조의7제1항의 사업자 구분</caption>
+      <thead><tr><th scope="col">유형</th><th scope="col">판정 기준과 지정 가능한 사람</th></tr></thead>
       <tbody>
-        <tr><th scope="row">CISO 직급</th><td>중견기업 등은 임원으로 지정. 중기업은 현행처럼 정보보호 부서장 지정 가능. 새로 임원을 지정해야 하는 기업은 6개월 유예(부칙 제2조)</td></tr>
-        <tr><th scope="row">정보보호위원회</th><td>CISO 신고 의무 기업은 설치·운영. CISO가 위원장, IT개발·개인정보보호·인사·재무 등 부서장 참여. 예산·인력 등을 심의해 결과는 CEO에, 주요 사항은 이사회에 보고</td></tr>
-        <tr><th scope="row">ISMS 강화인증<span class="ref">제55조의7</span></th><td>인증 의무자 중 다음에 해당하는 사업자. 세부 기준은 6개월 내 고시 예정<br>① 전년도 매출 1조원 이상 주요정보통신서비스 제공자·집적정보통신시설 사업자<br>② 전년도 매출 3조원 이상 정보통신서비스 제공자<br>③ 최근 3년 내 민관합동조사·과징금 처분 사업자</td></tr>
-        <tr><th scope="row">ISMS 심사 방식</th><td>서면·현장심사 병행(종전에는 선택). 강화인증 대상과 사고 기업은 취약점 점검 등 기술심사 추가</td></tr>
-        <tr><th scope="row">침해사고조사심의위원회</th><td>과기정통부 소속, 위원장 포함 15명(민간·공공). 민간위원 임기 2년, 위원장 판단 또는 장관 요청 시 소집</td></tr>
-        <tr><th scope="row">이행강제금<span class="ref">제60조의10, 별표 5의2</span></th><td>미이행 1일당 1일 평균매출액의 0.02%(법정 상한 0.03%). 1일 평균매출액은 직전 3개 사업연도 매출 합계를 그 기간 일수(비영업일 포함)로 나눈 값</td></tr>
-        <tr><th scope="row">과징금<span class="ref">제60조의11, 별표 5의3</span></th><td>기준 매출액은 최근 사고 사업연도 직전 3개 사업연도의 연평균 매출(서비스 무관 매출 제외, 3년 미만은 환산). 상한 3% 안에서 사고 횟수·고의·과실·유출 규모·이용자 피해 등 고려</td></tr>
+        <tr><th scope="row">제1호</th><td>자본금 등이 1억 원 이하인 사업자, 소기업, 제1호다목의 네 조건에 모두 해당하지 않는 중기업 등은 사업주 또는 대표자입니다. 신고 예외는 제2항을 함께 확인하세요. 이동통신 재판매 사업자 등 일부는 신고 예외에서 제외됩니다.</td></tr>
+        <tr><th scope="row">제2호</th><td>직전 사업연도 말 자산 5조 원 이상이거나 정보보호 관리체계(ISMS) 인증 의무자 중 자산 5천억 원 이상이면 제3호가목부터 라목의 직위와 별도 자격·겸직 요건을 확인합니다.</td></tr>
+        <tr><th scope="row">제3호</th><td>중기업 중 전기통신사업자, ISMS 의무자, 개인정보 처리방침 공개 의무자, 통신판매업 신고 의무자의 어느 하나에 해당하면 제3호가목부터 라목에 더해 정보보호 총괄 부서장도 지정할 수 있습니다. 다른 유형의 해당 여부와 자격 요건도 확인합니다.</td></tr>
+        <tr><th scope="row">제4호</th><td>제1호부터 제3호까지에 들지 않는 사업자는 제3호가목부터 라목의 사업주·대표자, 이사·업무집행자·업무집행사원, 상법이 정한 자 또는 집행임원 중에서 지정합니다.</td></tr>
       </tbody>
     </table>
   </div>
-
-  <div class="caution">
-    <h3>입법예고안 기준 항목</h3>
-    <p>입법예고안(2026. 7. 9.)에는 아래 기준도 담겼다. 과기정통부 시행 보도자료에는 언급되지 않아, 최종 조문은 국가법령정보센터 원문으로 확인해야 한다.</p>
-    <div class="table-wrap">
-      <table class="kv">
-        <caption>입법예고안에 담긴 세부 기준</caption>
-        <thead><tr><th scope="col">항목</th><th scope="col">입법예고안 내용</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">이용자 통지 대상</th><td>침해사고로 서비스 장애·중단 2시간 이상, 또는 개인정보 외 이용자 정보의 분실·도난·유출·변조·훼손·유용(가능성 포함)</td></tr>
-          <tr><th scope="row">통지 항목</th><td>발생 시점·원인, 피해 내용, 대응 현황, 이용자 피해 최소화 방법, 피해구제 절차, 담당 부서 연락처</td></tr>
-          <tr><th scope="row">피해구제 결과 제출</th><td>침해사고 신고일부터 14일 이내 과기정통부에 제출, 1회에 한해 14일 연장</td></tr>
-          <tr><th scope="row">CISO 역할</th><td>신규 정보시스템·서비스 도입·변경 시 보안 검토·승인, 클라우드·외주 시스템 정기 점검</td></tr>
-          <tr><th scope="row">침해사고 대응 매뉴얼</th><td>작성·제출 의무 대상 지정, 장관이 작성·운영 실태 점검 가능</td></tr>
-          <tr><th scope="row">이행강제금 세부</th><td>매출 산정이 어려우면 1일 최대 200만원, 미이행 지속 시 90일마다 재부과</td></tr>
-          <tr><th scope="row">정보보호 수준 평가<span class="due">2027. 4. 1. 시행</span></th><td>정보보호산업법상 공시 의무자 대상(공공기관 제외), 결과는 매년 2월 말까지 공개</td></tr>
-        </tbody>
-      </table>
-    </div>
+  <p><b>일반 신고와 경과조치</b>를 구별합니다. 영 제36조의8은 원칙적으로 신고의무 발생일부터 6개월 이내에 신고서를 내도록 합니다. 시행 당시 종전 규정에 따라 부서장을 지정·신고했고 제4호 변경에 따른 특례가 적용되면 제36735호 부칙 제2조에 따라 시행일부터 6개월 이내에 제3호가목부터 라목에 해당하는 사람을 지정·신고합니다. 해당 기업은 2027년 3월 31일까지 접수되도록 관리하세요. 초판의 일괄 임원 교체 안내는 이 경우로 한정합니다.</p>
+  <p>법 제45조의3과 영 제36조의7제7항에 따라 CISO는 인력·예산 관리와 이사회 보고, 시스템·서비스 도입·개시·변경 시 보안성 검토, 위탁·대행 사업자와 클라우드 제공자의 정기 보안 점검·감독을 챙깁니다. 최종 조문은 ‘보안성 검토’를 규정합니다. 사내 승인 절차는 조직이 별도로 정합니다.</p>
+  <div class="table-wrap">
+    <table class="kv">
+      <caption>위원회와 대응 매뉴얼의 공통 대상은 제36조의7제1항제2호부터 제4호까지입니다</caption>
+      <thead><tr><th scope="col">근거</th><th scope="col">운영 기준</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">정보보호위원회<br>법 제45조의4<br>영 제36조의10·제36조의11</th><td>CISO가 위원장입니다. 정보보호, 개인정보, 전산 운영·개발, 준법·법무, 재무, 인사 부서장 또는 해당 부서가 없으면 업무 담당자 등이 참여합니다. 매년 1회 이상 정기회의를 열고 구성원 과반수 출석과 출석자 과반수 찬성으로 의결합니다. 심의 결과는 최고경영자에게, 중대한 영향을 미친다고 판단한 사안은 이사회에도 보고합니다.</td></tr>
+        <tr><th scope="row">관리·대응 매뉴얼<br>법 제48조의9<br>영 제60조의15</th><td>표준안에 맞춰 조직·연락망과 정보 공유, 이용자 피해구제, 예방 점검·대응, 정기 점검과 갱신 방안을 정합니다. 작성하거나 변경할 때 과기정통부장관과 KISA 양쪽에 제출합니다. 작성·운영 실태 점검과 보완 명령에 대응할 기록을 보관합니다.</td></tr>
+      </tbody>
+    </table>
   </div>
-  <p class="src">출처: <a href="https://www.ikbn.news/news/article.html?no=215366">과기정통부 보도자료 전재(한국방송뉴스, 2026. 9. 30.)</a>, <a href="https://zdnet.co.kr/view/?no=20260930173158">지디넷코리아(2026. 9. 30.)</a>, <a href="https://www.e-focus.co.kr/news/articleView.html?idxno=3002962">이포커스(2026. 10. 1.)</a>, <a href="https://www.newsis.com/view/NISX20260709_0003703237">뉴시스(2026. 7. 10.)</a>, <a href="https://zdnet.co.kr/view/?no=20260713172807">지디넷코리아(2026. 7. 13.)</a></p>
+  <h3>ISMS와 정보보호수준 평가</h3>
+  <p>법 제47조에 따라 사후관리는 현장·서면 심사를 병행하며, 관계 법령의 중대한 위반은 시행령 요건에 따라 인증 취소 사유가 될 수 있습니다. 제47조의7제2항과 영 제55조의7제3항의 강화된 인증 기준·절차는 먼저 ISMS 의무 여부를 확인한 뒤 다음 유형을 검토합니다.</p>
+  <ul>
+    <li>전년도 매출 1조 원 이상인 주요정보통신서비스 제공자 또는 집적정보통신시설 사업자</li>
+    <li>전년도 매출 3조 원 이상인 정보통신서비스 제공자</li>
+    <li>최근 3년 안에 침해사고가 발생해 법 제48조의4제6항에 따른 민관합동조사단 조사를 받았거나 제48조의8제1항의 과징금을 부과받은 정보통신서비스 제공자</li>
+  </ul>
+  <p>법인은 전 사업연도 매출을 확인합니다. 법 부칙 제2조·제3조에 따라 인증 취소 사유는 시행 이후 발생한 중대한 위반부터, 인증 차등 적용은 시행 이후 인증을 받으려는 경우부터 살핍니다. 실제 심사 범위는 신청 당시 적용되는 고시를 대조하세요.</p>
+  <p><b>2027년 4월 1일 시행 예정</b>인 법 제45조의5는 지정 기준에 드는 사업자를 매년 평가하고 결과를 공개할 수 있도록 합니다. 초판에 있던 공시 의무자 기준과 2월 말 공개 일정은 입법예고 내용입니다. 이번에 확인한 현행 조문만으로 대상과 공개일을 확정하지 않습니다.</p>
 </section>
 
 <section id="sanctions" aria-labelledby="h-sanctions">
   <h2 id="h-sanctions">제재 및 경과조치</h2>
-  <p>제재의 중심이 정액 과태료에서 매출 연동형 과징금·이행강제금으로 옮겨갔다. 다만 반복 침해사고 과징금은 법 시행 이후 사고부터 적용되고, 개인정보 유출 사고에는 적용되지 않는다.</p>
+  <p>법 제48조의2·제48조의4에 따라 사고 의심 정황이 있고 침해사고조사심의위원회가 조사 필요성을 인정한 경우에도 조사가 가능합니다. 조사 통지, 자료 제출 명령, 기한, 제출 내역과 시정 결과를 보관하세요.</p>
   <div class="table-wrap">
     <table class="sanction">
-      <caption>위반행위별 제재</caption>
-      <thead><tr><th scope="col">위반행위</th><th scope="col">제재</th><th scope="col">근거</th></tr></thead>
+      <caption>위반별 주요 제재의 법정 상한</caption>
+      <thead><tr><th scope="col">요건</th><th scope="col">상한</th><th scope="col">근거</th></tr></thead>
       <tbody>
-        <tr><td>고의·중과실로 5년 내 2회 이상 침해사고</td><td>매출 3% 이내 과징금<span class="ref">미납 시 연 6% 가산금</span></td><td>제48조의8</td></tr>
-        <tr><td>광고성 정보 전송 규정 위반(제50조, 제50조의4·5·7·8)</td><td>매출 6% 이내 과징금</td><td>제50조의9</td></tr>
-        <tr><td>시정명령 불이행, 자료 미제출·허위 제출, 조사 방해</td><td>1일 평균매출 0.03% 이내 이행강제금<span class="ref">시행령 부과기준 0.02%</span></td><td>제48조의7</td></tr>
-        <tr><td>침해사고 신고 지연·미신고</td><td>5천만원 이하 과태료<span class="ref">종전 3천만원 이하</span></td><td>제76조</td></tr>
-        <tr><td>이용자 통지 불이행</td><td>1천만원 이하 과태료</td><td>제76조</td></tr>
-        <tr><td>침해사고 관리·대응 매뉴얼 미제출</td><td>2천만원 이하 과태료</td><td>제76조</td></tr>
-        <tr><td>정보보호 수준 평가 자료 미제출·허위 제출</td><td>3천만원 이하 과태료<span class="due">2027. 4. 1. 시행</span></td><td>제76조</td></tr>
+        <tr><th scope="row">정보통신서비스 제공자의 고의 또는 중과실로 5년 이내 2회 이상 침해사고가 발생한 경우</th><td>시행령상 매출액의 3%</td><td>법 제48조의8</td></tr>
+        <tr><th scope="row">시정명령 불이행, 자료 미제출·거짓 제출, 조사 방해·거부·기피 후 재명령 기한도 넘긴 경우</th><td>1일당 일평균 매출의 0.03%</td><td>법 제48조의7</td></tr>
+        <tr><th scope="row">법 제50조, 제50조의4·제50조의5·제50조의7·제50조의8의 광고성 정보 규정 위반</th><td>시행령상 매출액의 6%</td><td>법 제50조의9</td></tr>
+        <tr><th scope="row">침해사고 미신고 또는 지연 신고</th><td>과태료 5천만 원</td><td>법 제76조제1항</td></tr>
+        <tr><th scope="row">관리·대응 매뉴얼 미제출, 점검 관련 조치 명령 불이행</th><td>과태료 2천만 원</td><td>법 제76조제3항</td></tr>
+        <tr><th scope="row">해당 이용자에게 사고 사실 미통지</th><td>과태료 1천만 원</td><td>법 제76조제4항</td></tr>
+        <tr><th scope="row">정보보호수준 평가 자료 제출 요구 거부·거짓 자료 제출(2027년 4월 1일 시행 예정)</th><td>과태료 3천만 원</td><td>법 제76조제2항</td></tr>
       </tbody>
     </table>
   </div>
-
-  <h3>적용례·경과조치</h3>
-  <ul class="clauses">
-    <li><b>과징금 적용 시점<span class="ref">법 부칙 제7조</span></b><span>이 법 시행 이후 최초로 5년 내 2회 이상 침해사고가 발생한 경우부터 적용한다. 시행 전 사고가 횟수에 들어가는지는 부칙 원문으로 확인해야 한다.</span></li>
-    <li><b>개인정보 유출 사고 제외<span class="ref">제48조의8제4항</span></b><span>개인정보보호법 제64조의2제1항제9호(개인정보 유출)에 해당하면 망법 과징금을 적용하지 않고 개인정보위가 처분한다.</span></li>
-    <li><b>CISO 유예<span class="ref">시행령 부칙 제2조</span></b><span>부서장을 CISO로 신고해 둔 기업은 <time datetime="2027-03-31">2027. 3. 31.</time>까지 임원을 새로 지정·신고해야 한다.</span></li>
-    <li><b>정보보호 수준 평가<span class="ref">법 부칙 제1조</span></b><span>제45조의5와 관련 과태료는 <time datetime="2027-04-01">2027. 4. 1.</time>부터 시행한다.</span></li>
-    <li><b>ISMS 강화인증</b><span>세부 인증기준은 시행 후 6개월 안에 고시될 예정이다.</span></li>
-  </ul>
-  <p style="margin-top:1.25rem">개인정보가 유출된 사고는 개정 개인정보보호법(2026. 9. 11. 시행)으로 제재되며, 이 법은 반복·중대 위반의 과징금 상한을 전체 매출 10%로 높였다.</p>
-  <p class="src">출처: <a href="https://jipyong.com/kr/board/news_view.php?seq=15016">지평 법률정보(2026. 3. 16.)</a>, <a href="https://www.e-focus.co.kr/news/articleView.html?idxno=3002962">이포커스(2026. 10. 1.)</a>, <a href="https://zdnet.co.kr/view/?no=20260930173158">지디넷코리아(2026. 9. 30.)</a>, <a href="https://biz.sbs.co.kr/amp/article/20000292447">SBS Biz(2026. 2. 20.)</a></p>
+  <p><b>반복 침해사고</b>는 법률 제21500호 부칙 제7조제1항에 따라 시행 이후 처음으로 법정 반복 요건을 충족하는 경우부터 적용합니다. 시행 전 사고가 걸친 사례는 발생일과 귀책 판단을 정리해 소관 기관에 확인하세요. 영 제60조의11은 최근 사고 발생 사업연도를 기준으로 원칙적으로 직전 3개 사업연도의 연평균 매출액에서 무관한 매출을 제외합니다. 사업 기간이 짧으면 별도 환산합니다.</p>
+  <p><b>과징금 제외 범위</b>는 <a href="https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1034515055">개인정보 보호법 제64조의2제1항제9호</a>에 해당하는 경우의 망법 제48조의8 과징금입니다. 제9호에는 안전성 확보에 필요한 조치를 다한 경우를 제외하는 단서가 있습니다. 유출 사실만으로 제재 여부를 결정할 수 없습니다.</p>
+  <p><b>이행강제금</b>은 재명령 기한 경과일부터 계산하며, 매출이 없거나 산정이 어려우면 1일당 200만 원이 상한입니다. 영 제60조의10과 별표 5의2의 부과기준을 적용합니다. 재명령의 이행기간 종료일부터 90일이 지나도 미이행이면 매 90일 경과일을 기준으로 부과·징수할 수 있습니다. 상한과 실제 부과율을 구별하세요.</p>
+  <p><b>광고성 정보</b>는 법 제50조의3제1항이 정한 문자 전송 역무를 위탁할 때 전송자격인증을 받은 자인지 확인합니다. 제50조의4제4항에 따른 전송 중단, 서비스 거부·계약 해지, 보안 개선 등은 시행령의 유형과 기준에 따라 적용합니다. 제50조의9의 과징금은 원칙적으로 위반과 관련 없는 매출을 제외합니다. 법 제77조는 그 과징금을 부과한 동일 행위에 대한 과태료 중복 부과를 금지합니다.</p>
+  <p>부칙 제4조·제8조는 시행 이후 발생한 사고부터 이용자 통지와 피해구제 규정을 적용합니다. 이행강제금과 광고성 정보 과징금은 부칙 제6조·제7조의 각 위반 시점을, 시행 전 행위의 과태료는 부칙 제9조를 확인합니다.</p>
 </section>
 
 <section id="checklist" aria-labelledby="h-checklist">
   <h2 id="h-checklist">실무 대응 체크리스트</h2>
-  <p>가장 먼저 할 일은 자사가 어느 의무의 대상인지 판정하는 것이다. 기한이 정해진 항목은 부서장 CISO의 임원 교체(<time datetime="2027-03-31">2027. 3. 31.</time>)와 정보보호 수준 평가 대비(<time datetime="2027-04-01">2027. 4. 1.</time>)다.</p>
+  <p>각 절차의 접수 기록을 한 사건 번호로 연결하되 민감한 이용자 정보는 공개하지 마세요. 아래 담당 구분과 증빙은 실무 예시입니다. 체크 표시만으로 법령 준수 여부가 결정되지는 않습니다.</p>
   <ul class="checklist">
-    <li><label><input type="checkbox"><span><b>적용 대상 판정</b>CISO 신고 의무 여부, 중기업·중견기업 구분, ISMS 인증 의무 및 강화인증 대상(매출 1조·3조원, 최근 3년 조사·처분 이력) 해당 여부 확인</span></label></li>
-    <li><label><input type="checkbox"><span><b>CISO 임원 지정</b>부서장 CISO라면 유예기간 안에 임원 지정·신고. 업무분장에 인력 관리·예산 편성·이사회 보고 반영</span></label></li>
-    <li><label><input type="checkbox"><span><b>정보보호위원회 구성</b>CISO 위원장, IT개발·개인정보보호·인사·재무 부서장 참여로 규정 제정. CEO·이사회 보고 경로를 CPO의 이사회 보고와 겹치지 않게 조율</span></label></li>
-    <li><label><input type="checkbox"><span><b>신고·통지 절차 통합</b>24시간 이내 정부 신고, 망법 이용자 통지, 개인정보보호법 유출(가능성) 통지를 하나의 사고 대응 절차와 통지문 템플릿으로 정리</span></label></li>
-    <li><label><input type="checkbox"><span><b>이용자 통지 기준 반영</b>서비스 장애·중단 2시간 이상 등 시행령 최종 기준을 원문으로 확인해 장애 모니터링·판정 기준에 반영</span></label></li>
-    <li><label><input type="checkbox"><span><b>피해구제 결과 제출</b>신고 후 피해구제 조치 내용·결과를 기한 안에 제출할 담당자와 양식 마련(입법예고안 기준 14일)</span></label></li>
-    <li><label><input type="checkbox"><span><b>침해사고 관리·대응 매뉴얼</b>제출 대상 여부 확인 후 과기정통부 표준안에 맞춰 작성·제출</span></label></li>
-    <li><label><input type="checkbox"><span><b>조사 대응 지침</b>의심 정황 단계의 조사, 자료 제출·보전 요구에 응하는 내부 절차 마련(불응 시 이행강제금)</span></label></li>
-    <li><label><input type="checkbox"><span><b>외주·클라우드 점검</b>수탁사와 클라우드 위탁 시스템의 정기 보안 점검 계획을 CISO 업무에 편입</span></label></li>
-    <li><label><input type="checkbox"><span><b>B2B 계약 정비</b>고객사 계약의 사고 통지 조항을 법정 통지 기준·기한과 맞춤</span></label></li>
-    <li><label><input type="checkbox"><span><b>ISMS 심사 대비</b>서면·현장심사 병행과 취약점 점검 기술심사에 대비하고, 강화인증 고시 발표 확인</span></label></li>
-    <li><label><input type="checkbox"><span><b>문자 광고 위탁 점검</b>수탁 문자사업자의 전송자격인증 보유와 수신 동의 관리 실태 확인</span></label></li>
-    <li><label><input type="checkbox"><span><b>수준 평가 준비</b>정보보호 공시 의무자라면(입법예고안 기준) 의사결정·책임 체계, 서비스 복구 체계 자료 정비</span></label></li>
+    <li><label><input type="checkbox"><span><b>사고 대응팀 · 신고</b><span data-report-field="action">최초 인지와 추가 확인 시각을 나누고 각 신고 기한과 실제 전송 시각을 기록합니다.</span><br><span data-report-field="evidence">완료 확인 · 접수번호, 신고 내용과 시각을 사건 기록에 대조합니다. 다른 법으로 갈음했다면 근거와 이행 기록을 확인합니다.</span></span></label></li>
+    <li><label><input type="checkbox"><span><b>서비스 운영·고객 보호팀 · 통지</b><span>장애 시간과 이용자 정보 영향을 따로 판단하고 알림 대상과 추가 안내 일정을 정합니다.</span><br><span>완료 확인 · 장애 기록, 대상 산정표, 통지문, 전송 결과와 누락자 보완 기록을 대조합니다.</span></span></label></li>
+    <li><label><input type="checkbox"><span><b>고객 보호·법무팀 · 피해구제</b><span>신고일부터 제출 일정을 관리하고 조치 대상·범위·결과를 취합합니다.</span><br><span>완료 확인 · 신고일, 제출본과 접수증을 대조하고 기간을 연장했다면 승인 기록을 확인합니다.</span></span></label></li>
+    <li><label><input type="checkbox"><span><b>인사·법무팀 · 직급과 조직</b><span>사업자 구분, CISO 자격·겸직 요건, 위원회와 매뉴얼 의무를 각각 검토합니다.</span><br><span>완료 확인 · 판정표, 임명장과 신고 접수증, 위원회 명단·정족수·의사록과 경영진 보고를 확인합니다.</span></span></label></li>
+    <li><label><input type="checkbox"><span><b>CISO · 대응 매뉴얼과 위탁</b><span>매뉴얼을 갱신하고 외주·클라우드 점검 결과와 신규 서비스 보안성 검토 내용을 반영합니다.</span><br><span>완료 확인 · 양 기관 제출 내역, 훈련 결과와 지적 사항의 조치 완료 기록을 대조합니다.</span></span></label></li>
+    <li><label><input type="checkbox"><span><b>인증 담당 · 심사와 평가</b><span>매출, 인증 의무와 최근 3년간 사고·조사 이력을 정리하고 평가 시행 전 하위법령을 다시 확인합니다.</span><br><span>완료 확인 · 근거 결산서, 인증 범위, 심사 자료와 담당자별 개선 일지를 확인합니다.</span></span></label></li>
+    <li><label><input type="checkbox"><span><b>마케팅·계약 담당 · 광고 전송</b><span>대행사 인증, 수신 동의와 철회 처리, 위반 시 중지 절차를 점검합니다.</span><br><span>완료 확인 · 인증 유효 여부와 계약서, 표본 발송의 동의·철회 이력을 대조합니다.</span></span></label></li>
   </ul>
 </section>
 
 <section id="sources" aria-labelledby="h-sources">
   <h2 id="h-sources">참고자료</h2>
-  <p>조문 원문은 <a href="https://www.law.go.kr">국가법령정보센터</a>에서 「정보통신망 이용촉진 및 정보보호 등에 관한 법률」과 같은 법 시행령을 검색해 확인할 수 있다. 아래는 이 리포트 작성에 직접 확인한 자료다.</p>
+  <p>10월 1일 시행분은 제21500호·제36735호의 부칙과 10월 2일 시행 본문을 대조했습니다. 7월 입법예고안은 변경 경과를 확인할 때만 참고하세요.</p>
   <div class="table-wrap">
     <table class="refs">
-      <caption>참고자료 목록</caption>
+      <caption>2026년 12월 30일 대조한 공식 자료</caption>
+      <thead><tr><th scope="col">원문</th><th scope="col">제공</th><th scope="col">적용·발표일</th></tr></thead>
+      <tbody>
+        <tr><td><a data-report-field="source" href="https://www.law.go.kr/lsRvsDocListP.do?lsId=000030">정보통신망법 제21500호·제21988호 개정문과 부칙</a></td><td>국가법령정보센터</td><td>2026. 10. 1. · 10. 2.</td></tr>
+        <tr><td><a href="https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261002&amp;lsiSeq=290483">정보통신망법 시행령 본문과 부칙</a></td><td>국가법령정보센터</td><td>2026. 10. 2.</td></tr>
+        <tr><td><a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&amp;lspttninfSeq=202295">시행령 제36조의7 CISO 지정 기준</a></td><td>국가법령정보센터</td><td>2026. 10. 2.</td></tr>
+        <tr><td><a href="https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lspttninfSeq=202335">시행령 제60조의15 매뉴얼 작성과 점검</a></td><td>국가법령정보센터</td><td>2026. 10. 2.</td></tr>
+        <tr><td><a href="https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&amp;chrClsCd=010202&amp;efYd=20261002&amp;lsiSeq=290001">법 제76조 과태료</a></td><td>국가법령정보센터</td><td>2026. 10. 2.</td></tr>
+        <tr><td><a href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156783725">침해사고 예방·대응 강화 법령 시행 안내</a></td><td>과학기술정보통신부</td><td>2026. 9. 30.</td></tr>
+        <tr><td><a href="https://www.msit.go.kr/bbs/view.do?bbsSeqNo=84&amp;mId=109&amp;mPid=103&amp;nttSeqNo=3186387&amp;sCode=user">시행령 입법예고 당시 자료</a></td><td>과학기술정보통신부</td><td>2026. 7. 9.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <details>
+    <summary>2026년 10월 1일 초판의 보조 자료</summary>
+  <div class="table-wrap">
+    <table class="refs">
+      <caption>초판 작성 당시 참고자료</caption>
       <thead><tr><th scope="col">자료</th><th scope="col">발행</th><th scope="col">일자</th></tr></thead>
       <tbody>
         <tr><td><a href="https://www.e-focus.co.kr/news/articleView.html?idxno=3002962">과기정통부, 반복 침해사고 과징금 시행…KT 상한 5628억</a></td><td>이포커스</td><td>2026. 10. 1.</td></tr>
@@ -352,11 +342,12 @@ tbody th{font-weight:600}
       </tbody>
     </table>
   </div>
+  </details>
 </section>
 
 <footer class="foot">
-  <p>2026. 10. 1. 기준으로 정부 보도자료, 언론 보도, 법무법인 뉴스레터를 정리한 문서이며 법률 자문이 아닙니다.</p>
-  <p>시행령 세부 조문과 부칙은 국가법령정보센터 원문으로 확인하세요.</p>
+  <p>초판 발행 2026. 10. 1. · 원문 재확인 2026. 12. 30.</p>
+  <p>이 글은 담당자의 검토를 돕는 요약입니다. 개별 사건에는 발생일과 인지일에 적용되는 법령·부칙, 소관 기관 안내를 함께 확인하세요.</p>
 </footer>
 
 </main>

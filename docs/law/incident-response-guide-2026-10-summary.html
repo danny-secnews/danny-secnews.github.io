@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
 <title>정보통신분야 침해사고 대응 안내서(2026.10.) 요약 및 시사점</title>
-<meta name="description" content="과학기술정보통신부·KISA가 2026년 10월 개정한 정보통신분야 침해사고 대응 안내서의 핵심 내용과 실무 시사점을 정리했다.">
+<meta name="description" content="침해사고 신고와 이용자 통지, 개인정보 유출 가능성·실제 유출 통지 및 기관 신고의 적용 요건과 기한을 두 사례로 설명한다.">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="정보통신분야 침해사고 대응 안내서(2026.10.) 요약 및 시사점">
-<meta property="og:description" content="침해사고 24시간 신고와 개인정보 유출 72시간 신고·통지, 개정 법령 반영 현황과 실무 시사점 정리">
+<meta property="og:description" content="침해사고 신고와 이용자 통지, 개인정보 유출 가능성·실제 유출 통지 및 기관 신고의 적용 요건과 기한을 두 사례로 설명한다.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600&amp;family=Noto+Serif+KR:wght@600;700&amp;display=swap">
@@ -150,16 +150,16 @@
 
   <header class="masthead">
     <h1>정보통신분야 침해사고 대응 안내서(2026.10.)<br>요약 및 시사점</h1>
-    <p class="meta">대상 문서: 과학기술정보통신부·한국인터넷진흥원, <a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000127&amp;pageIndex=1&amp;nttId=72205&amp;menuNo=205021">「정보통신분야 침해사고 대응 안내서(개정본)」</a>(2026.10.)</p>
-    <p class="meta">작성일: <time datetime="2026-10-01">2026년 10월 1일</time></p>
+    <p class="meta">대상 문서 · 한국인터넷진흥원(KISA) <a data-report-field="source" href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000127&amp;menuNo=205021&amp;nttId=72205">정보통신분야 침해사고 대응 안내서(개정본)</a></p>
+    <p class="meta">최초 작성 <time datetime="2026-10-01">2026년 10월 1일</time> · 법령과 신고 창구 재확인 <time data-report-field="reviewed" datetime="2026-12-30">2026년 12월 30일</time></p>
   </header>
 
-  <p class="lead">과학기술정보통신부·한국인터넷진흥원(KISA)이 2026년 10월 개정한 이 안내서는 침해사고 신고(인지 후 24시간), 개인정보 유출 신고·통지(인지 후 72시간), 사고 유형별 초동 점검·조치 방법을 약 60쪽에 정리한 실무 지침이다.</p>
-
-  <p>안내서가 가장 힘주어 다루는 지점은 신고 기한의 기산점이다. ‘알게 된 때’를 정보보호 담당자 수준의 인지 시점으로 보고, 사고인지시점과 그 증빙을 신고 접수의 필수 요건으로 둔다. 미신고뿐 아니라 지연 신고도 5천만원 이하 과태료 대상이므로, 결재나 원인 확정을 기다리지 않는 1차 신고 체계와 인지·증거 보존 기록 관리가 대응 체계의 출발점이 된다.</p>
+  <p class="lead">침해사고로 서비스가 2시간 멈췄다면 개인정보 유출이 없어도 이용자에게 지체 없이 알려야 한다. 반대로 서비스가 정상이어도 고객정보에 무단 접근한 흔적이 있다면 유출 가능성 통지 요건부터 확인해야 한다.</p>
+  <p data-report-field="target">이 글은 국내에서 웹서비스를 운영하는 정보통신서비스 제공자와 고객 개인정보를 처리하는 조직의 보안·개인정보·고객지원 담당자를 위한 안내다. 전기통신사업자와 전기통신역무를 이용해 영리 목적으로 정보를 제공하거나 중개하는 사업자는 정보통신망법 적용 여부를 확인한다. 금융·공공 부문은 별도 보고 규정도 확인한다.</p>
+  <p data-report-field="action"><strong>사고를 발견하면</strong> 침해사고 발생을 안 때, 이용자 통지 대상임을 확인한 때, 개인정보 유출 가능성 또는 실제 유출 등을 안 때를 구분해 기록한다. 각 시각을 근거로 기관 신고와 당사자 통지를 나눠 진행한다.</p>
 
   <figure class="clock">
-    <figcaption>인지 시점 기준 신고·통지 기한</figcaption>
+    <figcaption>각 의무의 기산점부터 계산한 원칙적 기한</figcaption>
     <div class="axis" aria-hidden="true">
       <span style="left: 0">인지</span>
       <span style="left: 33.333%">24시간</span>
@@ -167,111 +167,105 @@
       <span style="left: 100%">72시간</span>
     </div>
     <div class="lane">
-      <div class="lane-head"><span class="lane-name">침해사고 신고</span><span class="lane-law">정보통신망법</span></div>
+      <div class="lane-head"><span class="lane-name">침해사고 기관 신고</span><span class="lane-law">정보통신망법</span></div>
       <div class="track" aria-hidden="true"><div class="bar" style="--len: 33.333%; --dur: 0.7s"></div></div>
-      <p class="lane-note">24시간 이내 과기정통부·KISA에 신고한다. 추가로 확인된 사실은 확인 후 24시간 이내 보완 신고한다.</p>
+      <p class="lane-note">발생 사실을 안 때부터 24시간 이내에 신고한다. 이용자 통지 대상이면 사고를 확인한 뒤 <strong>지체 없이</strong> 알린다. 신고 기한까지 기다리지 않는다.</p>
     </div>
     <div class="lane">
-      <div class="lane-head"><span class="lane-name">개인정보 유출 등 신고·통지</span><span class="lane-law">개인정보 보호법</span></div>
+      <div class="lane-head"><span class="lane-name">개인정보 유출 등 통지·신고</span><span class="lane-law">개인정보 보호법</span></div>
       <div class="track" aria-hidden="true"><div class="bar soft" style="--len: 100%; --dur: 2.1s"></div></div>
-      <p class="lane-note">72시간 이내 정보주체에게 통지하고, 신고 요건에 해당하면 개인정보위·KISA에 신고한다.</p>
+      <p class="lane-note">각 요건을 충족하면 지체 없이, 원칙적으로 72시간 이내에 이행한다. 법에서 정한 유출 가능성을 알았다면 실제 유출 확정 전에도 통지 의무가 생긴다.</p>
     </div>
   </figure>
 
   <section id="summary">
-    <h2>요약</h2>
-    <p>안내서는 신고·통지 의무(제2장)와 사고 대응·점검 방법(제3장) 두 축으로 구성된다. 제2장의 침해사고 신고 조항은 2026년 3월 국회를 통과한 개정 정보통신망법의 이용자 통지 의무(제48조의3제4항)와 미신고·지연 신고 과태료 상향(3천만원→5천만원)을 반영했다(<a href="https://shinkim.com/kor/media/newsletter/3178">법무법인 세종</a>, <a href="https://byline.network/2026/03/23-576/">바이라인네트워크</a>). 제1장은 초연결 환경(2023년 가구 인터넷 접속률 99.9%)과 공격 고도화를 배경으로 든다.</p>
-
-    <h3>신고·통지 의무(제2장)</h3>
-    <div class="table-wrap">
-      <table class="compare">
+    <h2>누구에게 언제 알려야 하나</h2>
+    <p>안내서 제2장은 침해사고와 개인정보 유출 신고를, 제3장은 개인·기업과 시스템별 대응을 다룬다. 이 글에서는 신고를 기관에 사고를 접수하는 일로, 통지를 영향을 받은 사람에게 알리는 일로 구분한다.</p>
+    <p class="note"><strong>10월 초판에서 바로잡은 점</strong> · 2026년 9월 11일 시행된 개인정보 보호법 제34조는 유출 가능성 통지를 제2항에, 기관 신고를 제4항에 둔다. 10월 1일 시행된 정보통신망법 시행령 제58조의9에는 이용자 통지 기준도 있다. 초판 표에 빠졌던 두 통지 절차를 아래에 반영했다.</p>
+    <p><strong>개정 전후에 걸친 사고</strong> · 개인정보 유출 등 통지·신고 개정 규정은 2026년 9월 11일 이후 실제 유출 등 또는 법에서 정한 가능성을 <strong>알게 된 경우</strong>부터 각각 적용한다. 피해 최소화 조치 개정 규정은 그날 이후 유출 등이 <strong>발생한 경우</strong>부터 적용한다. 정보통신망법의 이용자 통지·피해구제 규정은 2026년 10월 1일 이후 발생한 침해사고부터 적용한다.</p>
+    <p class="note">적용 근거 · <a href="https://www.law.go.kr/lsRvsDocListP.do?lsId=011357">개인정보 보호법 제21445호 부칙 제2조</a>, <a href="https://www.law.go.kr/lsRvsDocListP.do?lsId=000030">정보통신망법 제21500호 부칙 제4조·제8조</a></p>
+    <h3>정보통신서비스 제공자</h3>
+    <div class="table-wrap stack">
+      <table>
         <thead>
-          <tr><th scope="col">구분</th><th scope="col">침해사고 신고</th><th scope="col">개인정보 유출 등 신고</th><th scope="col">정보주체 통지</th></tr>
+          <tr><th scope="col">절차</th><th scope="col">대상과 기산점</th><th scope="col">기한과 창구</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="row">근거</th><td>정보통신망법 제48조의3, 시행령 제58조의8</td><td>개인정보 보호법 제34조제3항</td><td>개인정보 보호법 제34조제1항</td></tr>
-          <tr><th scope="row">의무자</th><td>정보통신서비스 제공자(국내 영향 시 해외 법인 포함)</td><td>개인정보처리자</td><td>개인정보처리자</td></tr>
-          <tr><th scope="row">요건</th><td>침해사고 발생(해킹·악성코드·DDoS 등, 보호·인증 우회 프로그램·장치 설치 포함)</td><td>1천명 이상, 민감·고유식별정보, 외부 불법 접근에 의한 유출 중 하나</td><td>1명 이상</td></tr>
-          <tr><th scope="row">기한</th><td>인지 후 24시간, 추가 확인 사실은 확인 후 24시간</td><td>인지 후 72시간</td><td>인지 후 72시간</td></tr>
-          <tr><th scope="row">접수처</th><td>과기정통부·KISA(보호나라 온라인, certgen@krcert.or.kr, ☎118, 서면)</td><td>개인정보위·KISA(개인정보 포털 privacy.go.kr)</td><td>서면 등 개별 통지(연락처 불명 시 홈페이지 30일 이상 게시)</td></tr>
-          <tr><th scope="row">위반 시</th><td>5천만원 이하 과태료(미신고·지연 신고)</td><td>3천만원 이하 과태료</td><td>3천만원 이하 과태료</td></tr>
+          <tr><th scope="row">침해사고 신고</th><td data-label="대상과 기산점">침해사고 발생 사실을 안 때. 피해 인원이나 장애 지속시간에 따른 최소 기준은 없다.</td><td data-label="기한과 창구">24시간 이내에 과학기술정보통신부장관 또는 KISA에 신고한다. <a href="https://www.boho.or.kr/kr/report/list.do?menuNo=205034">보호나라 침해사고 신고</a>를 이용할 수 있다.</td></tr>
+          <tr><th scope="row">이용자 통지</th><td data-label="대상과 기산점">침해사고로 ① 서비스 장애·기능 중단이 2시간 이상 지속됐거나 ② 이용자 정보의 분실·도난·유출·변조·훼손·유용 또는 그 가능성이 있거나 ③ 이에 준하는 중대한 정보보호 영향이 우려되는 경우</td><td data-label="기한과 창구">해당 사고를 확인하면 지체 없이 영향을 받는 이용자에게 문자·이메일·전화 등으로 알린다. ②나 ③에 해당하면 2시간을 기다리지 않는다.</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="note">※ 개인정보 항목은 안내서 기준이다. 2026년 9월 시행된 개정 개인정보 보호법의 변경 사항은 <a href="#implication-4">시사점 4</a> 참조.</p>
+    <p>기관에는 발생 일시·원인·피해, 대응 상황, 담당 부서와 연락처를 신고한다. 최초 신고 뒤 새로 확인한 사실은 <strong>그때부터 24시간 이내</strong>에 추가 신고한다. 이용자에게는 사고 경위와 대응 상황, 피해를 줄이는 방법, 피해구제 조치와 문의처를 알린다. 경위 일부가 불명확하면 확인된 내용과 나머지 항목부터 통지하고 새 사실은 <strong>확인 즉시</strong> 알린다.</p>
+    <p class="note">근거 · <a href="https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1025111303">정보통신망법 제48조의3</a>, <a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lspttninfSeq=189991">시행령 제58조의8·제58조의9</a>. 서면·이메일·전화로도 신고할 수 있다. <a href="https://www.boho.or.kr/kr/subPage.do?menuNo=205033">KISA 신고 안내</a>는 상담과 접수를 구분한다. 118에 문의했다면 실제 신고가 접수됐는지 확인한다.</p>
 
-    <p>침해사고는 확인된 사항(발생 일시·원인·피해, 대응 현황, 담당 부서·연락처)부터 신고하고, 추가 사실은 24시간 이내 보완 신고, 잘못된 내용은 정정 신고한다. ‘알게 된 때’는 정보보호 담당자·담당부서장·CISO·대표자 등이 인지한 때다. 조직은 확인·신고·초동대응 절차를 담은 대응체계를 갖추고 그 과정을 기록해야 한다.</p>
-    <p>보호나라 온라인 신고서는 유형(랜섬웨어·디도스·그 밖의 해킹)별로 나뉜다. 사고인지시점과 그 증빙(내부 보고자료, 시스템 로그, 메일 열람 기록)은 필수이며 빠지면 접수되지 않는다. 랜섬웨어는 백업 상태와 암호화 확장자, 디도스는 공격 규모(Mbps·pps)와 협박 여부를 따로 묻고, 기술지원에 동의하면 KISA의 원인분석 보고서와 후속조치 지원을 받는다.</p>
-    <p>개인정보 유출 신고 때는 원인 분석용 자료 보존을 요구한다. PC는 네트워크 분리 후 전원 차단·디스크 분리 보관, 서버는 dd 디스크 백업, 가상서버는 스냅샷, 보안장비는 로그 별도 백업, 악성코드는 암호 압축 격리가 기준이다. 수사가 필요하면 경찰청 사이버범죄 신고시스템(ECRM, ☎182)을 이용한다.</p>
-
-    <h3>사고 대응·점검(제3장)과 부록</h3>
-    <p>침해사고를 악성코드, 서비스 방해, 비인가 서비스 이용, 비인가 네트워크 정보 접근, 비인가 시스템·파일 접근 및 정보유출의 5개 유형으로 나눈다. 대응은 사고 전 준비 → 탐지 → 초기 대응 → 대응 전략 체계화 → 사고 조사 → 보고서 작성 → 해결의 7단계다.</p>
-    <p>기업 점검은 ‘KISA 분석 의뢰 전 악성파일·프로세스를 지우지 말고, 불가피하면 경로·MAC time을 확보하고 파일을 백업하라’는 원칙에서 출발한다. 사고 유형별(웹변조, 악성코드 경유지·유포지, 봇넷 C&amp;C, 해킹 경유지, DDoS) 점검과 공통 점검(계정, 로그, 웹셸, 백도어, 루트킷)을 정리했다.</p>
-    <p>시스템별 조치는 웹서버(전용 호스트, DMZ, 관리 접근 IP 제한, 로그 6개월 이상 별도 보관), 네트워크 장비(원격 접속·SNMP 제한), DB(MySQL·MS-SQL 기본 계정·포트·권한), 웹 애플리케이션(SQL 인젝션, XSS, 파일 업로드·다운로드 등 17개 취약점)으로 나뉜다. KISA 해킹진단도구·내 서버 돌보미·사이버대피소 활용을 안내하고, 개인용으로는 이상 징후 3가지와 정품·패치·백신·백업 등 기본 수칙을 담았다. 부록은 민관합동조사단, C-TAS, ISMS-P 등 침해 관련 용어 약 60개를 정리했다.</p>
+    <h3>개인정보처리자</h3>
+    <p>개인정보의 ‘유출 등’은 분실·도난·유출 외에 위조·변조·훼손도 포함한다. 아래 세 절차에는 각각 다른 요건이 있다.</p>
+    <p class="note"><strong>가명정보 예외</strong> · <a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1034516307">개인정보 보호법 제28조의7</a>에 따라 제28조의2 또는 제28조의3에 근거해 처리한 가명정보에는 아래 두 가지 정보주체 통지 의무가 적용되지 않는다. 제34조제4항의 기관 신고는 별도로 판단한다.</p>
+    <div class="table-wrap stack">
+      <table>
+        <thead>
+          <tr><th scope="col">절차</th><th scope="col">대상과 기산점</th><th scope="col">기한과 창구</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">가능성 통지</th><td data-label="대상과 기산점">① 개인정보처리시스템이나 개인정보취급자의 처리 기기에 불법 접근해 유출 등이 의심되지만 당사자 특정이 어려우면 그 접근을 안 때. ② 일부 유출 등이 확인돼 다른 사람의 정보도 영향받았을 수 있다고 인정되면 그 사실을 안 때.</td><td data-label="기한과 창구">지체 없이, 원칙적으로 72시간 이내에 유출 등의 가능성이 있는 모든 정보주체에게 서면 등으로 알린다.</td></tr>
+          <tr><th scope="row">실제 유출 등 통지</th><td data-label="대상과 기산점">유출 등이 발생했음을 안 때. 한 사람만 해당해도 통지 대상이다.</td><td data-label="기한과 창구">지체 없이, 원칙적으로 72시간 이내에 해당 정보주체에게 서면 등으로 알린다.</td></tr>
+          <tr><th scope="row">기관 신고</th><td data-label="대상과 기산점">유출 등이 발생했음을 안 때. ① 정보주체 1천 명 이상 ② 민감정보 또는 고유식별정보 포함 ③ 개인정보처리시스템이나 개인정보취급자의 처리 기기에 대한 외부 불법 접근으로 발생한 경우 중 하나라도 해당할 때</td><td data-label="기한과 창구">지체 없이, 원칙적으로 72시간 이내에 개인정보보호위원회 또는 KISA에 신고한다. <a href="https://pipc.go.kr/np/default/page.do?mCode=D030040000">개인정보위 유출신고 안내</a>에서 ‘유출신고페이지 이동’을 선택한다.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>가능성을 통지할 때</strong> 의심되는 항목과 시점·경위, 피해 예방 방법, 대응·구제 절차, 연락처와 후속 통지 계획을 알린다. 기한 안에 실제 유출 등이 확인되면 실제 유출 등 통지로 대신한다. 가능성을 먼저 알렸다가 뒤에 유출 등이 확인되면 해당 정보주체에게 실제 유출 등을 알린다. 유출 등이 없었다고 확인되면 그 사실도 즉시 알린다.</p>
+    <p><strong>실제 유출 등을 통지할 때</strong> 유출 항목·시점·경위, 피해 최소화 방법, 대응·구제 절차와 문의처, 손해배상 청구와 분쟁조정 등 권리 행사 방법을 포함한다. 항목이나 경위가 불분명해도 확인한 내용과 법정 필수 사항을 먼저 알리고 추가 확인 즉시 보완한다. 기관에도 신고 대상이면 확인된 내용부터 신고하고 새 사실을 확인하는 즉시 추가 신고한다.</p>
+    <p class="note">근거 · <a href="https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1029334927">개인정보 보호법 제34조</a>, 시행령 <a href="https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1014944783">제39조</a>, <a href="https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lspttninfSeq=201817">제39조의2</a>, <a href="https://www.law.go.kr/법령/개인정보보호법시행령/제39조의3">제39조의3</a>, <a href="https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1033216007">제40조</a></p>
   </section>
 
   <section id="implications">
-    <h2>시사점</h2>
-    <p>실무 과제는 ‘언제 알았는지’를 입증할 수 있는 신고 체계, 복구보다 보존을 앞세우는 대응 순서, 안내서가 아직 담지 못한 개정 법령의 반영 세 가지로 모인다.</p>
+    <h2>실무에서 기한을 계산하는 방법</h2>
+    <p>다음은 같은 사업자가 서비스 제공자와 개인정보처리자를 겸하는 가상 사례다. 모든 시각은 한국 시각이며, 신고·통지 예외가 없는 경우를 가정한다.</p>
+    <h3>사례 1 · 서비스 중단이 2시간 지속된 경우</h3>
+    <p>월요일 오전 8시에 디도스 공격으로 서비스가 멈췄고 당직자가 그때 침해사고 발생을 알았다. 기관 신고 기한은 <strong>화요일 오전 8시</strong>다. 월요일 오전 10시에 장애가 2시간째 계속된 사실을 확인했다면 이용자 통지는 그 시점에 지체 없이 진행한다. 서비스 중단만으로 개인정보 유출 등 신고 대상이 되지는 않는다.</p>
+    <h3>사례 2 · 고객정보에 무단 접근한 계정을 발견한 경우</h3>
     <ol class="implications">
-      <li id="implication-1"><strong>24시간 시계는 담당자 인지 시점부터 돈다.</strong> 결재나 원인 확정을 기다리다 기한을 넘기는 구조라면 절차부터 바꿔야 한다. 정보보호 부서에 1차 신고 권한을 미리 위임하고, ‘확인된 사항 우선 신고 → 24시간 내 보완 신고 → 정정 신고’ 흐름을 대응 절차서에 명시한다.</li>
-      <li id="implication-2"><strong>인지 시점은 기록으로 입증해야 한다.</strong> 신고서가 메일 열람 기록까지 증빙으로 예시하므로, 경보를 열람하고도 판단 기록이 없으면 그때가 기산점으로 해석될 수 있다. 경보 수신·의심·확정·내부 보고 시점을 티켓이나 메일로 남기고, 로그 시각을 믿을 수 있게 시간 동기화를 점검한다.</li>
-      <li id="implication-3"><strong>‘설치’만으로도 침해사고가 될 수 있다.</strong> 정의에 보호·인증 우회 프로그램·장치의 설치가 포함되어, 웹셸·백도어를 발견하면 유출·장애가 확인되지 않았어도 신고 여부를 판단해야 한다. ‘발견 즉시 삭제하고 종결’하던 관행은 미신고 리스크가 된다.</li>
-      <li id="implication-4"><strong>개인정보 파트는 개정 법보다 한발 늦다.</strong> 2026년 9월 11일부터 대부분 시행된 개정 개인정보 보호법은 유출 ‘가능성’을 안 때에도 지체 없이 통지하게 하고, 통지·신고 대상을 위조·변조·훼손까지 넓혔다(<a href="https://byline.network/2026/03/23-576/">바이라인네트워크</a>). 안내서 제2장 2절은 개정 전 문구(분실·도난·유출을 알게 되었을 때)로 서술되어 있으므로, 조직의 대응 절차는 개정 법과 시행령 기준으로 맞춘다.</li>
-      <li id="implication-5"><strong>해킹에 의한 개인정보 유출은 사실상 이중 신고다.</strong> 외부 불법 접근에 의한 유출은 규모와 무관하게 신고 대상이고, 통지는 1명부터다. 같은 사고에 24시간(KISA)과 72시간(개인정보위·정보주체) 시계가 함께 돌고 접수 채널도 다르므로, 각각 이행을 기본값으로 두고 하나의 타임라인으로 관리한다.</li>
-      <li id="implication-6"><strong>복구보다 보존이 먼저다.</strong> KISA는 악성파일·프로세스를 지우지 않은 상태의 분석 의뢰를 요구한다. 재설치나 웹셸만 지우는 대응은 원인 규명을 막아 재발 방지와 조사 대응 모두에 불리하므로, 절차를 ‘격리 → 보존 → 분석 → 복구’ 순서로 고정한다. 개정 정보통신망법이 의심 정황만으로 정부 조사를 허용한 만큼 보존 자료의 무게는 더 커졌다.</li>
-      <li id="implication-7"><strong>안내서에 없는 개정 정보통신망법 의무는 시행령으로 확인한다.</strong> 개정 법은 이용자 통지, 침해사고 관리·대응 매뉴얼 작성·제출, 반복 사고 과징금(매출액 3% 이하), 이행강제금 등을 담았지만 안내서는 이용자 통지 조문만 인용한다(<a href="https://shinkim.com/kor/media/newsletter/3178">법무법인 세종</a>). 적용 대상·시기·방법이 시행령에 위임되어 있으므로 해당 여부를 확인해 통지 기준과 문안을 준비한다.</li>
+      <li id="implication-1"><strong>월요일 오전 9시 · 침해사고 확인</strong>외부인이 관리자 계정으로 클라우드에 침입한 사실을 알았다. 정보통신망법상 기관 신고 기한은 화요일 오전 9시다. 이 사례에서는 월요일 오전 10시에 신고를 마쳤다고 가정한다. 보안팀은 계정 접근을 제한하고 원본 로그를 보존한다.</li>
+      <li id="implication-2"><strong>월요일 오전 11시 · 고객정보 영향 확인</strong>개인정보처리시스템에도 불법 접근이 있었고 유출이 의심되나 당사자를 특정하기 어렵다는 사실을 처음 알았다. 침해사고를 접수한 기관에 화요일 오전 11시까지 이 접근 사실을 추가로 신고한다. 이용자 정보 유출 가능성이 있는 침해사고라면 해당 이용자에게 지체 없이 알린다. 개인정보 보호법상 가능성 통지는 목요일 오전 11시가 원칙적 한도다.</li>
+      <li id="implication-3"><strong>화요일 오후 2시 · 고객 20명의 유출 확인</strong>외부 불법 접근으로 20명의 이메일 주소가 유출된 사실을 확인했다. 1천 명 미만이어도 신고 요건에 해당한다. 실제 유출 신고와 해당 고객 통지는 지체 없이 진행한다. 이 시각부터 72시간은 금요일 오후 2시다. 이미 진행 중인 통지나 앞선 기한을 일괄 연장하지 않는다.</li>
+      <li id="implication-4"><strong>남은 대상과 추가 신고 확인</strong>다른 고객에게도 유출 가능성이 남아 있다면 처음의 가능성 통지 기한을 관리한다. 화요일에 확인한 20명의 유출 사실은 수요일 오후 2시까지 침해사고를 접수한 기관에 추가로 신고한다. 이용자에게도 앞서 미확인으로 남긴 내용을 확인 즉시 알린다.</li>
     </ol>
-
-    <h3 id="by-role">역할별 시사점</h3>
-    <p>솔루션을 공급·운영하는 기업이라면 자사의 신고 의무와 고객사 사고 지원 방식을 함께 점검해야 한다.</p>
+    <h3 id="by-role">담당자별 조치와 완료 기준</h3>
+    <p>다음은 SecNews의 운영 권고다. 사고별로 시각과 판단 근거를 연결해 두면 야간 당직자가 바뀌어도 남은 기한을 확인할 수 있다.</p>
     <div class="table-wrap stack roles">
       <table>
         <thead>
-          <tr><th scope="col">역할</th><th scope="col">시사점</th><th scope="col">할 일</th></tr>
+          <tr><th scope="col">담당</th><th scope="col">할 일</th><th scope="col">완료 기준과 증빙</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="row">정보보호·개인정보 담당</th><td data-label="시사점">영리 목적 웹서비스(클라우드·SaaS 포함)를 운영하면 침해사고 신고 의무 대상이 될 수 있다.</td><td data-label="할 일">해당 여부 확인, 대응 절차서에 24·72시간 흐름, 신고 권한 위임, 개정 개인정보 보호법(가능성 통지 등) 반영</td></tr>
-          <tr><th scope="row">유지보수·기술지원</th><td data-label="시사점">고객사 현장에서 악성파일 삭제나 재설치부터 하면 고객의 신고·원인 분석이 막힌다.</td><td data-label="할 일">엔지니어용 ‘보존 우선’ 수칙(격리, 경로·MAC time 기록, 악성파일 암호 압축 보관, 로그 백업) 마련</td></tr>
-          <tr><th scope="row">사업 제안·수행</th><td data-label="시사점">제안요청서(RFP)의 보안사고 대응·보고 요구에 답할 근거가 된다.</td><td data-label="할 일">‘인지 즉시 발주기관 보고 → 증거 보존 → 원인분석 지원’ 흐름 제시, 공공기관 사업은 기관 보안지침·별도 보고 체계와 정합성 확인</td></tr>
-          <tr><th scope="row">제품 개발</th><td data-label="시사점">파일 업로드 웹셸, 관리자 페이지 노출, 디렉터리 리스팅, 오류·헤더 정보 노출은 웹 기반 제품의 점검 항목과 직결된다.</td><td data-label="할 일">제품 보안 점검표에 반영하되 최신 기준(행정안전부 소프트웨어 개발보안 가이드, OWASP 등)으로 보완</td></tr>
+          <tr><th scope="row">관제·보안</th><td data-label="할 일">경보 수신, 최초 열람, 사고를 안 시각과 근거를 기록하고 신고 담당자에게 인계한다.</td><td data-label="완료 기준과 증빙">경보 원본과 사건 기록의 시각·시간대가 맞고 인계자가 지정돼 있다. 신고했다면 접수 시각과 접수 내역을 연결한다.</td></tr>
+          <tr><th scope="row">운영·기술지원</th><td data-label="할 일">영향받은 계정과 세션을 제한하고 접근 기록과 복구 전 상태를 별도로 보존한다.</td><td data-label="완료 기준과 증빙">제한한 권한으로 접근할 수 없고 정상 서비스가 복구됐음을 점검한다. 변경 이력과 제한된 저장소의 증거 목록을 남긴다.</td></tr>
+          <tr><th scope="row">개인정보·법무</th><td data-label="할 일">영향 범위와 정보 유형을 확인하고, 각 신고·통지의 적용 근거와 예외 여부를 판단한다.</td><td data-label="완료 기준과 증빙">각 절차의 대상·기산점·기한에 접수 내역이나 제외 근거가 대응한다. 미확정 항목에는 담당자와 재확인 시각이 있다.</td></tr>
+          <tr><th scope="row">고객지원</th><td data-label="할 일">이용자와 정보주체의 범위를 대조하고 각 통지에 필요한 내용과 피해구제 연락처를 확인한다.</td><td data-label="완료 기준과 증빙">통지 문안, 대상별 발송 결과, 실패 건 재처리 내역과 추가 통지 기록이 일치한다.</td></tr>
         </tbody>
       </table>
     </div>
+    <p><strong>신고 후 법정 제출 기한</strong> · 정보통신서비스 제공자는 <a href="https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lspttninfSeq=202337">정보통신망법 시행령 제60조의16</a>에 따라 침해사고를 신고한 날부터 14일 이내에 이용자 피해구제 조치의 내용·대상·범위·결과 등을 과학기술정보통신부장관에게 제출한다. 제공자가 신청하고 장관이 부득이한 사유를 인정하면 한 차례, 최대 14일 연장할 수 있다.</p>
+    <p data-report-field="evidence"><strong>종결 전 확인</strong> · 사건 기록에서 신고·통지별 판단 근거와 접수·발송 결과, 피해구제 자료 제출 내역, 후속 보완과 복구 점검 결과를 추적할 수 있어야 한다. 미처리 건이 있으면 종결을 보류한다. 원본 로그와 고객 명단은 접근이 제한된 곳에 보관한다.</p>
 
-    <h3 id="caveats">안내서 활용 시 유의점</h3>
-    <p>제2장 1절(침해사고 신고)은 개정 정보통신망법을 반영했지만, 2절(개인정보)은 개정 전 기준이고 제3장 기술 부분에는 오류와 오래된 권고가 섞여 있다. 교육 자료나 내부 지침에 인용할 때는 아래 사항을 정정·보완해 활용하기를 권한다.</p>
-    <div class="table-wrap stack caveats">
-      <table>
-        <thead>
-          <tr><th scope="col">위치</th><th scope="col">내용</th><th scope="col">권고</th></tr>
-        </thead>
-        <tbody>
-          <tr><th scope="row">p.16~18</th><td data-label="내용">개인정보 유출 통지·신고를 개정 전 기준(분실·도난·유출을 알게 된 때)으로 서술</td><td data-label="권고">2026.9.11 시행 개정 개인정보 보호법·시행령 기준 우선</td></tr>
-          <tr><th scope="row">p.4·23</th><td data-label="내용">침해사고 정의가 제2장은 우회 프로그램·장치 설치 포함, 제3장은 종전 문구</td><td data-label="권고">제2장 기준으로 인용</td></tr>
-          <tr><th scope="row">p.11·15</th><td data-label="내용">전화 신고 번호가 02-405-4911~4914, ~4916, 4911~6으로 제각각</td><td data-label="권고">대표번호 ☎118로 안내</td></tr>
-          <tr><th scope="row">p.28</th><td data-label="내용">공통 점검표 ‘웹셸’ 칸에 계정 점검 문구가 잘못 들어감</td><td data-label="권고">웹셸 탐지 기준 별도 보완</td></tr>
-          <tr><th scope="row">p.42</th><td data-label="내용">CSRF를 ‘스크립트 요청 참조’로 표기, 조치도 토큰·SameSite 등 통상 대책과 다름</td><td data-label="권고">현행 대책으로 대체</td></tr>
-          <tr><th scope="row">p.43</th><td data-label="내용">RFI 설명이 SQL 인젝션 설명을 그대로 옮겨 놓음</td><td data-label="권고">원문 정정 필요</td></tr>
-          <tr><th scope="row">p.41·43</th><td data-label="내용">magic_quotes_gpc On 권고(PHP 5.4에서 삭제된 기능), PHP 4·5 기준 설정, 특수문자 필터링 중심 SQL 인젝션 대책</td><td data-label="권고">파라미터화 쿼리 등 현행 기준 적용</td></tr>
-          <tr><th scope="row">p.28·35</th><td data-label="내용">IceSword·GMER·ipchains 등 구형 도구</td><td data-label="권고">현행 OS·도구로 대체</td></tr>
-          <tr><th scope="row">p.34</th><td data-label="내용">웹 로그 보관 ‘최소 6개월’</td><td data-label="권고">개인정보처리시스템 접속기록은 안전성 확보조치 기준(1년 이상, 요건 시 2년 이상) 우선</td></tr>
-          <tr><th scope="row">전반</th><td data-label="내용">그림 번호 중복(그림 2-7~2-9), 오탈자(lsot→lsof, .pho→.php, MOME→MOVE(추정), 웹셜→웹셸 등)</td><td data-label="권고">인용 시 정정</td></tr>
-        </tbody>
-      </table>
-    </div>
+    <h3 id="caveats">초판 표현과 예외를 다시 볼 때</h3>
+    <ul class="refs">
+      <li id="implication-5"><strong>신고를 한 번에 끝낼 수 있나?</strong> 정보통신망법 제48조의3제1항은 다른 법률에 따른 침해사고 통지·신고를 이미 했다면 신고로 인정하고, 제4항은 다른 법률에 따른 침해사고 통지를 이미 했다면 통지로 인정한다. 초판의 ‘사실상 이중 신고’라는 단정은 바로잡는다. 개인정보 유출 신고만으로 침해사고 신고가 자동 처리된다고 가정하지 말고, 적용 근거와 기존 접수 내용을 대조한다. 두 절차의 안내 창구는 다르다.</li>
+      <li id="implication-6"><strong>증거 확보가 끝날 때까지 차단을 미뤄도 되나?</strong> 피해 확산을 막으면서 증거를 보존한다. 초판의 일괄 전원 차단이나 복구 순서를 모든 환경에 적용하지 않는다. 계정 도용 시에는 의심되는 접근 권한부터 제한하고, 운영자와 분석 담당자가 로그 보존과 복구 방식을 정한다.</li>
+      <li id="implication-7"><strong>예외를 모든 절차에 함께 적용할 수 있나?</strong> 실제 개인정보 유출 등의 확산 방지에 긴급한 조치가 필요할 때 정보주체 통지는 사유 해소 후 즉시 할 수 있다. 기관 신고를 같은 사유로 미루지 않는다. 유출 경로를 확인하고 회수·삭제 등으로 권익 침해 가능성이 현저히 낮아진 경우의 신고 예외도 통지에는 그대로 적용되지 않는다. 천재지변 등으로 기한 준수가 어렵다면 절차별 규정을 확인하고 사유가 해소되는 즉시 이행한다.</li>
+      <li><strong>홈페이지에만 올려도 되나?</strong> 연락처를 알 수 없는 등 정당한 사유가 있을 때 해당 법령에 따라 30일 이상 홈페이지에 게시해 통지를 대신할 수 있다. 사유와 게시 기간, 게시한 문안을 보관한다.</li>
+    </ul>
   </section>
 
   <footer id="references">
-    <h2>참고</h2>
+    <h2>원문과 재확인 범위</h2>
     <ul class="refs">
-      <li>과학기술정보통신부·한국인터넷진흥원, <a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000127&amp;pageIndex=1&amp;nttId=72205&amp;menuNo=205021">「정보통신분야 침해사고 대응 안내서(개정본)」</a>, KISA 보호나라, 2026.10.1 게시</li>
-      <li>법무법인 세종, <a href="https://shinkim.com/kor/media/newsletter/3178">「개정 정보통신망법 시행 및 추가 개정안 관련 동향」</a>, 2026.3.19</li>
-      <li>바이라인네트워크, <a href="https://byline.network/2026/03/23-576/">「침해사고 책임 강화한 보안 규제, 쟁점은?」</a>, 2026.3.23</li>
-      <li>신고 채널: KISA 보호나라 <a href="https://www.boho.or.kr">boho.or.kr</a>, certgen@krcert.or.kr, ☎118 / 개인정보 포털 <a href="https://www.privacy.go.kr">privacy.go.kr</a> / 경찰청 사이버범죄 신고시스템 <a href="https://ecrm.police.go.kr">ecrm.police.go.kr</a>, ☎182</li>
+      <li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000127&amp;menuNo=205021&amp;nttId=72205">KISA 안내서 원문 게시물</a>의 등록일은 2025년 8월 29일이다. 제목의 2026년 10월은 첨부 개정판 기준이다. 이번 재검토에서는 게시물의 목차와 첨부파일명을 확인했다. PDF 다운로드 오류로 본문 쪽별 인용은 제외했다.</li>
+      <li>국가법령정보센터의 <a href="https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261002&amp;lsiSeq=290001">정보통신망법 제2조와 본문</a>, <a href="https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290811">10월 1일 시행령 개정본</a>과 위 조문 링크를 대조했다. 개인정보 보호법 시행령은 2026년 12월 29일 시행본 기준이다.</li>
+      <li>사례 2의 운영 조치는 <a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=72086">KISA의 클라우드 자격증명 도용 대응 권고</a>를 참고했다. 사례의 시각과 인원은 설명을 위한 가정이다.</li>
     </ul>
-    <p class="note">※ 개정 정보통신망법의 정확한 시행일과 시행령 세부 내용(이용자 통지 대상, 매뉴얼 제출 대상 등)은 작성 시점에 확인하지 못했다. 적용 시 관계 법령을 함께 확인하기 바란다.</p>
-    <p class="note">이 글은 공개 자료를 바탕으로 정리한 요약이며 법률 자문이 아니다.</p>
+    <p class="note">이 글은 공개 자료에 대한 실무 해설이다. 개별 사고는 발생일과 인지일을 구분해 해당 법령의 부칙과 업종별 규정을 확인한다.</p>
   </footer>
 
 </main>
