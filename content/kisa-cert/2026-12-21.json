@@ -1,0 +1,770 @@
+{
+  "schema_version": 1,
+  "id": "kisa-weekly-2026-12-21",
+  "week_start": "2026-12-21",
+  "published_date": "2026-12-30",
+  "generated_at": "2026-12-30T09:47:44+09:00",
+  "provenance": {
+    "type": "generated"
+  },
+  "preheader": "F5·ServiceNow·ONLYOFFICE에서 실제 악용이 확인된 취약점 3건을 먼저 확인하세요. 연휴 대비 계정과 백업 점검 방법도 정리했습니다.",
+  "overview": [
+    "**먼저 확인할 제품은 F5 BIG-IP, ServiceNow AI Platform, ONLYOFFICE Workspace입니다.** 세 제품에서 각각 취약점 한 건이 미국 사이버보안·인프라보안국(CISA)의 실제 악용 취약점 목록(KEV)에 올랐습니다. 이 제품을 사용한다면 패치 적용 확인과 이상 기록 검토를 함께 진행하세요.",
+    "**12월 21~27일 보호나라 공지는 총 6건**입니다. 업데이트 권고 5건에 포함된 취약점 19개 중 KEV 등재는 3개입니다. 나머지 공지 1건은 연말연시와 설 연휴 대비 안내로, 아래 대상별 조치에 반영했습니다.",
+    "여러 서비스가 공유하는 **Keycloak**과 **VMware**도 오늘 대상 자산을 확인하세요. 패치가 필요한 자산마다 담당자와 적용 예정일을 정하고, 실제 구동 버전을 확인한 뒤 완료로 기록합니다."
+  ],
+  "overview_note": "KEV 등재는 공개된 실제 악용 사례가 있다는 뜻입니다. 귀사 시스템의 침해 여부는 로그와 변경 이력으로 별도 확인해야 합니다.",
+  "items": [
+    {
+      "title": "F5 BIG-IP 관리 권한과 이중화 장비 점검",
+      "severity": "긴급",
+      "priority": {
+        "target": "F5 BIG-IP",
+        "details": [
+          "권한이 필요한 기능 호출에 대한 통제 미흡"
+        ],
+        "deadline": "즉시"
+      },
+      "vulnerabilities": [
+        {
+          "cve": {
+            "state": "value",
+            "id": "CVE-2026-41225"
+          },
+          "cvss": {
+            "state": "unknown"
+          },
+          "exploitation": {
+            "state": "confirmed",
+            "src": "kev"
+          },
+          "kev": {
+            "state": "listed",
+            "added": "2026-12-16",
+            "due": "2026-12-19",
+            "src": "kev"
+          }
+        }
+      ],
+      "notices": {
+        "kisa": {
+          "state": "value",
+          "no": 2701,
+          "posted": "2026-12-21",
+          "src": "kisa"
+        },
+        "vendor": {
+          "state": "unknown"
+        }
+      },
+      "situation": [
+        "**CVE-2026-41225**의 실제 악용이 확인됐습니다. BIG-IP 전 모듈이 공지 대상입니다. 운영 중인 장비와 장애 시 전환될 대기 장비를 함께 확인하세요."
+      ],
+      "remediation": [
+        "KISA 공지의 영향 범위에 해당하면 제품 계열에 맞춰 17.1.3.2, 17.5.1.6, 21.0.0.2 이상으로 올립니다.",
+        "**16.1.0~16.1.6**은 보호나라 표에 수정 버전이 없습니다. 관리 접속을 승인된 경로로 제한하고 공급사와 지원 계열 전환 일정을 정하세요."
+      ],
+      "verification": [
+        "장비별 현재 구동 버전과 관리망 접근 정책을 확인합니다. 이중화 환경에서는 양쪽의 설정 동기화 상태와 서비스 상태를 각각 기록하세요."
+      ],
+      "compromise_check": [
+        "관리자 로그인과 권한·설정 변경 이력을 승인된 작업 내역과 대조하세요. 설명되지 않는 변경은 시각과 장비 식별자를 남기고 보안팀에 전달합니다."
+      ],
+      "sources": [
+        {
+          "id": "kisa",
+          "kind": "kisa",
+          "viewed": true,
+          "label": "보호나라 #2701 (12/21)",
+          "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73340"
+        },
+        {
+          "id": "f5",
+          "kind": "vendor",
+          "viewed": false,
+          "label": "F5 K000160916 (KISA 참조, 본문 미확인)",
+          "url": "https://my.f5.com/manage/s/article/K000160916"
+        },
+        {
+          "id": "kev",
+          "kind": "kev",
+          "viewed": true,
+          "label": "CISA KEV 2026.12.29",
+          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+        },
+        {
+          "id": "holiday",
+          "kind": "kisa",
+          "viewed": true,
+          "label": "보호나라 #2705 연말연시·설 연휴 대비 권고",
+          "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73345"
+        }
+      ]
+    },
+    {
+      "title": "ServiceNow 인스턴스별 패치 적용 확인",
+      "severity": "긴급",
+      "priority": {
+        "target": "ServiceNow AI Platform",
+        "details": [
+          "두 취약점의 수정 패치 목록이 서로 다름"
+        ],
+        "deadline": "즉시"
+      },
+      "vulnerabilities": [
+        {
+          "cve": {
+            "state": "value",
+            "id": "CVE-2026-138442"
+          },
+          "cvss": {
+            "state": "unknown"
+          },
+          "exploitation": {
+            "state": "confirmed",
+            "src": "kev"
+          },
+          "kev": {
+            "state": "listed",
+            "added": "2026-12-22",
+            "due": "2026-12-25",
+            "src": "kev"
+          }
+        },
+        {
+          "cve": {
+            "state": "value",
+            "id": "CVE-2026-129922"
+          },
+          "cvss": {
+            "state": "unknown"
+          },
+          "exploitation": {
+            "state": "unknown"
+          },
+          "kev": {
+            "state": "not_listed"
+          }
+        }
+      ],
+      "notices": {
+        "kisa": {
+          "state": "value",
+          "no": 2704,
+          "posted": "2026-12-24",
+          "src": "kisa"
+        },
+        "vendor": {
+          "state": "unknown"
+        }
+      },
+      "situation": [
+        "**CVE-2026-138442**는 KEV에 등재됐습니다. 같은 공지의 CVE-2026-129922는 별개의 취약점입니다. 한 건의 조치 기록만으로 두 건을 모두 닫으면 누락될 수 있습니다."
+      ],
+      "remediation": [
+        "운영·개발·시험 인스턴스의 릴리스와 패치 이름을 확인해 두 CVE가 모두 해결되는 패치를 선택합니다. 예를 들어 Yokohama 계열은 두 건 모두 Patch 13 Hot Fix 5a 이상입니다.",
+        "Zurich·Australia·Brazil 계열은 각 취약점의 표를 따로 대조합니다. 공급사가 관리하는 인스턴스는 운영 담당자가 적용 일시와 대상 목록을 요청하세요."
+      ],
+      "verification": [
+        "인스턴스별 실제 빌드, 두 CVE의 해결 여부, 적용 확인 시각을 한 줄씩 기록합니다. 변경 뒤 일반 사용자의 요청 등록과 담당자의 승인 절차도 확인하세요."
+      ],
+      "compromise_check": [
+        "관리자 역할 부여, 스크립트·업무 규칙의 변경 이력과 연동 계정의 활동을 검토합니다. 계획에 없던 변경이 있으면 공급사에 관련 감사 기록 보존을 요청하세요."
+      ],
+      "sources": [
+        {
+          "id": "kisa",
+          "kind": "kisa",
+          "viewed": true,
+          "label": "보호나라 #2704 (12/24)",
+          "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73344"
+        },
+        {
+          "id": "sn",
+          "kind": "vendor",
+          "viewed": false,
+          "label": "ServiceNow KB3241765 (KISA 참조, 본문 미확인)",
+          "url": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
+        },
+        {
+          "id": "kev",
+          "kind": "kev",
+          "viewed": true,
+          "label": "CISA KEV 2026.12.29",
+          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+        }
+      ]
+    },
+    {
+      "title": "ONLYOFFICE Workspace 업데이트와 사용자 재로그인",
+      "severity": "긴급",
+      "priority": {
+        "target": "ONLYOFFICE Workspace",
+        "details": [
+          "자료 검증과 권한 처리 등 3건"
+        ],
+        "deadline": "즉시"
+      },
+      "vulnerabilities": [
+        {
+          "cve": {
+            "state": "value",
+            "id": "CVE-2026-142119"
+          },
+          "cvss": {
+            "state": "unknown"
+          },
+          "exploitation": {
+            "state": "confirmed",
+            "src": "kev"
+          },
+          "kev": {
+            "state": "listed",
+            "added": "2026-12-15",
+            "due": "2026-12-18",
+            "src": "kev"
+          }
+        },
+        {
+          "cve": {
+            "state": "value",
+            "id": "CVE-2026-142118"
+          },
+          "cvss": {
+            "state": "unknown"
+          },
+          "exploitation": {
+            "state": "unknown"
+          },
+          "kev": {
+            "state": "not_listed"
+          }
+        },
+        {
+          "cve": {
+            "state": "value",
+            "id": "CVE-2026-142121"
+          },
+          "cvss": {
+            "state": "unknown"
+          },
+          "exploitation": {
+            "state": "unknown"
+          },
+          "kev": {
+            "state": "not_listed"
+          }
+        }
+      ],
+      "notices": {
+        "kisa": {
+          "state": "value",
+          "no": 2700,
+          "posted": "2026-12-21",
+          "src": "kisa"
+        },
+        "vendor": {
+          "state": "value",
+          "advisories": [
+            {
+              "id": "ONLYOFFICE Workspace 12.9",
+              "date": "2026-11-18",
+              "src": "vendor"
+            }
+          ]
+        }
+      },
+      "situation": [
+        "KEV 등재 항목은 **CVE-2026-142119**입니다. 같은 업데이트로 CVE-2026-142118과 CVE-2026-142121도 해결합니다. 배포된 제품이 Workspace인지 확인하세요."
+      ],
+      "remediation": [
+        "Workspace 1.0 이상 12.9.0 미만은 12.9.0 이상으로 업데이트합니다. 변경 전 자료와 설정을 백업하고 사용자에게 작업 후 재로그인이 필요하다고 공지하세요."
+      ],
+      "verification": [
+        "서비스가 실제로 실행하는 버전을 확인합니다. 일반 계정으로 다시 로그인해 기존 문서 열기, 편집과 공유 권한이 예상대로 동작하는지 확인하세요."
+      ],
+      "compromise_check": [
+        "외부 공유 링크의 생성과 권한 변경, 평소와 다른 대량 다운로드가 있었는지 확인합니다. 정기 백업과 동기화 작업을 구분해 판단하세요."
+      ],
+      "sources": [
+        {
+          "id": "kisa",
+          "kind": "kisa",
+          "viewed": true,
+          "label": "보호나라 #2700 (12/21)",
+          "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73339"
+        },
+        {
+          "id": "vendor",
+          "kind": "vendor",
+          "viewed": true,
+          "label": "ONLYOFFICE Workspace 12.9 출시 안내",
+          "url": "https://www.onlyoffice.com/blog/2026/11/onlyoffice-workspace-12-9"
+        },
+        {
+          "id": "kev",
+          "kind": "kev",
+          "viewed": true,
+          "label": "CISA KEV 2026.12.29",
+          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+        }
+      ]
+    },
+    {
+      "title": "Keycloak 로그인 정책과 연결 서비스 점검",
+      "severity": "높음",
+      "priority": {
+        "target": "Keycloak·Red Hat SSO",
+        "details": [
+          "인증 절차와 본인 확인 관련 2건"
+        ],
+        "deadline": "오늘 점검"
+      },
+      "vulnerabilities": [
+        {
+          "cve": {
+            "state": "value",
+            "id": "CVE-2026-127227"
+          },
+          "cvss": {
+            "state": "value",
+            "score": 9.6,
+            "version": "3.1",
+            "basis": "vendor",
+            "src": "redhat-a"
+          },
+          "exploitation": {
+            "state": "unknown"
+          },
+          "kev": {
+            "state": "not_listed"
+          }
+        },
+        {
+          "cve": {
+            "state": "value",
+            "id": "CVE-2026-114461"
+          },
+          "cvss": {
+            "state": "value",
+            "score": 8.1,
+            "version": "3.1",
+            "basis": "vendor",
+            "src": "redhat-b"
+          },
+          "exploitation": {
+            "state": "unknown"
+          },
+          "kev": {
+            "state": "not_listed"
+          }
+        }
+      ],
+      "notices": {
+        "kisa": {
+          "state": "value",
+          "no": 2702,
+          "posted": "2026-12-22",
+          "src": "kisa"
+        },
+        "vendor": {
+          "state": "value",
+          "advisories": [
+            {
+              "id": "Keycloak 26.8.3",
+              "date": "2026-12-15",
+              "src": "vendor"
+            }
+          ]
+        }
+      },
+      "situation": [
+        "**CVE-2026-127227**과 **CVE-2026-114461**은 인증 흐름과 관련됩니다. 한 곳에서 여러 서비스의 로그인을 처리한다면 연결된 서비스와 영향받는 사용자 범위를 먼저 파악하세요."
+      ],
+      "remediation": [
+        "일반 Keycloak은 26.8.3 이상, Red Hat build of Keycloak은 각각 26.4.19 또는 26.6.10 이상으로 올립니다. Red Hat Single Sign-On 7.6은 7.6.15 이상이 기준입니다.",
+        "계열별 수정 버전과 현재 지원 상태를 대조한 뒤 시험 환경에서 주요 연결 서비스의 로그인 절차부터 점검합니다."
+      ],
+      "verification": [
+        "모든 인증 서버의 버전을 비교합니다. 시험 계정으로 일반 로그인과 외부 인증 연동, 다중인증이 필요한 서비스의 추가 인증, 로그아웃을 확인하세요."
+      ],
+      "compromise_check": [
+        "인증 방식 변경, 예상하지 못한 외부 계정 연결, 관리자 권한 부여 이력을 검토합니다. 이상 징후가 있으면 인증 서버와 연결 서비스 양쪽의 기록을 함께 보존하세요."
+      ],
+      "sources": [
+        {
+          "id": "kisa",
+          "kind": "kisa",
+          "viewed": true,
+          "label": "보호나라 #2702 (12/22)",
+          "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73342"
+        },
+        {
+          "id": "vendor",
+          "kind": "vendor",
+          "viewed": true,
+          "label": "Keycloak 26.8.3 출시 안내",
+          "url": "https://www.keycloak.org/2026/12/keycloak-2683-released"
+        },
+        {
+          "id": "redhat-a",
+          "kind": "vendor",
+          "viewed": true,
+          "label": "Red Hat CVE-2026-127227",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-127227"
+        },
+        {
+          "id": "redhat-b",
+          "kind": "vendor",
+          "viewed": true,
+          "label": "Red Hat CVE-2026-114461",
+          "url": "https://access.redhat.com/security/cve/cve-2026-114461"
+        },
+        {
+          "id": "kev",
+          "kind": "kev",
+          "viewed": true,
+          "label": "CISA KEV 2026.12.29",
+          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+        }
+      ]
+    },
+    {
+      "title": "VMware 서버와 사용자 단말의 업데이트 범위 분리",
+      "severity": "높음",
+      "priority": {
+        "target": "VMware 가상화 제품",
+        "details": [
+          "ESX·vCenter와 Workstation·Fusion·원격 콘솔"
+        ],
+        "deadline": "오늘 점검"
+      },
+      "vulnerabilities": [
+        {
+          "cve": {
+            "state": "value",
+            "id": "CVE-2026-149556"
+          },
+          "cvss": {
+            "state": "value",
+            "score": 9.3,
+            "version": "3.1",
+            "basis": "vendor",
+            "src": "vendor"
+          },
+          "exploitation": {
+            "state": "unknown"
+          },
+          "kev": {
+            "state": "not_listed"
+          }
+        },
+        {
+          "cve": {
+            "state": "value",
+            "id": "CVE-2026-149557"
+          },
+          "cvss": {
+            "state": "value",
+            "score": 9.3,
+            "version": "3.1",
+            "basis": "vendor",
+            "src": "vendor"
+          },
+          "exploitation": {
+            "state": "unknown"
+          },
+          "kev": {
+            "state": "not_listed"
+          }
+        },
+        {
+          "cve": {
+            "state": "value",
+            "id": "CVE-2026-149558"
+          },
+          "cvss": {
+            "state": "value",
+            "score": 9.3,
+            "version": "3.1",
+            "basis": "vendor",
+            "src": "vendor"
+          },
+          "exploitation": {
+            "state": "unknown"
+          },
+          "kev": {
+            "state": "not_listed"
+          }
+        },
+        {
+          "cve": {
+            "state": "value",
+            "id": "CVE-2026-149559"
+          },
+          "cvss": {
+            "state": "value",
+            "score": 8.1,
+            "version": "3.1",
+            "basis": "vendor",
+            "src": "vendor"
+          },
+          "exploitation": {
+            "state": "unknown"
+          },
+          "kev": {
+            "state": "not_listed"
+          }
+        },
+        {
+          "cve": {
+            "state": "value",
+            "id": "CVE-2026-149560"
+          },
+          "cvss": {
+            "state": "value",
+            "score": 7.8,
+            "version": "3.1",
+            "basis": "vendor",
+            "src": "vendor"
+          },
+          "exploitation": {
+            "state": "unknown"
+          },
+          "kev": {
+            "state": "not_listed"
+          }
+        },
+        {
+          "cve": {
+            "state": "value",
+            "id": "CVE-2026-149561"
+          },
+          "cvss": {
+            "state": "value",
+            "score": 7.8,
+            "version": "3.1",
+            "basis": "vendor",
+            "src": "vendor"
+          },
+          "exploitation": {
+            "state": "unknown"
+          },
+          "kev": {
+            "state": "not_listed"
+          }
+        },
+        {
+          "cve": {
+            "state": "value",
+            "id": "CVE-2026-149562"
+          },
+          "cvss": {
+            "state": "value",
+            "score": 7.3,
+            "version": "3.1",
+            "basis": "vendor",
+            "src": "vendor"
+          },
+          "exploitation": {
+            "state": "unknown"
+          },
+          "kev": {
+            "state": "not_listed"
+          }
+        },
+        {
+          "cve": {
+            "state": "value",
+            "id": "CVE-2026-149565"
+          },
+          "cvss": {
+            "state": "value",
+            "score": 8.8,
+            "version": "3.1",
+            "basis": "vendor",
+            "src": "vendor"
+          },
+          "exploitation": {
+            "state": "unknown"
+          },
+          "kev": {
+            "state": "not_listed"
+          }
+        },
+        {
+          "cve": {
+            "state": "value",
+            "id": "CVE-2026-149566"
+          },
+          "cvss": {
+            "state": "value",
+            "score": 7.2,
+            "version": "3.1",
+            "basis": "vendor",
+            "src": "vendor"
+          },
+          "exploitation": {
+            "state": "unknown"
+          },
+          "kev": {
+            "state": "not_listed"
+          }
+        },
+        {
+          "cve": {
+            "state": "value",
+            "id": "CVE-2026-149567"
+          },
+          "cvss": {
+            "state": "value",
+            "score": 7.2,
+            "version": "3.1",
+            "basis": "vendor",
+            "src": "vendor"
+          },
+          "exploitation": {
+            "state": "unknown"
+          },
+          "kev": {
+            "state": "not_listed"
+          }
+        },
+        {
+          "cve": {
+            "state": "value",
+            "id": "CVE-2026-149568"
+          },
+          "cvss": {
+            "state": "value",
+            "score": 8.8,
+            "version": "3.1",
+            "basis": "vendor",
+            "src": "vendor"
+          },
+          "exploitation": {
+            "state": "unknown"
+          },
+          "kev": {
+            "state": "not_listed"
+          }
+        }
+      ],
+      "notices": {
+        "kisa": {
+          "state": "value",
+          "no": 2703,
+          "posted": "2026-12-22",
+          "src": "kisa"
+        },
+        "vendor": {
+          "state": "value",
+          "advisories": [
+            {
+              "id": "VMSA-2026-0012",
+              "date": "2026-12-17",
+              "src": "vendor"
+            }
+          ]
+        }
+      },
+      "situation": [
+        "KISA 공지에는 11개 CVE가 실렸습니다. 서버의 가상화 구성 요소와 직원 단말의 가상화 소프트웨어가 모두 포함되므로 담당 조직이 다를 수 있습니다.",
+        "Broadcom 공지의 13건 중 이번 집계는 KISA가 열거한 11건만 포함합니다. 제품별 적용 대상은 Broadcom의 대응표에서 확인하세요."
+      ],
+      "remediation": [
+        "**서버 예시** 8.0 계열에서는 ESX의 수정 빌드가 ESXi80U3m-25926933, vCenter의 수정 버전이 8.0 U3n입니다. 9.x, Cloud Foundation, Telco Cloud는 각 제품의 대응표를 따르세요.",
+        "**단말 예시** Workstation과 Fusion 26H1 계열은 26H2 이상, Remote Console 13.x는 13.1.2 이상으로 업데이트합니다."
+      ],
+      "verification": [
+        "호스트별 구동 빌드와 vCenter 버전을 별도로 기록하고 모든 호스트가 정상 연결됐는지 확인합니다. 단말 관리 목록에서 업데이트가 빠진 PC를 찾아 후속 일정을 잡으세요."
+      ],
+      "compromise_check": [
+        "가상화 관리 계정의 접속, 호스트 설정 변경, 가상 머신 생성·삭제 기록을 승인 내역과 비교합니다. 예기치 않은 중단이나 재시작은 작업 시간과 대조하세요."
+      ],
+      "sources": [
+        {
+          "id": "kisa",
+          "kind": "kisa",
+          "viewed": true,
+          "label": "보호나라 #2703 (12/22)",
+          "url": "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73343"
+        },
+        {
+          "id": "vendor",
+          "kind": "vendor",
+          "viewed": true,
+          "label": "Broadcom VMSA-2026-0012.1",
+          "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
+        },
+        {
+          "id": "kev",
+          "kind": "kev",
+          "viewed": true,
+          "label": "CISA KEV 2026.12.29",
+          "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+        }
+      ]
+    }
+  ],
+  "audience": [
+    {
+      "audience": "보안 책임자",
+      "actions": "우선 점검할 세 제품의 사용 여부와 담당자를 확인합니다. 미조치 자산은 임시 보호 조치와 다음 확인 시각을 인수인계에 남깁니다.",
+      "deadline": "즉시"
+    },
+    {
+      "audience": "계정·개발 담당자",
+      "actions": "관리자와 원격접속 계정의 다중인증을 확인합니다. 노출된 인증키를 폐기·교체하고 사용 이력을 검토합니다. API는 요청마다 사용자의 접근 권한을 확인하는지 점검합니다.",
+      "deadline": "연휴 전"
+    },
+    {
+      "audience": "협력사 관리 담당자",
+      "actions": "계약이 끝난 계정은 회수합니다. 유지보수용 접속은 승인된 시간에만 허용하고 종료 후 실제로 닫혔는지 확인합니다.",
+      "deadline": "작업 종료 시"
+    },
+    {
+      "audience": "인프라·백업 담당자",
+      "actions": "가상화·백업 콘솔의 외부 접근을 제한하고 관리 계정을 분리합니다. 운영망과 분리된 백업에서 표본을 복원해 결과와 소요 시간을 기록합니다.",
+      "deadline": "연휴 전"
+    }
+  ],
+  "notes": [
+    "**집계 범위** 보호나라 보안공지 게시판의 12월 21~27일 게시물 #2700~#2705를 대조했습니다. 상단에 고정된 #2705는 한 번만 세었습니다. 12월 29일 MongoDB·Webmin 공지는 다음 집계 기간에 해당합니다.",
+    "**실무 판단 기준** 위험도와 권고 기한은 이 자료에서 제안한 대응 순서입니다. 실제 악용이 확인된 3개 제품을 긴급으로 분류하고, 여러 서비스에 영향을 줄 수 있는 인증·가상화 제품은 높음으로 분류했습니다. 조치와 확인 절차에는 운영 현장에서 활용할 수 있도록 제안한 점검 방법이 포함됩니다.",
+    "**연휴 대비 안내** 보호나라 #2705(12월 24일)의 계정·인증키 관리, 협력사 권한, 백업 복구 권고를 대상별로 정리했습니다. 이 공지는 개별 취약점을 다루지 않아 취약점 집계에서 제외했습니다.",
+    {
+      "box": "**확인 기준일은 12월 30일입니다.** CISA KEV 2026.12.29판 전체 1,874건과 이번 호의 CVE 19개를 대조했습니다. KEV에 없는 나머지 16개는 악용 여부를 [미확인]으로 두었습니다. 미등재만으로 악용 사례가 없다고 단정할 수 없습니다."
+    }
+  ],
+  "unverified_table": [
+    {
+      "target": "F5·ServiceNow·ONLYOFFICE",
+      "content": "이 자료의 평가 기준에 맞는 CVSS 점수 [미확인]",
+      "how": "제조사 보안 권고와 NVD의 평가 주체별 기본 점수를 확인하세요."
+    },
+    {
+      "target": "F5·ServiceNow",
+      "content": "제조사 상세 공지 본문 [미확인]",
+      "how": "KISA 공지의 버전 표를 바탕으로 작성했습니다. 적용 전 F5 K000160916과 ServiceNow KB3241765를 공급사와 대조하세요."
+    }
+  ],
+  "footer_sources": "KISA 보호나라 보안공지 #2700~#2705, CISA KEV 2026.12.29판, ONLYOFFICE·Keycloak 출시 안내, Red Hat 보안 자료, Broadcom VMSA-2026-0012.1",
+  "checks": {
+    "kisa": {
+      "period_start": "2026-12-21",
+      "period_end": "2026-12-27",
+      "last_no": 2705,
+      "url": "https://www.boho.or.kr/kr/bbs/list.do?bbsId=B0000133&menuNo=205020",
+      "checked_at": "2026-12-30T09:45:20+09:00",
+      "complete": true
+    },
+    "kev": {
+      "catalog_version": "2026.12.29",
+      "count": 1874,
+      "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+      "checked_at": "2026-12-30T09:47:44+09:00",
+      "complete": true
+    }
+  }
+}
