@@ -1,16 +1,16 @@
 {
  "version": 1,
- "updated_at": "2026-12-31T07:48:00.994913+09:00",
+ "updated_at": "2026-12-31T08:13:34.331450+09:00",
  "days": [
   {
    "first_confirmed_at": "2026-12-31T07:48:00.702235+09:00",
    "first_generated_at": "2026-12-31T07:47:12.480977+09:00",
-   "latest_generated_at": "2026-12-31T07:47:12.480977+09:00",
-   "last_success_at": "2026-12-31T07:48:00.702235+09:00",
+   "latest_generated_at": "2026-12-31T08:12:20.207058+09:00",
+   "last_success_at": "2026-12-31T08:13:34.039697+09:00",
    "first_trigger": "schedule",
    "total": 40,
    "on_time": true,
-   "sources_at": "2026-12-31T07:47:12.480977+09:00",
+   "sources_at": "2026-12-31T08:12:20.207058+09:00",
    "source_result": "published",
    "sources": [
     {
@@ -107,7 +107,7 @@
      "status": "ok",
      "http_status": 200,
      "parsed": 15,
-     "recent": 9,
+     "recent": 10,
      "included": 7,
      "attempts": 1,
      "streak": 0
@@ -125,11 +125,11 @@
     }
    ],
    "date": "2026-12-31",
-   "last_trigger": "schedule",
-   "last_action": "publish",
-   "run_id": "52855966514",
+   "last_trigger": "workflow_dispatch",
+   "last_action": "refresh",
+   "run_id": "52859717165",
    "last_result": "confirmed",
-   "last_checked_at": "2026-12-31T07:48:00.994913+09:00",
+   "last_checked_at": "2026-12-31T08:13:34.331450+09:00",
    "runs": [
     {
      "id": "52855966514",
@@ -142,6 +142,18 @@
      "errors": {},
      "confirmed_at": "2026-12-31T07:48:00.702235+09:00",
      "generated_at": "2026-12-31T07:47:12.480977+09:00"
+    },
+    {
+     "id": "52859717165",
+     "attempt": "1",
+     "trigger": "workflow_dispatch",
+     "action": "refresh",
+     "started_at": "2026-12-31T08:12:20.125098+09:00",
+     "result": "confirmed",
+     "collected_at": "2026-12-31T08:12:20.207058+09:00",
+     "errors": {},
+     "confirmed_at": "2026-12-31T08:13:34.039697+09:00",
+     "generated_at": "2026-12-31T08:12:20.207058+09:00"
     }
    ]
   },
