@@ -1,7 +1,150 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T15:36:50.974310+09:00",
+ "updated_at": "2026-12-31T07:48:00.994913+09:00",
  "days": [
+  {
+   "first_confirmed_at": "2026-12-31T07:48:00.702235+09:00",
+   "first_generated_at": "2026-12-31T07:47:12.480977+09:00",
+   "latest_generated_at": "2026-12-31T07:47:12.480977+09:00",
+   "last_success_at": "2026-12-31T07:48:00.702235+09:00",
+   "first_trigger": "schedule",
+   "total": 40,
+   "on_time": true,
+   "sources_at": "2026-12-31T07:47:12.480977+09:00",
+   "source_result": "published",
+   "sources": [
+    {
+     "id": "47cd9cb084d9178c",
+     "name": "KISA 보안공지",
+     "status": "ok",
+     "http_status": 200,
+     "parsed": 10,
+     "recent": 1,
+     "included": 1,
+     "attempts": 1,
+     "streak": 0
+    },
+    {
+     "id": "3279c22adc8c1983",
+     "name": "KISA 보고서·가이드",
+     "status": "ok",
+     "http_status": 200,
+     "parsed": 10,
+     "recent": 3,
+     "included": 3,
+     "attempts": 1,
+     "streak": 0
+    },
+    {
+     "id": "291839d2f7e2a8ca",
+     "name": "개인정보보호위원회 보도자료",
+     "status": "ok",
+     "http_status": 200,
+     "parsed": 8,
+     "recent": 2,
+     "included": 0,
+     "attempts": 1,
+     "streak": 0
+    },
+    {
+     "id": "24ee4d2a8ccbb1f8",
+     "name": "보안뉴스 공공·정책",
+     "status": "ok",
+     "http_status": 200,
+     "parsed": 20,
+     "recent": 7,
+     "included": 0,
+     "attempts": 1,
+     "streak": 0
+    },
+    {
+     "id": "7b05d62cdd30155f",
+     "name": "보안뉴스",
+     "status": "ok",
+     "http_status": 200,
+     "parsed": 50,
+     "recent": 26,
+     "included": 3,
+     "attempts": 1,
+     "streak": 0
+    },
+    {
+     "id": "8cf61c1ff8f278f2",
+     "name": "데일리시큐",
+     "status": "ok",
+     "http_status": 200,
+     "parsed": 50,
+     "recent": 30,
+     "included": 18,
+     "attempts": 1,
+     "streak": 0
+    },
+    {
+     "id": "e72b1ab57cafcc9a",
+     "name": "보안뉴스 사건·사고",
+     "status": "ok",
+     "http_status": 200,
+     "parsed": 20,
+     "recent": 7,
+     "included": 3,
+     "attempts": 1,
+     "streak": 0
+    },
+    {
+     "id": "636032c91a0b4c9a",
+     "name": "The Hacker News",
+     "status": "ok",
+     "http_status": 200,
+     "parsed": 50,
+     "recent": 6,
+     "included": 4,
+     "attempts": 1,
+     "streak": 0
+    },
+    {
+     "id": "9676afaed1a7332b",
+     "name": "BleepingComputer",
+     "status": "ok",
+     "http_status": 200,
+     "parsed": 15,
+     "recent": 9,
+     "included": 7,
+     "attempts": 1,
+     "streak": 0
+    },
+    {
+     "id": "beab471c53b4ce40",
+     "name": "CISA Advisories",
+     "status": "ok",
+     "http_status": 200,
+     "parsed": 30,
+     "recent": 1,
+     "included": 1,
+     "attempts": 1,
+     "streak": 0
+    }
+   ],
+   "date": "2026-12-31",
+   "last_trigger": "schedule",
+   "last_action": "publish",
+   "run_id": "52855966514",
+   "last_result": "confirmed",
+   "last_checked_at": "2026-12-31T07:48:00.994913+09:00",
+   "runs": [
+    {
+     "id": "52855966514",
+     "attempt": "1",
+     "trigger": "schedule",
+     "action": "publish",
+     "started_at": "2026-12-31T07:47:12.407387+09:00",
+     "result": "confirmed",
+     "collected_at": "2026-12-31T07:47:12.480977+09:00",
+     "errors": {},
+     "confirmed_at": "2026-12-31T07:48:00.702235+09:00",
+     "generated_at": "2026-12-31T07:47:12.480977+09:00"
+    }
+   ]
+  },
   {
    "first_confirmed_at": "2026-12-30T10:04:29.005169+09:00",
    "first_generated_at": "2026-12-30T09:45:57.981923+09:00",
