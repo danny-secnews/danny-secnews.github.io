@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="portal-date" content="2026-12-30">
+<title>고객 정보 조회 API, 권한과 이상 징후를 점검하는 법</title>
+<meta name="description" content="개인정보위의 델인터내셔널 제재 사례를 바탕으로 고객별 조회 권한, 응답 항목, 대량 조회 경보를 누가 어떻게 검증할지 정리했습니다.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="SecNews">
+<meta property="og:title" content="고객 정보 조회 API, 권한과 이상 징후를 점검하는 법">
+<meta property="og:description" content="델인터내셔널 제재 사례로 살펴본 API 접근통제와 대량 조회 대응. 담당자별 점검표와 재확인 예시를 담았습니다.">
+<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/site-nav.js" defer data-site-nav></script>
+<style>
+  .wrap { max-width: 942px; }
+  .byline, .label { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; }
+  .byline { margin-bottom: 13px; font-size: 14px; color: var(--muted); }
+  .byline a { font-weight: 680; text-decoration: none; }
+  .byline a:hover { text-decoration: underline; }
+  h1, h2 { text-wrap: balance; }
+  header.site { padding-bottom: 20px; }
+  .lead { margin-top: 14px; font-size: 18px; line-height: 1.7; }
+  .sheet { padding: 28px 32px; margin-bottom: 20px; background: var(--card);
+           border: 1px solid var(--line); border-radius: 16px; }
+  .label { color: var(--accent); font-weight: 680; font-size: 14px; margin-bottom: 7px; }
+  h2 { font-size: 23px; }
+  h3 { font-size: 18px; line-height: 1.45; margin: 22px 0 7px; }
+  section p { margin-top: 10px; }
+  .figures { display: grid; grid-template-columns: repeat(3, 1fr); align-items: start;
+             padding: 18px 0; margin: 20px 0; border-block: 1px solid var(--line); }
+  .figures div { padding-inline: 20px; }
+  .figures div:first-child { padding-left: 0; }
+  .figures div + div { border-left: 1px solid var(--line); }
+  dt { color: var(--muted); font-size: 14px; font-weight: 550; }
+  dd { margin: 4px 0 0; font-weight: 760; letter-spacing: -.035em; font-size: clamp(20px, 3vw, 25px); }
+  .source { font-size: 14px; font-weight: 550; }
+  .distinction { color: var(--muted); font-size: 15px; margin-top: 7px; }
+  table { width: 100%; border-collapse: collapse; margin: 20px 0 0; font-size: 15px; }
+  th, td { padding: 13px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+  thead th { background: var(--soft); font-weight: 680; }
+  thead th:first-child { width: 21%; }
+  thead th:nth-child(2) { width: 38%; }
+  tbody th { font-weight: 660; }
+  tbody th span { display: block; margin-top: 3px; font-size: 14px; color: var(--muted); font-weight: 500; }
+  .mobile-label { display: none; }
+  .example { margin: 22px 0 0; padding: 16px 20px; background: var(--soft); border-radius: 10px; }
+  .example h3 { margin-top: 0; }
+  .example p { font-size: 15px; margin-top: 6px; }
+  footer.site { display: flex; flex-wrap: wrap; gap: 10px 20px; justify-content: space-between; margin-top: 26px; }
+  @media screen and (max-width: 700px) {
+    .sheet { padding: 20px 17px; }
+    h2 { font-size: 20px; }
+    .lead { font-size: 16px; }
+    .figures { display: block; padding: 11px 0; margin-block: 14px; }
+    .figures div { padding: 5px 0; display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+    .figures div + div { border-left: 0; }
+    dd { margin: 0; font-size: 18px; }
+    table, tbody, tr, tbody th, td { display: block; }
+    thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    table { margin-top: 12px; }
+    tbody tr { border-top: 1px solid var(--line); padding: 15px 0; }
+    tbody th, td { padding: 0; border: 0; }
+    tbody th { font-size: 17px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 9px; }
+    td { margin-top: 8px; }
+    .mobile-label { display: block; font-size: 13px; color: var(--accent); font-weight: 680; }
+    .example { margin-top: 0; padding: 15px; }
+  }
+  @media print {
+    @page { size: A4; margin: 15mm; }
+    .wrap { padding: 0; max-width: none; }
+    body, .lead, .example p, .distinction { font-size: 10.5pt; }
+    header.site { padding: 0 0 6mm; }
+    h1 { font-size: 20pt; }
+    h2 { font-size: 15pt; }
+    h3 { font-size: 12pt; }
+    .sheet { padding: 0; margin: 0; border: 0; }
+    #review { break-before: page; }
+    .figures div { padding-inline: 12px; }
+    dd { font-size: 15pt; }
+    table { font-size: 10pt; }
+    th, td { padding: 9px; }
+    tr, .example, .figures { break-inside: avoid; }
+    .example { border: 1px solid var(--line); }
+    .source { font-size: 10pt; }
+    .source a::after { content: " (" attr(href) ")"; font-size: 8pt; }
+    .byline a, footer a { display: none; }
+    footer.site { font-size: 9pt; }
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <article>
+    <header class="site">
+      <div class="byline">
+        <a href="./">법령·제도 분석</a>
+        <span>개인정보 보호</span>
+        <time datetime="2026-12-30">2026년 12월 30일</time>
+      </div>
+      <h1>고객 정보 조회 API, 권한과 이상 징후를 점검하는 법</h1>
+      <p class="lead">로그인은 요청자가 누구인지 확인합니다. 고객 정보를 내보내기 전에는 <strong>이 사람이 이 고객의 어떤 정보까지 볼 수 있는지</strong> 서버가 판단해야 합니다. 허용된 계정에서 조회량이 급증할 때 누가 대응할지도 정해 두세요.</p>
+    </header>
+
+    <section class="sheet" aria-labelledby="case-title">
+      <div class="label">개인정보보호위원회 발표</div>
+      <h2 id="case-title">델인터내셔널 사례에서 놓친 두 가지</h2>
+      <p>개인정보위 조사에 따르면 2024년 델인터내셔널의 제품 보증 포털에서 고객의 개인정보가 조회되고 내려받아졌습니다. 제품 조회 API에 접근 권한을 확인하는 절차가 없었고, 호출량이 급증했는데도 한 달 넘게 이를 탐지하거나 대응하지 못했습니다.</p>
+      <dl class="figures">
+        <div><dt>정보가 유출된 인원</dt><dd>16,420명</dd></div>
+        <div><dt>평소 대비 API 호출량</dt><dd>최대 10만 배</dd></div>
+        <div><dt>부과 과징금</dt><dd>6억 3,400만 원</dd></div>
+      </dl>
+      <p>개인정보위는 2026년 12월 23일 과징금 부과와 처분 사실을 회사 홈페이지에 공개하라는 명령을 의결했습니다.</p>
+      <p class="source"><a href="https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&amp;mCode=C020010000&amp;nttId=12759">델인터내셔널 조사 결과 및 처분 발표 · 2026.12.24</a></p>
+
+      <h3>무엇을 점검하라고 권고했나</h3>
+      <p>개인정보위는 API 요청이 들어올 때마다 서버에서 조회·수정 권한을 확인하고, 응답에서 업무에 불필요한 개인정보를 빼도록 권고했습니다. 사용자가 보는 화면에서 특정 항목을 숨겨도 서버가 보낸 응답에는 정보가 남아 있을 수 있습니다.</p>
+      <p class="source"><a href="https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&amp;nttId=12241">API를 통한 개인정보 유출 예방 권고 · 2026.07</a></p>
+      <p>12월 22일 공공·민간 개인정보 보호책임자(CPO) 간담회에서는 5개 분야에 걸쳐 20개 우선조치를 안내했습니다. 여기에는 구버전 API를 없애고 장기간 쓰지 않은 계정과 권한을 회수하는 일도 포함됩니다.</p>
+      <p class="source"><a href="https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&amp;mCode=C020010000&amp;nttId=12749">공공·민간 CPO 간담회 결과 · 2026.12.22</a></p>
+    </section>
+
+    <section class="sheet" id="review" aria-labelledby="review-title">
+      <div class="label">SecNews 실무 분석</div>
+      <h2 id="review-title">담당자별로 무엇을 확인하고 남길까</h2>
+      <p class="distinction">아래는 편집자가 제안하는 점검 예시입니다. 조직의 업무와 위험도에 맞게 조정하세요. 표의 담당자와 완료 기준은 법정 요건을 뜻하지 않습니다.</p>
+      <p>조회 권한과 이상 징후를 따로 점검하세요. 권한 검사가 빠지면 한 번의 조회로도 정보가 노출될 수 있습니다. 반대로 정상 권한을 가진 계정도 업무 범위를 벗어나 대량으로 조회할 수 있습니다.</p>
+      <table aria-labelledby="review-title">
+        <thead>
+          <tr><th scope="col">점검 항목과 담당자</th><th scope="col">완료 기준</th><th scope="col">남길 자료와 재확인 방법</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">조회 권한<span>서비스 기획·개발팀</span></th>
+            <td><span class="mobile-label" aria-hidden="true">완료 기준</span>고객 본인, 상담원, 협력사별로 볼 수 있는 고객 범위를 정하고 서버가 범위 밖 조회를 거부한다.</td>
+            <td><span class="mobile-label" aria-hidden="true">남길 자료와 재확인 방법</span>역할별 권한표와 허용·거부 시험 결과를 남긴다. 권한 정책이 바뀌면 가상 고객 데이터로 두 경우를 다시 확인한다.</td>
+          </tr>
+          <tr>
+            <th scope="row">응답 항목<span>개인정보 담당자·개발팀</span></th>
+            <td><span class="mobile-label" aria-hidden="true">완료 기준</span>업무 목적과 응답 항목이 일치한다. 예를 들어 보증 만료일만 필요한 화면에는 고객 주소가 전달되지 않는다.</td>
+            <td><span class="mobile-label" aria-hidden="true">남길 자료와 재확인 방법</span>승인한 항목 목록과 시험 환경의 응답 항목명을 대조한다. 화면이나 연동 규격을 변경할 때 불필요한 항목이 다시 생겼는지 확인한다.</td>
+          </tr>
+          <tr>
+            <th scope="row">대량 조회 경보<span>보안관제·운영팀</span></th>
+            <td><span class="mobile-label" aria-hidden="true">완료 기준</span>업무 시간대와 계정 유형에 맞춰 경보 기준을 정한다. 모의 경보를 받은 당직자가 정상 일괄 작업인지 확인하고 필요 시 제한 조치를 요청할 수 있다.</td>
+            <td><span class="mobile-label" aria-hidden="true">남길 자료와 재확인 방법</span>경보 발생·접수 시각과 대응 결정을 기록한다. 담당자나 기준을 바꿨다면 모의 경보가 새 담당자에게 전달되는지 확인한다.</td>
+          </tr>
+          <tr>
+            <th scope="row">구버전·잔여 권한<span>서비스 운영·협력사 담당자</span></th>
+            <td><span class="mobile-label" aria-hidden="true">완료 기준</span>구버전 사용처를 확인해 불필요한 연동을 종료하고, 계약이 끝난 협력사의 접근 권한을 회수한다.</td>
+            <td><span class="mobile-label" aria-hidden="true">남길 자료와 재확인 방법</span>폐기 승인 기록과 실제 배포 목록, 권한 회수 기록을 대조한다. 예외가 있으면 책임자와 만료일을 기록하고 만료 후 다시 확인한다.</td>
+          </tr>
+        </tbody>
+      </table>
+      <aside class="example" aria-labelledby="record-title">
+        <h3 id="record-title">점검을 마칠 때</h3>
+        <p>예를 들어 경보가 생성됐지만 당직자가 받지 못했다면 해당 항목은 미완료로 두세요. 통보 경로를 고친 뒤 다시 시험하고, 실제 접수 시각과 확인자를 기록해야 담당자가 바뀌어도 결과를 검토할 수 있습니다.</p>
+        <p>점검 증빙에는 시험 번호, 판정, 처리 시각을 남기고 실제 고객 정보와 인증값은 제외하세요.</p>
+      </aside>
+    </section>
+  </article>
+  <footer class="site">
+    <p>공개된 개인정보위 발표를 토대로 정리한 SecNews의 해설입니다.</p>
+    <a href="./">법령·제도 목록으로</a>
+  </footer>
+</main>
+</body>
+</html>
