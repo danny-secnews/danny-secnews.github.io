@@ -5,7 +5,7 @@ import html
 import json
 import os
 import sys
-from datetime import datetime, timedelta, timezone
+from datetime import datetime
 from email.utils import format_datetime
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -141,6 +141,22 @@ def load_archive() -> list[dict]:
     return []
 
 
+def loses_coverage(path: str, data: dict) -> bool:
+    """자동 보강으로 기존 호의 분야가 사라지거나 건수가 절반 미만으로 줄면 중단한다."""
+    try:
+        with open(path, encoding="utf-8") as fp:
+            old = json.load(fp)
+        if old["date"] != data["date"]:
+            return False
+        old_ids = {c["id"] for c in old["categories"] if c["items"]}
+        old_total = sum(len(c["items"]) for c in old["categories"])
+    except (FileNotFoundError, ValueError, KeyError, TypeError):
+        # 미발행 또는 손상된 호는 새 수집 결과로 복구할 수 있다.
+        return False
+    new_ids = {c["id"] for c in data["categories"] if c["items"]}
+    return not old_ids.issubset(new_ids) or data["total"] * 2 < old_total
+
+
 def build_rss(archive: list[dict], site: dict, base: str) -> None:
     now = datetime.now(KST)
     items = []
@@ -149,10 +165,11 @@ def build_rss(archive: list[dict], site: dict, base: str) -> None:
         # guid는 예전 주소 형식 그대로 둔다. 값이 바뀌면 구독자 RSS 리더에 지난 호가 새 글로 다시 뜬다.
         # 저장소를 옮겨 base가 바뀌면 guid도 바뀌므로, 그때는 base 대신 옛 주소 문자열로 고정할 것.
         guid = f'{base}/posts/{entry["date"]}.html'
-        try:
+        if entry.get("published_at"):
+            pub = datetime.fromisoformat(entry["published_at"]).astimezone(KST)
+        else:
+            # 최초 생성 시각을 기록하기 전의 호는 기존 RSS 시각을 유지한다.
             pub = datetime.strptime(entry["date"], "%Y-%m-%d").replace(hour=9, tzinfo=KST)
-        except Exception:  # noqa: BLE001
-            pub = now
         items.append(
             "<item>"
             f'<title>{E(site["title"])} — {E(kdate(entry["date"]))}</title>'
@@ -175,10 +192,6 @@ def build_rss(archive: list[dict], site: dict, base: str) -> None:
 
 
 def main() -> int:
-    # git does not track empty folders, so create output dirs every run.
-    for sub in ("data", "daily", "assets"):
-        os.makedirs(os.path.join(DOCS, sub), exist_ok=True)
-
     with open(os.path.join(ROOT, "feeds.json"), encoding="utf-8") as fp:
         config = json.load(fp)
     site = config["site"]
@@ -214,12 +227,23 @@ def main() -> int:
     strip_internal(data)
 
     date = data["date"]
+    data_path = os.path.join(DOCS, "data", f"{date}.json")
     if data["total"] == 0 and "--allow-empty" not in sys.argv:
         print("[!] 수집 결과가 0건입니다. 페이지를 생성하지 않고 종료합니다.")
-        return 0
+        return 1
+    if "--protect-existing" in sys.argv and loses_coverage(data_path, data):
+        print("[!] 기존 호의 분야가 누락되었거나 수집 건수가 절반 미만입니다. 기존 호를 유지합니다.")
+        return 1
+
+    archive = load_archive()
+    previous = next((a for a in archive if a["date"] == date), None)
+    # 보강 시에는 최초 발행 시각과 RSS 식별자를 유지한다.
+    published_at = data["generated_at"] if previous is None else previous.get("published_at")
 
     print(f"[2/3] 페이지 생성 (총 {data['total']}건)")
-    with open(os.path.join(DOCS, "data", f"{date}.json"), "w", encoding="utf-8") as fp:
+    for sub in ("data", "daily", "assets"):
+        os.makedirs(os.path.join(DOCS, sub), exist_ok=True)
+    with open(data_path, "w", encoding="utf-8") as fp:
         json.dump(data, fp, ensure_ascii=False, indent=2)
 
     headline = ""
@@ -248,8 +272,11 @@ def main() -> int:
         body=body, extra="", author=site["author"],
     )
 
-    archive = [a for a in load_archive() if a["date"] != date]
-    archive.append({"date": date, "total": data["total"], "headline": headline})
+    archive = [a for a in archive if a["date"] != date]
+    entry = {"date": date, "total": data["total"], "headline": headline}
+    if published_at:
+        entry["published_at"] = published_at
+    archive.append(entry)
     archive.sort(key=lambda a: a["date"], reverse=True)
     with open(os.path.join(DOCS, "data", "archive.json"), "w", encoding="utf-8") as fp:
         json.dump(archive, fp, ensure_ascii=False, indent=2)
