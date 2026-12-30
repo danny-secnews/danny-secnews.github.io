@@ -1,24 +1,135 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T12:43:13.297478+09:00",
+ "updated_at": "2026-12-30T15:36:50.974310+09:00",
  "days": [
   {
    "first_confirmed_at": "2026-12-30T10:04:29.005169+09:00",
    "first_generated_at": "2026-12-30T09:45:57.981923+09:00",
    "latest_generated_at": "2026-12-30T09:45:57.981923+09:00",
-   "last_success_at": "2026-12-30T12:43:13.297478+09:00",
+   "last_success_at": "2026-12-30T15:36:50.460666+09:00",
    "first_trigger": "workflow_dispatch",
    "total": 38,
    "on_time": false,
-   "sources_at": null,
-   "source_result": null,
-   "sources": [],
+   "sources_at": "2026-12-30T15:36:39.865190+09:00",
+   "source_result": "probe",
+   "sources": [
+    {
+     "id": "47cd9cb084d9178c",
+     "name": "KISA 보안공지",
+     "status": "ok",
+     "http_status": 200,
+     "parsed": 10,
+     "recent": 3,
+     "included": 3,
+     "attempts": 1,
+     "streak": 0
+    },
+    {
+     "id": "3279c22adc8c1983",
+     "name": "KISA 보고서·가이드",
+     "status": "ok",
+     "http_status": 200,
+     "parsed": 10,
+     "recent": 3,
+     "included": 3,
+     "attempts": 1,
+     "streak": 0
+    },
+    {
+     "id": "291839d2f7e2a8ca",
+     "name": "개인정보보호위원회 보도자료",
+     "status": "ok",
+     "http_status": 200,
+     "parsed": 8,
+     "recent": 4,
+     "included": 0,
+     "attempts": 1,
+     "streak": 0
+    },
+    {
+     "id": "24ee4d2a8ccbb1f8",
+     "name": "보안뉴스 공공·정책",
+     "status": "ok",
+     "http_status": 200,
+     "parsed": 20,
+     "recent": 12,
+     "included": 0,
+     "attempts": 1,
+     "streak": 0
+    },
+    {
+     "id": "7b05d62cdd30155f",
+     "name": "보안뉴스",
+     "status": "ok",
+     "http_status": 200,
+     "parsed": 50,
+     "recent": 50,
+     "included": 9,
+     "attempts": 1,
+     "streak": 0
+    },
+    {
+     "id": "8cf61c1ff8f278f2",
+     "name": "데일리시큐",
+     "status": "ok",
+     "http_status": 200,
+     "parsed": 50,
+     "recent": 25,
+     "included": 12,
+     "attempts": 1,
+     "streak": 0
+    },
+    {
+     "id": "e72b1ab57cafcc9a",
+     "name": "보안뉴스 사건·사고",
+     "status": "ok",
+     "http_status": 200,
+     "parsed": 20,
+     "recent": 20,
+     "included": 3,
+     "attempts": 1,
+     "streak": 0
+    },
+    {
+     "id": "636032c91a0b4c9a",
+     "name": "The Hacker News",
+     "status": "ok",
+     "http_status": 200,
+     "parsed": 50,
+     "recent": 17,
+     "included": 6,
+     "attempts": 1,
+     "streak": 0
+    },
+    {
+     "id": "9676afaed1a7332b",
+     "name": "BleepingComputer",
+     "status": "ok",
+     "http_status": 200,
+     "parsed": 15,
+     "recent": 9,
+     "included": 5,
+     "attempts": 1,
+     "streak": 0
+    },
+    {
+     "id": "beab471c53b4ce40",
+     "name": "CISA Advisories",
+     "status": "ok",
+     "http_status": 200,
+     "parsed": 30,
+     "recent": 1,
+     "included": 1,
+     "attempts": 1,
+     "streak": 0
+    }
+   ],
    "date": "2026-12-30",
-   "last_trigger": "schedule",
-   "last_action": "skip",
-   "run_id": "52673150148",
+   "last_trigger": "workflow_dispatch",
+   "last_action": "probe",
+   "run_id": "52695999324",
    "last_result": "confirmed",
-   "last_checked_at": "2026-12-30T12:43:13.297478+09:00",
+   "last_checked_at": "2026-12-30T15:36:50.974310+09:00",
    "runs": [
     {
      "id": "52651272108",
@@ -38,6 +149,18 @@
      "started_at": "2026-12-30T12:43:12.330110+09:00",
      "result": "confirmed",
      "confirmed_at": "2026-12-30T12:43:13.297478+09:00",
+     "generated_at": "2026-12-30T09:45:57.981923+09:00"
+    },
+    {
+     "id": "52695999324",
+     "attempt": "1",
+     "trigger": "workflow_dispatch",
+     "action": "probe",
+     "started_at": "2026-12-30T15:36:39.804754+09:00",
+     "result": "confirmed",
+     "collected_at": "2026-12-30T15:36:39.865190+09:00",
+     "errors": {},
+     "confirmed_at": "2026-12-30T15:36:50.460666+09:00",
      "generated_at": "2026-12-30T09:45:57.981923+09:00"
     }
    ]
