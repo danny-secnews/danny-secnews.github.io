@@ -2,11 +2,20 @@ name: 오늘의 보안이슈 발행
 
 on:
   schedule:
-    - cron: "40 23 * * *"   # 매일 08:40 KST
+    # UTC 예약. 실행 시점의 한국 날짜와 최신 main을 기준으로 판단한다.
+    - cron: "17 17 * * *"   # 02:17 KST 첫 발행
+    - cron: "43 19 * * *"   # 04:43 KST 미발행 복구
+    - cron: "7 23 * * *"    # 08:07 KST 아침 보강 또는 미발행 복구
+    - cron: "40 23 * * *"   # 08:40 KST 미발행 복구
   workflow_dispatch:
     inputs:
+      mode:
+        description: "auto 자동 판단 / test 수집·검증만 / force 오늘자 다시 발행"
+        type: choice
+        options: [auto, test, force]
+        default: auto
       allow_empty:
-        description: "수집 0건이어도 페이지 생성"
+        description: "force 또는 test에서만 수집 0건 허용"
         type: boolean
         default: false
 
@@ -19,51 +28,72 @@ concurrency:
 
 jobs:
   publish:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 12
+    env:
+      MODE: ${{ inputs.mode || 'auto' }}
+      EMPTY: ${{ inputs.mode != 'auto' && inputs.allow_empty && '--allow-empty' || '' }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: 발행 조건 시험
+        run: python -m unittest discover -s scripts
+      - name: 한국 날짜와 발행 상태 확인
+        id: plan
+        run: python scripts/publication.py plan --mode "$MODE"
       - name: 수집 및 페이지 생성
+        if: steps.plan.outputs.action != 'skip'
         run: |
-          python scripts/build.py ${{ inputs.allow_empty && '--allow-empty' || '' }}
-      # 포털 목록(docs/data/manifest.json) 갱신 — 실패해도 데일리 커밋·발행은 그대로 진행
-      - name: 포털 목록 갱신
-        id: portal
-        continue-on-error: true
-        run: python tools/build_manifest.py
-      # 커밋·푸시 전 안전장치: docs/index.html이 포털이 아니면(구형 build.py가 덮어씀)
-      # 아무것도 커밋·푸시하지 않고 여기서 실패 — 깨진 포털이 main에 올라가지 않게 한다
-      - name: 포털 페이지 확인
-        run: |
-          if ! grep -qF 'data-page="portal"' docs/index.html; then
-            echo "::error::docs/index.html이 포털이 아닙니다 - 커밋·푸시하지 않고 중단 (scripts/build.py 출력 경로 확인)"
-            exit 1
+          if [[ "$MODE" == auto ]]; then
+            python scripts/build.py --protect-existing
+          else
+            python scripts/build.py $EMPTY
           fi
-      - name: 변경사항 커밋
+      - name: 포털 목록 갱신
+        if: steps.plan.outputs.action != 'skip'
+        run: python tools/build_manifest.py --no-nav
+      - name: 기사·본문·목록·RSS 일치 확인
+        env:
+          DAY: ${{ steps.plan.outputs.day }}
+        run: |
+          python tools/build_manifest.py --no-nav --check
+          python scripts/publication.py check --day "$DAY" $EMPTY
+          git diff --exit-code -- docs/index.html
+      - name: 오늘자 파일만 커밋
+        if: steps.plan.outputs.action != 'skip' && inputs.mode != 'test'
+        env:
+          DAY: ${{ steps.plan.outputs.day }}
         run: |
           git config user.name  "boho-daily-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs
+          git add -- "docs/daily/$DAY.html" docs/daily/index.html "docs/data/$DAY.json" \
+            docs/data/archive.json docs/data/manifest.json docs/rss.xml
           if git diff --staged --quiet; then
-            echo "변경 없음 - 커밋 생략"
-          else
-            git commit -m "publish: $(TZ=Asia/Seoul date +%Y-%m-%d) 보안이슈"
-            if ! git push; then
-              # 그사이 포털 목록 커밋 등이 먼저 올라간 경우: 최신을 받아 다시 푸시
-              if ! git pull --rebase --autostash origin main; then
-                python tools/build_manifest.py || true   # 충돌 난 목록 파일을 다시 생성
-                git add docs
-                GIT_EDITOR=true git rebase --continue
-              fi
-              git push
-            fi
+            echo "변경 없음"
+            exit 0
           fi
-      # 데일리 발행이 끝난 뒤에 포털 단계 실패를 알림 (빨간불 + 실패 메일)
-      - name: 포털 점검 결과
-        if: steps.portal.outcome == 'failure'
-        run: |
-          echo "::error::포털 목록 단계 실패 - '포털 목록 갱신' 로그 확인 (데일리는 이미 발행됨)"
-          exit 1
+          git commit -m "publish: $DAY 보안이슈"
+          # 다른 변경은 보존한다. 목록만 충돌하면 최신 main의 문서를 포함해 다시 만든다.
+          if ! git push origin HEAD:main; then
+            git fetch origin main
+            if ! git rebase origin/main; then
+              [[ "$(git diff --name-only --diff-filter=U)" == docs/data/manifest.json ]] || exit 1
+              python tools/build_manifest.py --no-nav
+              git add -- docs/data/manifest.json
+              GIT_EDITOR=true git rebase --continue
+            fi
+            python tools/build_manifest.py --no-nav --check
+            python scripts/publication.py check --day "$DAY" $EMPTY
+            git push origin HEAD:main
+          fi
+      - name: 운영 사이트 최신호 확인
+        if: inputs.mode != 'test'
+        env:
+          DAY: ${{ steps.plan.outputs.day }}
+        run: python scripts/publication.py live --day "$DAY" $EMPTY
