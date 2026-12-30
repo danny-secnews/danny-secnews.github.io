@@ -18,6 +18,12 @@
 
 ## 실행
 
+2026년 9월 4개 호의 후속 확인과 근거 링크는 `content/kisa-reviews.json`에서 관리합니다.
+기존 글의 발행일, 원래 집계 범위와 재확인 시점을 구분합니다.
+구형 3개 호는 `python tools/kisa/reviews.py`로 보완 구간만 반영합니다.
+9월 28일 호는 아래의 일반 렌더링 명령으로 본문과 보완 구간을 함께 생성합니다.
+항목별 출처와 조치, 완료 증빙이 모두 있는지 대조한 뒤 시험을 실행합니다.
+
 ```bash
 python tools/kisa/render.py 2026-09-28     # 한 호 렌더링 (--all: 전부, --stdout: 저장 없이 출력)
 python tools/kisa/validate.py              # 전부 검사 (주차를 주면 그 호만, --root DIR: 다른 작업 트리)

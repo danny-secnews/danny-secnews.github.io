@@ -1,8 +1,19 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>KISA 보호나라 보안공지 주간 리포트 (2026.09.21 ~ 09.27)</title><script src="../assets/site-nav.js" defer data-site-nav></script>
+<style>
+@media(max-width:520px){
+  table[width="760"]{table-layout:fixed}
+  table[width="760"]>tbody>tr>td{padding-left:12px!important;padding-right:12px!important}
+  td,th,p,h2,h3,div{overflow-wrap:anywhere;word-break:normal!important}
+  table[cellpadding="6"]>tbody>tr>td:first-child{width:60px!important}
+  table[cellpadding="7"],table[cellpadding="5"]{display:block;overflow-x:auto;max-width:100%}
+  table[cellpadding="7"]>tbody,table[cellpadding="5"]>tbody{display:table;min-width:460px;border-collapse:collapse}
+  h2{font-size:17px!important}
+}
+</style>
 </head>
 <body style="margin:0;padding:0;background:#F5F5F4;font-family:'Apple SD Gothic Neo','Malgun Gothic','맑은 고딕',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;">
-<div style="display:none;max-height:0;overflow:hidden;opacity:0;">KEV 10건 신규 — WordPress·F5·WSO2 인증 없이 장악, Check Point 지난 호 1건 악용 확인으로 변경.</div>
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;">9월 21~27일 KEV 등재 12건 재확인 · WordPress와 NetScaler 후속 조치</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#F5F5F4;"><tr><td align="center" style="padding:20px 6px;">
 <table role="presentation" width="760" cellpadding="0" cellspacing="0" style="max-width:760px;width:100%;background:#FFFFFF;border:1px solid #D1D5DB;">
 
@@ -16,10 +27,79 @@
   <p class="disclaimer" style="margin:0;border:1px solid #D1D5DB;border-left:4px solid #6B7280;background:#F9FAFB;padding:10px 14px;font-size:13px;line-height:1.7;color:#374151;word-break:keep-all;overflow-wrap:break-word;">본 페이지는 공개된 원문을 바탕으로 작성한 개인 정리 자료이며, 한국인터넷진흥원(KISA)의 공식 발행물이 아닙니다. 관련 원문은 <a href="https://www.boho.or.kr/kr/bbs/list.do?menuNo=205020&amp;bbsId=B0000133" style="color:#1F5FAD;text-decoration:underline;">보호나라 보안공지</a> 등 공식 출처에서 확인할 수 있습니다.</p>
 </td></tr>
 
+<!-- secnews-review-start -->
+<tr><td style="padding:0 clamp(10px,3vw,26px)"><section id="review" aria-labelledby="review-heading" style="background:#f3f8ff;border:1px solid #c9dcef;border-radius:12px;padding:clamp(12px,3vw,22px);margin:16px 0;color:#1c3553;font-size:14px;line-height:1.72;word-break:keep-all;overflow-wrap:anywhere">
+<div style="color:#1457a2;font-size:13px;font-weight:700">원문 재확인 &nbsp; <time data-report-field="reviewed" datetime="2026-12-30">2026-12-30</time></div>
+<h2 id="review-heading" style="font-size:19px;line-height:1.45;margin:6px 0 10px">WordPress 악용 이력 정정과 9월 27일 추가 등재</h2>
+<div data-report-field="target"><b>확인 대상</b> · 웹·전자상거래, 네트워크 장비, 협업 시스템 및 API 운영팀</div>
+<p data-report-field="action" style="margin:10px 0">CVE-2026-60137은 7월 21일에 이미 미국 CISA의 악용 확인 목록(KEV)에 올랐습니다. 초판의 미등재 표기를 바로잡았습니다. 9월 25일판 집계 이후 NetScaler 2건이 추가돼 9월 21~27일 신규 등재는 총 12건입니다. 여러 취약점을 한 제품으로 묶은 본문 항목 수와는 집계 단위가 다릅니다.</p>
+<div data-report-field="evidence" style="background:white;border-radius:7px;padding:10px 12px"><b>남길 증빙</b> · 동일 제품이라도 취약점마다 영향 조건과 조치 근거를 한 줄씩 기록하세요. 조치 전 노출 기간의 이상 징후와 패치 후 구동 상태는 별도로 검토합니다.</div>
+<details style="margin-top:12px" open>
+<summary style="cursor:pointer;color:#114d95;font-weight:bold;padding-bottom:9px">항목별 확인과 공식 원문 · 11개 항목</summary>
+<div style="border-top:1px solid #d8e3f1;padding:12px 0 6px">
+<strong style="color:#16365e">WordPress · 서로 다른 두 보안 수정</strong>
+<div>CVE-2026-60137은 7월 수정 건입니다. CVE-2026-87902의 7.1 계열은 7.1.2 미만이 영향 범위이고 7.1.2부터 수정됐습니다. 재확인한 KISA 표와 WordPress 권고가 일치합니다.</div>
+<div style="color:#34516a"><b>완료 확인</b> · 운영 사이트별 코어 버전, 두 수정의 반영 여부와 플러그인·테마 호환성 확인 결과를 보관합니다.</div>
+<div style="font-size:13px"><a data-report-field="source" href="https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=72196" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">KISA 9월 22일 ↗</a> &nbsp; <a data-report-field="source" href="https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-fpp7-x2x2-2mjf" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">WordPress 7/17 권고 ↗</a> &nbsp; <a data-report-field="source" href="https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=72197" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">KISA 9월 23일 ↗</a> &nbsp; <a data-report-field="source" href="https://wordpress.org/news/2026/09/wordpress-7-1-2-release/" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">WordPress 7.1.2 발표 ↗</a> &nbsp; <a data-report-field="source" href="https://wordpress.org/download/releases/" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">WordPress 배포 이력 ↗</a> &nbsp; <a data-report-field="source" href="https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">CISA KEV 원본 ↗</a></div></div>
+<div style="border-top:1px solid #d8e3f1;padding:12px 0 6px">
+<strong style="color:#16365e">NetScaler · 9월 27일 추가</strong>
+<div>CVE-2026-88771과 CVE-2026-88772가 추가됐습니다. KISA 후속 공지는 9월 29일입니다. 9월 장비 점검이 끝났어도 이후의 별도 공지까지 대조하세요.</div>
+<div style="color:#34516a"><b>완료 확인</b> · ADC·Gateway의 배포 방식, 빌드 계열과 모든 노드의 실제 버전을 확인합니다.</div>
+<div style="font-size:13px"><a data-report-field="source" href="https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=72201" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">KISA 후속 공지 ↗</a> &nbsp; <a data-report-field="source" href="https://support.citrix.com/external/article/CTX697096" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">Citrix CTX697096 ↗</a> &nbsp; <a data-report-field="source" href="https://support.citrix.com/external/article/CTX697390/" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">Citrix 후속 공지 ↗</a></div></div>
+<div style="border-top:1px solid #d8e3f1;padding:12px 0 6px">
+<strong style="color:#16365e">Check Point · 서버와 게이트웨이 분리</strong>
+<div>9월 23일 공지의 CVE-2026-93616은 관리·로그 서버 등과 관련됩니다. R82.10은 Take 45, R82는 Take 127, R81.20은 Take 170이 당시 기준입니다. 게이트웨이의 CVE-2026-85102는 9월 18일 공지를 확인하세요.</div>
+<div style="color:#34516a"><b>완료 확인</b> · 역할별 제품군과 핫픽스 적용 이력을 나눕니다. R82.20은 전용 보안 핫픽스 적용 여부를 확인하세요.</div>
+<div style="font-size:13px"><a data-report-field="source" href="https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=72198" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">KISA 관리 서버 ↗</a> &nbsp; <a data-report-field="source" href="https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=72192" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">KISA 게이트웨이 ↗</a></div></div>
+<div style="border-top:1px solid #d8e3f1;padding:12px 0 6px">
+<strong style="color:#16365e">F5 BIG-IP APM</strong>
+<div>CVE-2026-94127은 APM 접근 정책과 OAuth 프로필 구성을 확인한 뒤 해당 계열의 수정판을 대조하세요. 제조사 포털에서 보안 공지 K000162605를 확인할 수 있습니다.</div>
+<div style="color:#34516a"><b>완료 확인</b> · 서비스별 정책 연결 상태와 운영·대기 장비의 빌드 대조 결과를 기록합니다.</div>
+<div style="font-size:13px"><a data-report-field="source" href="https://my.f5.com/manage/s/article/K000162605" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">F5 K000162605 ↗</a> &nbsp; <a data-report-field="source" href="https://www.cve.org/CVERecord?id=CVE-2026-94127" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">CVE 공식 기록 ↗</a></div></div>
+<div style="border-top:1px solid #d8e3f1;padding:12px 0 6px">
+<strong style="color:#16365e">WSO2 · API 관리 제품</strong>
+<div>CVE-2026-5430에 대해 API Manager, API Control Plane, Traffic Manager, Universal Gateway는 제품별 수정 기준이 다릅니다. 버전 번호 외에 업데이트 수준도 확인하세요.</div>
+<div style="color:#34516a"><b>완료 확인</b> · 클러스터 노드마다 제품명·버전·업데이트 수준을 해당 공지의 행과 대조합니다.</div>
+<div style="font-size:13px"><a data-report-field="source" href="https://security.docs.wso2.com/en/latest/security-announcements/security-advisories/2026/WSO2-2026-5328/" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">WSO2-2026-5328 ↗</a></div></div>
+<div style="border-top:1px solid #d8e3f1;padding:12px 0 6px">
+<strong style="color:#16365e">Arista VeloCloud Orchestrator</strong>
+<div>CVE-2026-93952에 대해 자체 운영 환경은 영향받는 계열과 권고된 전환 계열을 구분합니다. 서비스형은 제공사의 적용 확인을 받으세요.</div>
+<div style="color:#34516a"><b>완료 확인</b> · 자체 운영은 적용 버전과 변경 기록을, 위탁 운영은 조치 확인서와 확인일을 남깁니다.</div>
+<div style="font-size:13px"><a data-report-field="source" href="https://www.arista.com/en/support/advisories-notices/security-advisory/24765-security-advisory-0183" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">Arista 보안 권고 0183 ↗</a></div></div>
+<div style="border-top:1px solid #d8e3f1;padding:12px 0 6px">
+<strong style="color:#16365e">MikroTik RouterOS</strong>
+<div>이 호의 대상은 CVE-2026-67279입니다. 10월 6일 제조사 정정은 함께 공지한 CVE-2026-67278의 수정 누락에 관한 내용입니다. 두 건의 수정 이력을 따로 대조하세요.</div>
+<div style="color:#34516a"><b>완료 확인</b> · 운영 장비의 업데이트 채널과 실제 버전을 기록하고 보완판 적용 여부를 확인합니다.</div>
+<div style="font-size:13px"><a data-report-field="source" href="https://mikrotik.com/supportsec/september-2026-vulnerability" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">MikroTik 9월 공지·10/6 정정 ↗</a></div></div>
+<div style="border-top:1px solid #d8e3f1;padding:12px 0 6px">
+<strong style="color:#16365e">Microsoft SharePoint Server</strong>
+<div>CVE-2026-65660의 수정 이력은 에디션별로 구분합니다. 8월 업데이트 문서는 해당 수정의 근거이며 운영 환경에서는 지원 여부와 후속 보안 업데이트를 함께 확인합니다.</div>
+<div style="color:#34516a"><b>완료 확인</b> · 팜에 속하는 모든 서버의 패치 수준과 구성 작업 결과를 기록합니다.</div>
+<div style="font-size:13px"><a data-report-field="source" href="https://support.microsoft.com/en-us/servicing/office/hotfix/sharepoint/5002905" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">2016 · KB5002905 ↗</a> &nbsp; <a data-report-field="source" href="https://support.microsoft.com/en-us/servicing/office/hotfix/sharepoint/5002894" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">2019 · KB5002894 ↗</a> &nbsp; <a data-report-field="source" href="https://support.microsoft.com/en-us/servicing/office/hotfix/sharepoint/5002893" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">Subscription Edition · KB5002893 ↗</a></div></div>
+<div style="border-top:1px solid #d8e3f1;padding:12px 0 6px">
+<strong style="color:#16365e">Adobe Commerce · Magento</strong>
+<div>CVE-2026-71362는 9월 24일 KEV에 등재됐고 9월 29일 KISA 공지가 나왔습니다. 9월 7일 호의 별도 수정인 CVE-2026-75650과 구분하세요.</div>
+<div style="color:#34516a"><b>완료 확인</b> · 상점별 패키지와 B2B 확장 모듈을 구분해 두 보안 수정의 적용 기록을 남깁니다.</div>
+<div style="font-size:13px"><a data-report-field="source" href="https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=72200" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">KISA 후속 공지 ↗</a> &nbsp; <a data-report-field="source" href="https://helpx.adobe.com/security/products/magento/apsb26-92.html" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">Adobe APSB26-92 ↗</a> &nbsp; <a data-report-field="source" href="https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-40380" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">Adobe 적용 안내 ↗</a></div></div>
+<div style="border-top:1px solid #d8e3f1;padding:12px 0 6px">
+<strong style="color:#16365e">Zyxel GS1900</strong>
+<div>CVE-2026-7273은 모델별 펌웨어 식별자가 다릅니다. 한 장비의 해결 버전을 다른 모델의 기준으로 사용하지 마세요.</div>
+<div style="color:#34516a"><b>완료 확인</b> · 세부 모델명과 펌웨어 식별자, 재부팅 후 구동 버전을 장비별로 기록합니다.</div>
+<div style="font-size:13px"><a data-report-field="source" href="https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-stack-based-buffer-overflow-vulnerability-in-gs1900-series-switches-06-16-2026" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">Zyxel GS1900 보안 공지 ↗</a> &nbsp; <a data-report-field="source" href="https://www.cve.org/CVERecord?id=CVE-2026-7273" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">CVE 공식 기록 ↗</a></div></div>
+<div style="border-top:1px solid #d8e3f1;padding:12px 0 6px">
+<strong style="color:#16365e">Linux 커널 · 이전 호 후속 확인</strong>
+<div>9월 18일 KEV에 등재된 3건이 21일 KISA에 공지됐습니다. 이전 호에서 조치를 시작한 서버는 미완료 내역을 이어서 확인하세요.</div>
+<div style="color:#34516a"><b>완료 확인</b> · 서버와 컨테이너 호스트별로 실행 중인 커널과 배포판의 보안 수정 적용 기록을 비교합니다.</div>
+<div style="font-size:13px"><a data-report-field="source" href="https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=72195" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">KISA 공지 ↗</a></div></div>
+</details>
+<p style="margin:8px 0 0;border-top:1px solid #c9dcef;padding-top:12px;color:#405872;font-size:13px">
+<b>아래는 발행 당시의 기록입니다.</b> 당시의 버전과 기한은 이력으로 보관합니다. 실제 적용 시 제조사의 최신 지원 범위를 확인하세요. 완료 증빙은 SecNews의 실무 제안입니다. 미국 CISA의 조치 기한을 국내 법정 기한으로 적용하지 마세요.</p>
+</section></td></tr>
+<!-- secnews-review-end -->
 <tr><td style="padding:22px 26px 4px;">
   <h2 style="margin:0 0 12px;font-size:17px;color:#1E3A5F;border-left:4px solid #1E3A5F;padding-left:10px;">1. 한눈에 보기</h2>
   <p style="margin:0 0 11px;font-size:14.5px;line-height:1.78;color:#1F2937;word-break:keep-all;">
-    대상 기간에 보호나라 보안공지 <b>4건(#2545~#2548)</b>이 게시됐고, 같은 기간 CISA 악용 확인 목록(KEV)에 <b>10건</b>이 신규 등재됐습니다.
+    대상 기간에 보호나라 보안공지 <b>4건(#2545~#2548)</b>이 게시됐고, 초판에서 사용한 9월 25일자 CISA 악용 확인 목록(KEV)에는 <b>당시 10건</b>이 신규 등재됐습니다. 이후 27일에 2건이 추가됐습니다.
     중복 2건을 제외하면 점검 대상은 <b>12건</b>이며, 이 중 2건은 지난 호 수록분이라 <b>이번 호 신규는 10건</b>입니다.
     이번 주는 <b>보호나라 공지보다 KEV 쪽이 훨씬 무겁습니다</b> — 신규 10건 중 8건이 KEV에서만 확인됐습니다.
   </p>
@@ -111,7 +191,7 @@
     <tr>
       <td style="border:1px solid #D1D5DB;word-break:keep-all;"><b>WordPress</b><br><span style="color:#6B7280;">KISA #2546</span></td>
       <td style="border:1px solid #D1D5DB;word-break:keep-all;"><b>CVE-2026-60137</b><br><span style="color:#6B7280;">WP_Query SQL 인젝션</span><br><span style="color:#6B7280;">▸ 6.8.0~6.8.5 · 6.9.0~6.9.4 · 7.0.0~7.0.1</span></td>
-      <td style="border:1px solid #D1D5DB;text-align:center;word-break:keep-all;"><b>보통</b><br><span style="color:#6B7280;">벤더 Moderate</span><br>○ 보고 없음</td>
+      <td style="border:1px solid #D1D5DB;text-align:center;word-break:keep-all;"><b>보통</b><br><span style="color:#6B7280;">벤더 Moderate</span><br>● KEV 7/21 등재</td>
       <td style="border:1px solid #D1D5DB;text-align:center;word-break:keep-all;">이번 주</td>
     </tr>
     <tr style="background:#F3F4F6;">
@@ -149,7 +229,7 @@
       <span style="color:#6B7280;">4.7.37 · 4.8.32 · 4.9.33 · 5.0.29 · 5.1.26 · 5.2.28 · 5.3.25 · 5.4.23 · 5.5.22 · 5.6.21 · 5.7.19 · 5.8.17 · 5.9.18 ·
       6.0.16 · 6.1.14 · 6.2.13 · 6.3.12 · 6.4.12 · 6.5.12 · 6.6.9 · 6.7.9 · 6.8.10 · 6.9.9 · 7.0.6 · <b>7.1.2</b></span><br>
       벤더 권고에 <b>우회책 기재가 없습니다.</b><br>
-      <span style="font-size:12px;color:#6B7280;">※ 보호나라 #2547 표에서는 영향 범위 상한이 7.1.2로 취득됐으나, 벤더 권고는 영향 <b>7.1.1까지</b>·해결 <b>7.1.2</b>로 기재하고 있어 같은 값이 양쪽에 나타납니다. 위 버전은 <b>벤더 공식 권고를 기준</b>으로 적었습니다. 어느 쪽이 옳은지는 단정하지 않습니다.</span>
+      <span style="font-size:12px;color:#6B7280;">※ KISA 표와 제조사 권고에서 7.1 계열의 <b>7.1.2 미만 영향, 7.1.2부터 수정</b>을 재확인했습니다.</span>
     </td></tr>
     <tr><td valign="top" style="color:#6B7280;font-weight:700;">조치 적용 확인</td><td style="word-break:keep-all;">
       ① 관리자 화면 <i>알림판 &gt; 업데이트</i> 또는 <i>도구 &gt; 사이트 건강 &gt; 정보</i>에서 WordPress 버전이 해당 브랜치의 수정 버전 이상인지 확인합니다.<br>
@@ -257,8 +337,8 @@
       <b>CVE-2026-93616</b> — 보호나라 #2548 표 기준 계열별 수정 사항입니다.<br>
       · R82.20 → <b>Security Hotfix</b> 적용<br>
       · R82.10 → <b>Jumbo Hotfix Take 45 이상</b><br>
-      · R82 · R81.20 → 계열별 지정 Hotfix / Jumbo Hotfix Take 적용<br>
-      <span style="color:#6B7280;">R82·R81.20의 정확한 Take 값은 <b>[미확인]</b>입니다. Check Point 지원 문서 sk1000171이 자동 조회를 차단해 원문을 확인하지 못했습니다. 보호나라 #2548 표 또는 sk1000171을 직접 확인해 주십시오.</span><br><br>
+      · R82 → <b>Jumbo Hotfix Take 127 이상</b> · R81.20 → <b>Take 170 이상</b><br>
+      <span style="color:#6B7280;">2026-12-30 보완 · 상단의 KISA 9월 23일 표에서 CVE-2026-93616의 계열별 수정 기준을 확인했습니다.</span><br><br>
       <b>CVE-2026-85102</b> — 지난 호에 실은 값을 그대로 적용합니다.
       계열별 <b>Jumbo Hotfix Take</b>(R82.10 → 44 / R82 → 126 / R81.20 → 166 이상)와 Spark Firewall 항목이 해당합니다.
       지난 호에 적은 대로 <b>LivePatch와 Jumbo Hotfix는 서로 다른 적용 수단</b>이므로 두 값을 모두 충족해야 합니다.
@@ -274,7 +354,7 @@
       벤더가 공개한 공격자 IP 5개 대조(sk185169). Check Point 관리 서버를 운영 중이면 이 점검을 아직 하지 않았을 경우 함께 수행하시기 바랍니다.
     </td></tr>
     <tr><td valign="top" style="color:#6B7280;font-weight:700;">출처</td><td style="font-size:12px;color:#6B7280;word-break:break-word;">
-      KISA 보호나라 보안공지 #2548 (2026-09-23) · CISA KEV(dateAdded 2026-09-22, CVE-2026-93616 · CVE-2026-85102) · Check Point sk1000171 (미열람 — 자동 조회 차단) · 지난 호 수록분(보호나라 #2543)
+      KISA 9월 23일 공지(CVE-2026-93616) · 9월 18일 공지(CVE-2026-85102) · CISA KEV(두 건 모두 9월 22일 등재) · Check Point sk1000171(제조사 본문 열람 제한)
     </td></tr>
   </table>
 </td></tr>
@@ -436,13 +516,13 @@
 
 <tr><td style="padding:14px 26px 4px;border-top:1px dashed #D1D5DB;">
   <h3 style="margin:0 0 3px;font-size:15px;color:#1E3A5F;">3-10. WordPress — CVE-2026-60137</h3>
-  <div style="font-size:12px;color:#6B7280;margin-bottom:9px;">보통 · 벤더 Moderate · 보고 없음 &nbsp;|&nbsp; KISA #2546(9/22 게시) · KEV 미등재</div>
+  <div style="font-size:12px;color:#6B7280;margin-bottom:9px;">벤더 Moderate · 악용 확인 &nbsp;|&nbsp; KISA 9/22 게시 · KEV 7/21 등재</div>
   <table role="presentation" width="100%" cellpadding="6" cellspacing="0" style="font-size:13px;line-height:1.72;color:#1F2937;">
     <tr><td width="76" valign="top" style="color:#6B7280;font-weight:700;">상황</td><td style="word-break:keep-all;">
       <code style="word-break:break-all;">WP_Query</code>의 <code style="word-break:break-all;">author__not_in</code> 파라미터 처리에서 SQL 인젝션이 가능합니다.
       벤더 등급은 <b>Moderate</b>이고 CVSS는 권고에 기재되어 있지 않습니다.<br>
       벤더는 <b>6.9 이상에서 REST API 배치 라우트 혼동 결함과 함께 엮이면 원격 코드 실행까지 이어질 수 있다</b>고 적고 있습니다. 단독으로는 등급이 높지 않으나 조합 조건이 붙는 건입니다.<br>
-      악용 보고는 확인되지 않았고 KEV에도 등재되지 않았습니다. 3-1의 CVE-2026-87902와는 <b>다른 건</b>이므로 두 건을 모두 확인해야 합니다.
+      <b>정정 2026-12-30</b> · 7월 21일에 이미 KEV에 등재된 사실을 확인했습니다. 3-1의 CVE-2026-87902와는 <b>다른 건</b>이므로 두 건을 모두 확인해야 합니다.
     </td></tr>
     <tr><td valign="top" style="color:#6B7280;font-weight:700;">조치</td><td style="word-break:keep-all;">
       · 6.8.0 ~ 6.8.5 → <b>6.8.6</b> &nbsp;·&nbsp; 6.9.0 ~ 6.9.4 → <b>6.9.5</b> &nbsp;·&nbsp; 7.0.0 ~ 7.0.1 → <b>7.0.2</b><br>
@@ -453,7 +533,7 @@
       3-1과 동일합니다 — 관리자 화면에서 실제 버전 값을 확인하고, 멀티사이트·다수 인스턴스는 사이트별로 각각 확인합니다.
     </td></tr>
     <tr style="background:#F3F6FA;"><td valign="top" style="color:#6B7280;font-weight:700;">침해 흔적 확인</td><td style="word-break:keep-all;">
-      <b>벤더가 공식 확인 방법을 제공하지 않습니다 — [미확인].</b> 악용 보고가 없는 건이지만, 확인 방법이 없다는 것이 침해가 없다는 뜻은 아닙니다.
+      <b>벤더가 공식 확인 방법을 제공하지 않습니다 — [미확인].</b> 악용이 확인됐으므로 영향 기간의 접근 기록과 예외 동작을 함께 검토하세요.
     </td></tr>
     <tr><td valign="top" style="color:#6B7280;font-weight:700;">출처</td><td style="font-size:12px;color:#6B7280;word-break:break-word;">
       WordPress 보안권고 GHSA-fpp7-x2x2-2mjf · KISA 보호나라 보안공지 #2546 (2026-09-22)
@@ -563,14 +643,14 @@
 
   <p style="margin:0 0 9px;font-size:13px;line-height:1.75;color:#1F2937;word-break:keep-all;">
     <b>집계 기준</b> — KISA는 게시판 게시일, CISA KEV는 <code style="word-break:break-all;">dateAdded</code> 기준입니다. 대상 기간은 2026-09-21 00:00 ~ 09-27 24:00(KST)입니다.
-    기간 내 KISA 공지 <b>4건(#2545~#2548)</b>, KEV 신규 등재 <b>10건</b>이며,
+    기간 내 KISA 공지 <b>4건(#2545~#2548)</b>, 9월 25일판 기준 KEV 신규 등재 <b>10건</b>이며,
     CVE 중복 2건(CVE-2026-93616 · CVE-2026-87902 — KISA ↔ KEV)을 하나로 묶어 점검 대상 12건, 이 중 지난 호 수록분 2건을 제외한 <b>신규 10건</b>을 본문에 실었습니다.
     이번 주는 특정 제품·CVE에 연결되지 않는 <b>일반 공지가 없어 제외 항목이 없습니다.</b>
   </p>
 
   <div style="margin:0 0 9px;padding:11px 13px;background:#F3F6FA;border-left:3px solid #1E3A5F;font-size:13px;line-height:1.75;color:#1F2937;word-break:keep-all;">
     <b>수집 경로를 교체했습니다.</b> 지금까지 참조하던 KEV 공식 데이터 경로가 <b>9월 18일자(등재 1,716건)에서 9일간 갱신되지 않아</b>,
-    이번 주 등재분이 한 건도 보이지 않는 상태였습니다. 경로를 바꿔 재조회한 결과 <b>9월 25일자(1,726건)</b>를 확보했고, 증가분 10건이 이번 주 등재분과 정확히 일치했습니다.
+    이번 주 등재분이 한 건도 보이지 않는 상태였습니다. 경로를 바꿔 재조회한 결과 <b>9월 25일자(1,726건)</b>를 확보했고, 9월 25일까지의 증가분은 10건이었습니다.
     기존 경로만 보았다면 이번 호의 신규 10건 중 8건을 놓칠 뻔했습니다. 다음 호부터는 <b>조회한 카탈로그 판본 날짜가 발행일에 가까운지</b>를 먼저 확인합니다.
   </div>
 
@@ -580,8 +660,8 @@
   </p>
 
   <p style="margin:0 0 9px;font-size:13px;line-height:1.75;color:#1F2937;word-break:keep-all;">
-    <b>원문 표기 차이</b> — 보호나라 #2547(WordPress)의 영향 범위 상한과 벤더 권고의 해결 버전이 모두 7.1.2로 나타났습니다.
-    벤더 공식 권고(영향 7.1.1까지 · 해결 7.1.2)를 기준으로 적었으며, 어느 쪽이 옳은지는 단정하지 않고 차이가 있었다는 사실만 기록합니다.
+    <b>원문 재확인 2026-12-30</b> · KISA 9월 23일 공지에서 7.1 계열의 영향 범위와 수정 버전을 다시 대조했습니다.
+    7.1.2 미만에 영향이 있고 7.1.2에서 수정됐다는 제조사 권고와 일치합니다.
   </p>
 
   <p style="margin:0 0 9px;font-size:13px;line-height:1.75;color:#1F2937;word-break:keep-all;">
@@ -594,17 +674,17 @@
     <tr><td style="border:1px solid #D1D5DB;word-break:keep-all;">Arista VeloCloud</td><td style="border:1px solid #D1D5DB;word-break:keep-all;">CVSS · 영향/해결 버전 · 인증 필요 여부 · IoC</td><td style="border:1px solid #D1D5DB;word-break:keep-all;">Arista 보안 권고</td></tr>
     <tr><td style="border:1px solid #D1D5DB;word-break:keep-all;">Zyxel GS1900</td><td style="border:1px solid #D1D5DB;word-break:keep-all;">CVSS · 영향 모델/펌웨어 · 해결 버전 · IoC</td><td style="border:1px solid #D1D5DB;word-break:keep-all;">Zyxel 보안 권고</td></tr>
     <tr><td style="border:1px solid #D1D5DB;word-break:keep-all;">Adobe Commerce</td><td style="border:1px solid #D1D5DB;word-break:keep-all;">CVSS · 영향/해결 버전 · 패치 식별자</td><td style="border:1px solid #D1D5DB;word-break:keep-all;">Adobe 보안 공지</td></tr>
-    <tr><td style="border:1px solid #D1D5DB;word-break:keep-all;">Check Point</td><td style="border:1px solid #D1D5DB;word-break:keep-all;">R82·R81.20의 93616 수정 Take 값 · Hotfix Take 확인 절차(지난 호 이월)</td><td style="border:1px solid #D1D5DB;word-break:keep-all;">sk1000171 · 지원 포털</td></tr>
+    <tr><td style="border:1px solid #D1D5DB;word-break:keep-all;">Check Point</td><td style="border:1px solid #D1D5DB;word-break:keep-all;">R82·R81.20의 수정 기준은 3-4에 보완했습니다. 장비별 설치 상태 확인 절차는 지원 포털에서 대조하세요.</td><td style="border:1px solid #D1D5DB;word-break:keep-all;">sk1000171 · 지원 포털</td></tr>
     <tr><td style="border:1px solid #D1D5DB;word-break:keep-all;">F5 BIG-IP</td><td style="border:1px solid #D1D5DB;word-break:keep-all;">공식 권고 원문 · 버전/핫픽스 확인 절차 · IoC</td><td style="border:1px solid #D1D5DB;word-break:keep-all;">K000162605</td></tr>
     <tr><td style="border:1px solid #D1D5DB;word-break:keep-all;">MikroTik</td><td style="border:1px solid #D1D5DB;word-break:keep-all;">CVE-2026-67279 단독의 CVSS·영향 버전·수정 버전</td><td style="border:1px solid #D1D5DB;word-break:keep-all;">MikroTik 보안 권고</td></tr>
     <tr><td style="border:1px solid #D1D5DB;word-break:keep-all;">WSO2</td><td style="border:1px solid #D1D5DB;word-break:keep-all;">제품·버전별 요구 업데이트 레벨 상세 · 확인 절차</td><td style="border:1px solid #D1D5DB;word-break:keep-all;">WSO2 Updates 문서</td></tr>
     <tr><td style="border:1px solid #D1D5DB;word-break:keep-all;">SharePoint</td><td style="border:1px solid #D1D5DB;word-break:keep-all;">버전별 KB 번호 · 빌드 기준값</td><td style="border:1px solid #D1D5DB;word-break:keep-all;">MSRC 업데이트 가이드</td></tr>
-    <tr><td style="border:1px solid #D1D5DB;word-break:keep-all;">Citrix NetScaler</td><td style="border:1px solid #D1D5DB;word-break:keep-all;">CVE-2026-88771 · CVE-2026-88772가 KEV 신규 등재로 보고되나 <b>조회한 공식 카탈로그(9/25자)에 없음</b> — 등재일 미확정</td><td style="border:1px solid #D1D5DB;word-break:keep-all;">다음 호에서 재확인</td></tr>
+    <tr><td style="border:1px solid #D1D5DB;word-break:keep-all;">Citrix NetScaler</td><td style="border:1px solid #D1D5DB;word-break:keep-all;">CVE-2026-88771 · CVE-2026-88772는 <b>9월 27일 KEV 등재</b> 확인</td><td style="border:1px solid #D1D5DB;word-break:keep-all;">상단 재확인 자료 참조</td></tr>
     <tr><td style="border:1px solid #D1D5DB;word-break:keep-all;">리눅스 커널 3건</td><td style="border:1px solid #D1D5DB;word-break:keep-all;">배포판별 해결 커널 버전 · 침해 확인 방법(지난 호 이월)</td><td style="border:1px solid #D1D5DB;word-break:keep-all;">각 배포판 CVE 페이지</td></tr>
   </table>
 
   <p style="margin:11px 0 0;font-size:12.5px;line-height:1.75;color:#6B7280;word-break:keep-all;">
-    ※ 대상 기간 마지막 이틀(9/26~9/27)은 조회한 KEV 카탈로그 판본(9/25자) 이후 구간이라, 해당 기간 신규 등재가 있었다면 이번 호에 반영되지 않았을 수 있습니다. 다음 호에서 재확인합니다.
+    ※ 초판은 9월 25일자 KEV를 사용했습니다. 12월 29일판으로 재집계한 주간 신규 등재는 총 12건입니다.
   </p>
 </td></tr>
 

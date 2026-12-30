@@ -1,5 +1,17 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>KISA 보호나라 보안공지 주간 리포트 (2026.09.14 ~ 09.20)</title><script src="../assets/site-nav.js" defer data-site-nav></script>
+<style>
+@media(max-width:520px){
+  table[width="760"],table[cellpadding="6"]{table-layout:fixed}
+  table[cellpadding="6"]>tbody>tr>td{display:block;width:auto!important}
+  table[width="760"]>tbody>tr>td{padding-left:12px!important;padding-right:12px!important}
+  td,th,p,h2,h3,div{overflow-wrap:anywhere;word-break:normal!important}
+  table[cellpadding="6"]>tbody>tr>td:first-child{padding-bottom:0}
+  table[cellpadding="7"],table[cellpadding="5"]{display:block;overflow-x:auto;max-width:100%}
+  table[cellpadding="7"]>tbody,table[cellpadding="5"]>tbody{display:table;min-width:460px;border-collapse:collapse}
+  h2{font-size:17px!important}
+}
+</style>
 </head>
 <body style="margin:0;padding:0;background:#F5F5F4;font-family:'Apple SD Gothic Neo','Malgun Gothic','맑은 고딕',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;">
 <div style="display:none;max-height:0;overflow:hidden;opacity:0;">보안공지 5건 중 4건 악용 확인 — Cisco 2건·Check Point 즉시, 리눅스 커널 3건 KEV 기한 오늘(9/21).</div>
@@ -16,6 +28,65 @@
   <p class="disclaimer" style="margin:0;border:1px solid #D1D5DB;border-left:4px solid #6B7280;background:#F9FAFB;padding:10px 14px;font-size:13px;line-height:1.7;color:#374151;word-break:keep-all;overflow-wrap:break-word;">본 페이지는 공개된 원문을 바탕으로 작성한 개인 정리 자료이며, 한국인터넷진흥원(KISA)의 공식 발행물이 아닙니다. 관련 원문은 <a href="https://www.boho.or.kr/kr/bbs/list.do?menuNo=205020&amp;bbsId=B0000133" style="color:#1F5FAD;text-decoration:underline;">보호나라 보안공지</a> 등 공식 출처에서 확인할 수 있습니다.</p>
 </td></tr>
 
+<!-- secnews-review-start -->
+<tr><td style="padding:0 clamp(10px,3vw,26px)"><section id="review" aria-labelledby="review-heading" style="background:#f3f8ff;border:1px solid #c9dcef;border-radius:12px;padding:clamp(12px,3vw,22px);margin:16px 0;color:#1c3553;font-size:14px;line-height:1.72;word-break:keep-all;overflow-wrap:anywhere">
+<div style="color:#1457a2;font-size:13px;font-weight:700">원문 재확인 &nbsp; <time data-report-field="reviewed" datetime="2026-12-30">2026-12-30</time></div>
+<h2 id="review-heading" style="font-size:19px;line-height:1.45;margin:6px 0 10px">Cisco 메일 장비의 추가 수정과 Check Point 후속 등재</h2>
+<div data-report-field="target"><b>확인 대상</b> · 네트워크 인증·메일 보안 담당자, 서버·호스팅·단말 운영자</div>
+<p data-report-field="action" style="margin:10px 0">메일 장비는 9월에 권고된 빌드라도 추가 확인이 필요합니다. 당시 미확인으로 분류한 Check Point 항목도 9월 22일에 악용 확인 목록에 올랐습니다. 9월 14~20일 KEV 신규 등재는 7건이며 그 이후의 변경은 아래에 따로 표시했습니다.</p>
+<div data-report-field="evidence" style="background:white;border-radius:7px;padding:10px 12px"><b>남길 증빙</b> · 제품명과 버전만 적은 항목은 실제 실행 중인 엔진·정책·서버 역할을 추가로 확인하세요. 미해당인 경우에도 판단에 사용한 구성과 확인일을 기록합니다.</div>
+<details style="margin-top:12px" open>
+<summary style="cursor:pointer;color:#114d95;font-weight:bold;padding-bottom:9px">항목별 확인과 공식 원문 · 9개 항목</summary>
+<div style="border-top:1px solid #d8e3f1;padding:12px 0 6px">
+<strong style="color:#16365e">Cisco Secure Email Gateway · 추가 수정</strong>
+<div>Cisco가 10월 31일 15.5.5-014에 대한 수정본을 갱신했습니다. 이 빌드는 CVE-2026-76461 대응을 위해 Retro Remediation Engine 4.0.2 이상인지 확인해야 합니다.</div>
+<div style="color:#34516a"><b>완료 확인</b> · 각 메일 장비의 AsyncOS와 엔진 버전을 한 쌍으로 남기고 정상 메일 처리 여부를 확인합니다.</div>
+<div style="font-size:13px"><a data-report-field="source" href="https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=72193" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">KISA 공지 ↗</a> &nbsp; <a data-report-field="source" href="https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-inj-2bLVGmhX" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">Cisco 개정 권고 ↗</a></div></div>
+<div style="border-top:1px solid #d8e3f1;padding:12px 0 6px">
+<strong style="color:#16365e">Cisco ISE·ISE-PIC</strong>
+<div>CVE-2026-76460의 최초 수정 패치는 3.1부터 3.5까지 각각 12·11·12·7·4입니다. 3.0은 지원 중인 계열로 전환하세요.</div>
+<div style="color:#34516a"><b>완료 확인</b> · 관리·정책 서비스 등 역할별 노드의 릴리스와 패치 번호를 각각 비교합니다.</div>
+<div style="font-size:13px"><a data-report-field="source" href="https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=72193" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">KISA 공지 ↗</a> &nbsp; <a data-report-field="source" href="https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ISE-ABP-VNSW7Tn5" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">Cisco ISE 9/16 권고 ↗</a></div></div>
+<div style="border-top:1px solid #d8e3f1;padding:12px 0 6px">
+<strong style="color:#16365e">Check Point · 9월 22일 등재 확인</strong>
+<div>9월 18일 공지에 포함된 CVE-2026-85102가 이후 KEV에 등재됐습니다. 게이트웨이의 수정 여부와 관리 서버용 별도 패치 여부를 나눠 확인하세요.</div>
+<div style="color:#34516a"><b>완료 확인</b> · 장비 역할·릴리스·핫픽스 번호를 남깁니다. Spark 등 적용 경계가 불명확한 제품은 제조사 확인 결과를 첨부합니다.</div>
+<div style="font-size:13px"><a data-report-field="source" href="https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=72192" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">KISA 공지 ↗</a> &nbsp; <a data-report-field="source" href="https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">CISA KEV 원본 ↗</a></div></div>
+<div style="border-top:1px solid #d8e3f1;padding:12px 0 6px">
+<strong style="color:#16365e">Gitea</strong>
+<div>CVE-2026-60004의 영향 범위는 1.17 이상 1.27.1 미만입니다. 자체 구축 환경과 배포용 이미지에 포함된 버전도 대조합니다.</div>
+<div style="color:#34516a"><b>완료 확인</b> · 운영 이미지 식별자와 서비스의 실행 버전, 교체 뒤 기존 인스턴스 잔존 여부를 확인합니다.</div>
+<div style="font-size:13px"><a data-report-field="source" href="https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=72188" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">KISA 공지 ↗</a> &nbsp; <a data-report-field="source" href="https://github.com/go-gitea/gitea/security/advisories/GHSA-rcr6-4jqh-j84m" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">Gitea 권고 ↗</a></div></div>
+<div style="border-top:1px solid #d8e3f1;padding:12px 0 6px">
+<strong style="color:#16365e">Linux · 9월 21일 후속 공지</strong>
+<div>CVE-2025-39682, CVE-2025-39964, CVE-2026-53266은 9월 18일 KEV에 등재됐고 KISA는 21일에 공지했습니다. 배포판별 수정 반영 상태를 따로 확인하세요.</div>
+<div style="color:#34516a"><b>완료 확인</b> · 아래 Debian·Ubuntu 자료는 예시입니다. 실제 배포판 기준으로 세 항목별 패키지와 구동 커널을 기록합니다.</div>
+<div style="font-size:13px"><a data-report-field="source" href="https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=72195" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">KISA 공지 ↗</a> &nbsp; <a data-report-field="source" href="https://security-tracker.debian.org/tracker/CVE-2025-39682" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">Debian CVE-2025-39682 ↗</a> &nbsp; <a data-report-field="source" href="https://ubuntu.com/security/CVE-2025-39964" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">Ubuntu CVE-2025-39964 ↗</a> &nbsp; <a data-report-field="source" href="https://ubuntu.com/security/CVE-2026-53266" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">Ubuntu CVE-2026-53266 ↗</a></div></div>
+<div style="border-top:1px solid #d8e3f1;padding:12px 0 6px">
+<strong style="color:#16365e">Acronis Backup · 플러그인과 확장</strong>
+<div>CVE-2026-87886 검토 시 백업 서버와 호스팅 패널의 확장을 구분합니다. DirectAdmin의 버전 기준을 다른 패널에 그대로 적용하지 마세요.</div>
+<div style="color:#34516a"><b>완료 확인</b> · 패널별 확장 모듈명과 설치 버전, 정상 백업·복원 시험 결과를 남깁니다. 제조사 원문은 동적 페이지입니다.</div>
+<div style="font-size:13px"><a data-report-field="source" href="https://security-advisory.acronis.com/advisories/SEC-10986" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">Acronis SEC-10986 ↗</a> &nbsp; <a data-report-field="source" href="https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">CISA KEV 원본 ↗</a></div></div>
+<div style="border-top:1px solid #d8e3f1;padding:12px 0 6px">
+<strong style="color:#16365e">Google Pixel</strong>
+<div>Pixel 9월 공지에서 적용 기준은 보안 패치 수준 2026-09-05입니다. 현재 지원되는 기기라면 이후 제공된 보안 업데이트도 확인하세요.</div>
+<div style="color:#34516a"><b>완료 확인</b> · 기기 모델과 패치 수준을 기록하고 지원이 끝난 기기는 교체 계획으로 분리합니다.</div>
+<div style="font-size:13px"><a data-report-field="source" href="https://source.android.com/docs/security/bulletin/pixel/2026/2026-09-01" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">Pixel 9월 업데이트 공지 ↗</a></div></div>
+<div style="border-top:1px solid #d8e3f1;padding:12px 0 6px">
+<strong style="color:#16365e">이전 호 긴급 추가분 · Fortinet과 GitLab</strong>
+<div>9월 14일 공지 두 건은 지난 호에 미리 반영했습니다. 중복 점검 대신 아직 처리하지 못한 장비와 GitLab의 후속 수정 적용 여부를 확인하세요.</div>
+<div style="color:#34516a"><b>완료 확인</b> · 지난 호 점검표에 잔여 장비, 처리일과 담당자를 이어서 기록합니다.</div>
+<div style="font-size:13px"><a data-report-field="source" href="https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=72187" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">KISA Fortinet ↗</a> &nbsp; <a data-report-field="source" href="https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=72186" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">KISA GitLab ↗</a> &nbsp; <a data-report-field="source" href="https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-3-2-released/" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">GitLab 후속 수정 ↗</a></div></div>
+<div style="border-top:1px solid #d8e3f1;padding:12px 0 6px">
+<strong style="color:#16365e">9월 17일 일반 권고 · 연휴 대응</strong>
+<div>제품별 패치와 별개로 연휴 전 비상 연락망과 신고 경로를 확인하고 사칭 메시지 주의 안내가 직원에게 전달됐는지 점검합니다.</div>
+<div style="color:#34516a"><b>완료 확인</b> · 당직 연락 확인과 사내 안내 일자를 남깁니다.</div>
+<div style="font-size:13px"><a data-report-field="source" href="https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=72189" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">KISA 기업 점검 ↗</a> &nbsp; <a data-report-field="source" href="https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=72191" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">KISA 사기 주의 ↗</a></div></div>
+</details>
+<p style="margin:8px 0 0;border-top:1px solid #c9dcef;padding-top:12px;color:#405872;font-size:13px">
+<b>아래는 발행 당시의 기록입니다.</b> 당시의 버전과 기한은 이력으로 보관합니다. 실제 적용 시 제조사의 최신 지원 범위를 확인하세요. 완료 증빙은 SecNews의 실무 제안입니다. 미국 CISA의 조치 기한을 국내 법정 기한으로 적용하지 마세요.</p>
+</section></td></tr>
+<!-- secnews-review-end -->
 <tr><td style="padding:22px 26px 4px;">
   <h2 style="margin:0 0 12px;font-size:17px;color:#1E3A5F;border-left:4px solid #1E3A5F;padding-left:10px;">1. 한눈에 보기</h2>
   <p style="margin:0 0 11px;font-size:14.5px;line-height:1.78;color:#1F2937;word-break:keep-all;">
@@ -128,6 +199,7 @@
     </td></tr>
     <tr><td valign="top" style="color:#6B7280;font-weight:700;">조치</td><td style="word-break:keep-all;">
       · 트레인별 첫 수정 릴리스 이상으로 업그레이드 — <b>15.5 이하 → 15.5.5-014 / 16.0 → 16.0.4-302 / 16.5 → 16.5.0-780</b><br>
+      <b>후속 확인</b> · 15.5.5-014를 사용한다면 상단의 10월 31일 엔진 수정 안내도 확인하세요.<br>
       · 벤더 권장 — “Cisco strongly recommends that customers migrate to Release 16.5.0-780.”<br>
       · <b>우회책은 없습니다</b> — “There are no workarounds that address this vulnerability.”
     </td></tr>
@@ -177,7 +249,7 @@
         <tr><td style="border:1px solid #D1D5DB;"><b>CVE-2026-16232</b></td><td style="border:1px solid #D1D5DB;word-break:keep-all;">SmartConsole 로그인 과정 인증 우회 → 애플리케이션 로그인 토큰 획득, <b>전체 관리자 권한</b>으로 인증. 보안 정책·설정 변경 가능. 원격 악용에는 관리 서버 IP로의 인터넷 접근과 Trusted Clients를 제한하지 않은 구성이 필요합니다.</td><td style="border:1px solid #D1D5DB;text-align:center;">9.8 (NVD)<br>9.3 (CNA, v4.0)</td><td style="border:1px solid #D1D5DB;text-align:center;"><b>● 악용 확인</b><br><span style="color:#6B7280;">KEV 7/22</span></td></tr>
         <tr><td style="border:1px solid #D1D5DB;">CVE-2026-91843</td><td style="border:1px solid #D1D5DB;word-break:keep-all;">인증 전 로그인 과정의 스택 오버플로 → 원격에서 root 권한 임의 코드 실행.</td><td style="border:1px solid #D1D5DB;text-align:center;">9.8 (CNA)</td><td style="border:1px solid #D1D5DB;text-align:center;">○ 미확인<br><span style="color:#6B7280;">KEV 미등재</span></td></tr>
         <tr><td style="border:1px solid #D1D5DB;">CVE-2026-85103</td><td style="border:1px solid #D1D5DB;word-break:keep-all;">VPN 인증서 ASN.1 디코딩의 힙 버퍼 오버플로 → 인증 없는 원격 코드 실행(Quantum Security Management·Gateway).</td><td style="border:1px solid #D1D5DB;text-align:center;">9.8 (CNA)</td><td style="border:1px solid #D1D5DB;text-align:center;">○ 미확인<br><span style="color:#6B7280;">KEV 미등재</span></td></tr>
-        <tr><td style="border:1px solid #D1D5DB;">CVE-2026-85102</td><td style="border:1px solid #D1D5DB;word-break:keep-all;">VPN 협상 중 인증서 신뢰 검증 미흡 → 게이트웨이에서 인증 없는 원격 코드 실행.</td><td style="border:1px solid #D1D5DB;text-align:center;">9.8 (CNA)</td><td style="border:1px solid #D1D5DB;text-align:center;">○ 미확인<br><span style="color:#6B7280;">KEV 미등재</span></td></tr>
+        <tr><td style="border:1px solid #D1D5DB;">CVE-2026-85102</td><td style="border:1px solid #D1D5DB;word-break:keep-all;">VPN 협상 중 인증서 신뢰 검증 미흡 → 게이트웨이에서 인증 없는 원격 코드 실행.</td><td style="border:1px solid #D1D5DB;text-align:center;">9.8 (CNA)</td><td style="border:1px solid #D1D5DB;text-align:center;">● 악용 확인<br><span style="color:#6B7280;">9/22 후속 등재</span></td></tr>
         <tr><td style="border:1px solid #D1D5DB;">CVE-2026-62144</td><td style="border:1px solid #D1D5DB;word-break:keep-all;">관리 서버 인증 우회 → 관리 서버에서 관리 명령 실행. 관리 대상 게이트웨이까지 명령 실행이 가능할 수 있습니다.</td><td style="border:1px solid #D1D5DB;text-align:center;">9.1 (CNA)</td><td style="border:1px solid #D1D5DB;text-align:center;">○ 미확인<br><span style="color:#6B7280;">KEV 미등재</span></td></tr>
         <tr><td style="border:1px solid #D1D5DB;">CVE-2026-18574</td><td style="border:1px solid #D1D5DB;word-break:keep-all;">관리 서버·MDS 인증 우회 → 임의 명령 실행, 관리 체계 전체 장악 가능. 벤더: “Check Point discovered this issue internally and has no indication of active exploitation.”</td><td style="border:1px solid #D1D5DB;text-align:center;">9.3 (CNA, v4.0)</td><td style="border:1px solid #D1D5DB;text-align:center;">○ 미확인<br><span style="color:#6B7280;">KEV 미등재</span></td></tr>
       </table>

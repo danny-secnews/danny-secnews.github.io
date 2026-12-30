@@ -34,6 +34,60 @@
   <div style="font-size:13px;margin-top:8px;opacity:.92;line-height:1.65;">대상 기간: 2026.09.28(월) ~ 10.04(일)  <span style="color:#9CA3AF;">|</span>  발행: 2026.10.05(월)</div>
 </td></tr>
 
+<!-- secnews-review-start -->
+<tr><td style="padding:0 clamp(10px,3vw,26px)"><section id="review" aria-labelledby="review-heading" style="background:#f3f8ff;border:1px solid #c9dcef;border-radius:12px;padding:clamp(12px,3vw,22px);margin:16px 0;color:#1c3553;font-size:14px;line-height:1.72;word-break:keep-all;overflow-wrap:anywhere">
+<div style="color:#1457a2;font-size:13px;font-weight:700">원문 재확인 &nbsp; <time data-report-field="reviewed" datetime="2026-12-30">2026-12-30</time></div>
+<h2 id="review-heading" style="font-size:19px;line-height:1.45;margin:6px 0 10px">10월 초 추가 등재 3건과 보안 장비의 후속 조치</h2>
+<div data-report-field="target"><b>확인 대상</b> · 네트워크·메일·헬프데스크 운영팀, 단말 관리팀과 전자상거래·웹 서비스 담당자</div>
+<p data-report-field="action" style="margin:10px 0">10월 1일에 집계를 마친 초판에서 확인한 KEV는 3건입니다. CISA 12월 29일판에서 9월 28일~10월 4일의 등재일을 다시 계산하면 Zammad 2건과 NetScaler 1건이 추가돼 총 6건입니다. 아래 발행 당시 표의 미확인 사항 중 Apple과 파이오링크 제품의 영향 범위도 보완했습니다.</p>
+<div data-report-field="evidence" style="background:white;border-radius:7px;padding:10px 12px"><b>남길 증빙</b> · 이중화된 장비는 두 노드의 구동 빌드를 각각 기록합니다. 조치 전 노출 기간에 대한 로그 검토 결과와 조치 후 서비스 정상 여부를 변경 기록에 따로 남기세요.</div>
+<details style="margin-top:12px" open>
+<summary style="cursor:pointer;color:#114d95;font-weight:bold;padding-bottom:9px">항목별 확인과 공식 원문 · 8개 항목</summary>
+<div style="border-top:1px solid #d8e3f1;padding:12px 0 6px">
+<strong style="color:#16365e">NetScaler ADC·Gateway · 10월 4일 추가 등재</strong>
+<div>CVE-2026-88779에는 별도 공지 CTX697174가 적용됩니다. 9월의 수정 버전으로 종료한 장비도 후속 공지 CTX697390을 확인하세요. 이 공지의 일반판 수정 기준은 14.1-73.64와 13.1-64.43입니다. FIPS·NDcPP는 표가 다릅니다.</div>
+<div style="color:#34516a"><b>완료 확인</b> · 기종과 빌드 계열을 대조하고, CVE-2026-88778 해당 장비는 TCP 설정 변경 여부까지 기록합니다.</div>
+<div style="font-size:13px"><a data-report-field="source" href="https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=72201" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">KISA 공지 ↗</a> &nbsp; <a data-report-field="source" href="https://support.citrix.com/external/article/CTX697096/citrix-netscaler-adc-and-citrix-netscale.htm" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">Citrix 9월 공지 ↗</a> &nbsp; <a data-report-field="source" href="https://support.citrix.com/external/article/CTX697174" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">Citrix CTX697174 ↗</a> &nbsp; <a data-report-field="source" href="https://support.citrix.com/external/article/CTX697390/" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">Citrix 후속 공지 ↗</a></div></div>
+<div style="border-top:1px solid #d8e3f1;padding:12px 0 6px">
+<strong style="color:#16365e">Zammad · 10월 2일 추가 등재</strong>
+<div>CVE-2026-102489의 영향은 제조사 기준 6.5 이하입니다. 7.0 이상도 별도 건인 CVE-2026-102490을 따로 검토하세요. 자체 운영 환경은 패키지 설치 방식과 후속 보안 릴리스를 함께 확인합니다.</div>
+<div style="color:#34516a"><b>완료 확인</b> · 배포 방식과 지원 버전 전환 내역을 보관합니다. DEB·RPM 설치본은 10월 패키지 수정 반영 여부도 확인합니다.</div>
+<div style="font-size:13px"><a data-report-field="source" href="https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">CISA KEV 원본 ↗</a> &nbsp; <a data-report-field="source" href="https://zammad.com/en/advisories/cve-2026-102489-cve-2026-102490" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">Zammad 권고 ↗</a> &nbsp; <a data-report-field="source" href="https://zammad.com/en/product/releases/7-2-2" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">패키지 수정 ↗</a> &nbsp; <a data-report-field="source" href="https://zammad.com/en/product/releases/7-3-1" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">12월 보안 릴리스 ↗</a></div></div>
+<div style="border-top:1px solid #d8e3f1;padding:12px 0 6px">
+<strong style="color:#16365e">Cisco Catalyst SD-WAN Manager</strong>
+<div>CVE-2026-76504는 관리 서버의 릴리스 계열별로 수정 버전이 다릅니다. 20.12 계열은 20.12.8.2, 20.18은 20.18.4.1이 최초 수정판입니다. 오래된 지원 종료 계열은 이전 계획이 필요합니다.</div>
+<div style="color:#34516a"><b>완료 확인</b> · 클러스터 내 관리 서버별 실행 버전과 관리 계정·설정 변경 검토 결과를 남깁니다.</div>
+<div style="font-size:13px"><a data-report-field="source" href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=72206" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">KISA 공지 ↗</a> &nbsp; <a data-report-field="source" href="https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-webauth-xr8beuuU" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">Cisco 수정표 ↗</a></div></div>
+<div style="border-top:1px solid #d8e3f1;padding:12px 0 6px">
+<strong style="color:#16365e">FortiMail · 메일 보안 담당</strong>
+<div>CVE-2026-104286의 영향 범위에는 8.0.0~8.0.1, 7.6.0~7.6.6, 7.4.0~7.4.8, 7.2.0~7.2.9 및 7.0 전체가 포함됩니다. 7.0은 지원되는 수정 계열로 이전하세요.</div>
+<div style="color:#34516a"><b>완료 확인</b> · 인터넷에 노출됐던 기간의 이상 변경 검토와 메일 송수신 확인을 각각 남깁니다.</div>
+<div style="font-size:13px"><a data-report-field="source" href="https://www.cve.org/CVERecord?id=CVE-2026-104286" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">CVE 공식 기록 ↗</a> &nbsp; <a data-report-field="source" href="https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">CISA KEV 원본 ↗</a></div></div>
+<div style="border-top:1px solid #d8e3f1;padding:12px 0 6px">
+<strong style="color:#16365e">파이오링크 PAS-K</strong>
+<div>제조사는 2016년 배포 PLOS 중 세 구간을 구분하며 2.x의 해결 버전으로 2.2.2.1.0 이상을 명시합니다. 구형 모델은 해당 모델과 지원 가능 버전을 함께 확인하세요.</div>
+<div style="color:#34516a"><b>완료 확인</b> · 모델명·현재 PLOS·변경 후 버전과 이중화 전환 결과를 대조합니다.</div>
+<div style="font-size:13px"><a data-report-field="source" href="https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=72204" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">KISA 공지 ↗</a> &nbsp; <a data-report-field="source" href="https://www.piolink.com/kr/company/News.php?bbsCode=media_press&amp;idx=922&amp;page=1&amp;vType=view" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">파이오링크 원문 ↗</a></div></div>
+<div style="border-top:1px solid #d8e3f1;padding:12px 0 6px">
+<strong style="color:#16365e">Apple 단말 · macOS Sequoia 추가 확인</strong>
+<div>당시 열람하지 못한 Apple 문서 149229에서도 CVE-2026-86950 수정을 확인했습니다. Sequoia 15.8.1이 해당되며 12월 21일 보안 릴리스에는 Sequoia 15.8.5와 Tahoe 26.7.5가 있습니다. 기기별 적용 가능한 후속판을 확인하세요.</div>
+<div style="color:#34516a"><b>완료 확인</b> · 관리 단말별 OS 계열·적용 버전, 미접속 기기의 재확인 날짜를 기록합니다.</div>
+<div style="font-size:13px"><a data-report-field="source" href="https://support.apple.com/en-us/149226" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">iOS·iPadOS ↗</a> &nbsp; <a data-report-field="source" href="https://support.apple.com/en-us/149228" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">Tahoe ↗</a> &nbsp; <a data-report-field="source" href="https://support.apple.com/en-us/149229" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">Sequoia ↗</a> &nbsp; <a data-report-field="source" href="https://support.apple.com/en-us/100100" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">보안 릴리스 ↗</a></div></div>
+<div style="border-top:1px solid #d8e3f1;padding:12px 0 6px">
+<strong style="color:#16365e">Adobe Commerce · Magento</strong>
+<div>CVE-2026-71362는 9월 24일 KEV에 이미 등재됐습니다. 10월 8일 정정을 유지합니다. 본체와 B2B 확장 구성의 보안 패치 이력을 각각 확인하세요.</div>
+<div style="color:#34516a"><b>완료 확인</b> · 운영에 배포된 패키지 버전, 적용된 보안 수정 식별자와 주문·권한 확인 결과를 함께 보관합니다.</div>
+<div style="font-size:13px"><a data-report-field="source" href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=72200" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">KISA 공지 ↗</a> &nbsp; <a data-report-field="source" href="https://helpx.adobe.com/security/products/magento/apsb26-92.html" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">Adobe APSB26-92 ↗</a> &nbsp; <a data-report-field="source" href="https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-40380" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">Adobe 적용 안내 ↗</a></div></div>
+<div style="border-top:1px solid #d8e3f1;padding:12px 0 6px">
+<strong style="color:#16365e">Apache Tomcat</strong>
+<div>CVE-2026-86350의 9월 수정 이후에도 보안 공지가 추가됐습니다. 구성 관리 목록의 설치 버전과 실제 애플리케이션이 사용하는 내장 Tomcat 버전을 분리해 각 계열의 후속 공지를 확인하세요.</div>
+<div style="color:#34516a"><b>완료 확인</b> · 재시작 후 프로세스별 실행 버전과 서비스 정상 확인 결과를 남깁니다.</div>
+<div style="font-size:13px"><a data-report-field="source" href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=72203" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">KISA 공지 ↗</a> &nbsp; <a data-report-field="source" href="https://tomcat.apache.org/security-9.html" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">Tomcat 9 ↗</a> &nbsp; <a data-report-field="source" href="https://tomcat.apache.org/security-10.html" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">Tomcat 10 ↗</a> &nbsp; <a data-report-field="source" href="https://tomcat.apache.org/security-11.html" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#1558a5;text-underline-offset:3px;padding:4px 0">Tomcat 11 ↗</a></div></div>
+</details>
+<p style="margin:8px 0 0;border-top:1px solid #c9dcef;padding-top:12px;color:#405872;font-size:13px">
+<b>아래는 발행 당시의 기록입니다.</b> 당시의 버전과 기한은 이력으로 보관합니다. 실제 적용 시 제조사의 최신 지원 범위를 확인하세요. 완료 증빙은 SecNews의 실무 제안입니다. 미국 CISA의 조치 기한을 국내 법정 기한으로 적용하지 마세요.</p>
+</section></td></tr>
+<!-- secnews-review-end -->
 <tr><td class="sec" style="padding:22px 26px 4px;">
   <h2 style="margin:0 0 12px;font-size:17px;color:#1E3A5F;border-left:4px solid #1E3A5F;padding-left:10px;">1. 한눈에 보기</h2>
   <p style="margin:0 0 11px;font-size:14.5px;line-height:1.78;color:#1F2937;word-break:keep-all;">

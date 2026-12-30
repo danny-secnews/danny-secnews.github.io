@@ -62,4 +62,6 @@ python -B scripts/hub.py --check
 
 2026년 12월 30일에 KISA의 [BIG-IP 별도 공지](https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73318), [BIG-IP 12월 21일 공지](https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73340), [ServiceNow 공지](https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73344)를 대조했습니다. 개인정보 사례는 [개인정보위 조사 결과](https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12759)와 [API 보호 권고](https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&nttId=12241)를 확인했습니다.
 
-초기 조치의 표시 기한은 재검토를 위해 2027년 1월 12일까지로 잡았습니다. 이 날짜는 사이트 편집 일정입니다. 담당 팀, 증빙 방법과 업무 일정은 SecNews의 제안입니다. 이전 분석 7건은 보완 대상만 분류했고 현재의 권고로 사용하지 않았습니다.
+초기 조치의 표시 기한은 재검토를 위해 2027년 1월 12일까지로 잡았습니다. 이 날짜는 사이트 편집 일정입니다. 담당 팀, 증빙 방법과 업무 일정은 SecNews의 제안입니다.
+
+2026년 12월 30일에 기존 7건도 보강했습니다. 9월 주간지 4건은 [별도 보완 자료](../content/kisa-reviews.json)에 원문과 조치·증빙을 모아 [주간지 생성 절차](kisa/README.md)로 반영합니다. 법령·대응 글 3건은 각 본문에 적용 시점과 증빙을 표시합니다. 기존 발행일을 유지하고 과거 자료를 홈 추천에 자동으로 올리지 않습니다.
