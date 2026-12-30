@@ -2,8 +2,8 @@
 """
 KISA 새 호 PR 범위 검사 — 표준 라이브러리만 사용.
 
-main에 있는 .github/workflows/kisa-pr-scope.yml(pull_request_target)이 main 쪽의 이 파일을 실행한다.
-PR 쪽 코드는 받지도 실행하지도 않고, PR이 바꾼 파일 이름 목록만 읽는다.
+.github/workflows/kisa-pr-scope.yml은 pull_request 이벤트의 기준 커밋에서 이 파일을 실행한다.
+검사기는 PR이 바꾼 파일 이름 목록만 읽는다.
 
   (파일 이름 목록) | python tools/kisa/pr_scope.py
 
