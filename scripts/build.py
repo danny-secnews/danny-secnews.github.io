@@ -226,6 +226,17 @@ def main() -> int:
     # 게시 경계: mock 등 어느 경로로 들어온 데이터든 JSON·HTML로 쓰기 전에 내부 전용 필드를 뺀다.
     strip_internal(data)
 
+    # 게시 JSON과 분리하고, 0건/보강 거절 때도 수집원 진단은 러너에 남긴다.
+    sources = data.pop("sources", [])
+    if "--report" in sys.argv:
+        path = sys.argv[sys.argv.index("--report") + 1]
+        with open(path, "w", encoding="utf-8") as report:
+            json.dump({"generated_at": data["generated_at"], "sources": sources},
+                      report, ensure_ascii=False)
+    if "--sources-only" in sys.argv:
+        print(f"수집원 별도 점검 {len(sources)}곳 · 발행본 변경 없음")
+        return 0 if any(s["status"] in ("ok", "empty") for s in sources) else 1
+
     date = data["date"]
     data_path = os.path.join(DOCS, "data", f"{date}.json")
     if data["total"] == 0 and "--allow-empty" not in sys.argv:

@@ -15,9 +15,9 @@
 <link rel="alternate" type="application/rss+xml" title="오늘의 보안이슈 RSS" href="rss.xml">
 <link rel="preload" href="assets/pretendard.woff2" as="font" type="font/woff2" crossorigin>
 <script>try { const t = localStorage.getItem('secnews:theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
-<link rel="stylesheet" href="assets/home.css">
+<link rel="stylesheet" href="assets/home.css?v=monitor1">
 <script src="assets/briefings.js" defer></script>
-<script src="assets/home.js" defer></script>
+<script src="assets/home.js?v=monitor1" defer></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -65,12 +65,16 @@
     </label>
     <div class="status">
       <span id="collected"></span>
-      <button id="share" title="이 브리핑 링크 복사" hidden><svg class="icon"><use href="#link"/></svg>링크 복사</button>
-      <a href="rss.xml"><svg class="icon"><use href="#rss"/></svg>RSS 구독</a>
+      <button id="monitor-open" aria-haspopup="dialog" aria-controls="monitor-dialog" hidden>
+        <svg class="icon" aria-hidden="true"><use href="#pulse"/></svg>발행·수집 상태<span id="monitor-count"></span>
+      </button>
+      <button id="share" title="이 브리핑 링크 복사" aria-label="링크 복사" hidden><svg class="icon"><use href="#link"/></svg><span>링크 복사</span></button>
+      <a href="rss.xml" aria-label="RSS 구독" title="RSS 구독"><svg class="icon"><use href="#rss"/></svg><span>RSS 구독</span></a>
     </div>
   </div>
   <noscript><p class="notice">이 화면의 검색과 통계에는 자바스크립트가 필요합니다. <a href="daily/">최신 브리핑 열기</a></p></noscript>
   <div id="notice" class="notice" role="status" hidden></div>
+  <div id="monitor-warning" class="notice" role="status" hidden></div>
   <div class="dashboard">
     <section class="feature" aria-label="주요 이슈" aria-roledescription="슬라이드">
       <div class="feature-info">
@@ -128,6 +132,22 @@
   <div class="search-field"><svg class="icon"><use href="#search"/></svg><input id="query" type="search" autocomplete="off" placeholder="제목, 출처, CVE 번호로 검색" aria-label="뉴스 검색"></div>
   <p id="info" aria-live="polite"></p>
   <ul class="articles" id="results"></ul>
+</dialog>
+<dialog id="monitor-dialog" aria-labelledby="monitor-title">
+  <div class="row">
+    <h2 id="monitor-title"><svg class="icon" aria-hidden="true"><use href="#pulse"/></svg>발행·수집 상태</h2>
+    <button id="monitor-close" class="icon-btn" aria-label="닫기" autofocus><svg class="icon"><use href="#close"/></svg></button>
+  </div>
+  <div id="monitor-body" tabindex="0" role="region" aria-label="발행과 수집 기록">
+    <div class="row monitor-lead">
+      <p>공개 목표 <strong>오전 08:40</strong> · 한국 시간</p>
+      <button id="monitor-refresh">다시 확인</button>
+    </div>
+    <p id="monitor-message" role="status"></p>
+    <p id="monitor-window" hidden></p>
+    <div id="monitor-week" role="group" aria-label="7일간 첫 공개 확인 기록"></div>
+    <div id="monitor-day"></div>
+  </div>
 </dialog>
 <div id="toast" role="status"></div>
 </body>

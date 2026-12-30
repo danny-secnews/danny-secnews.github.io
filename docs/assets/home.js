@@ -1,4 +1,4 @@
-/* 발행된 manifest와 일자별 JSON만 읽는다. 기사 요약이나 추적 요청은 추가하지 않는다. */
+/* 발행 목록, 일자별 기사와 점검 기록만 읽는다. 기사 요약이나 추적 요청은 추가하지 않는다. */
 (() => {
   "use strict";
   const $ = id => document.getElementById(id);
@@ -330,7 +330,7 @@
   };
   $("query").oninput = renderResults;
   document.addEventListener("keydown", event => {
-    if (event.key === "/" && !event.ctrlKey && !event.altKey && !event.metaKey && !$("dialog").open && !$("search-open").disabled) {
+    if (event.key === "/" && !event.ctrlKey && !event.altKey && !event.metaKey && !document.querySelector("dialog[open]") && !$("search-open").disabled) {
       event.preventDefault();
       showDialog("search");
     }
@@ -352,6 +352,191 @@
   system.addEventListener?.("change", paintTheme);
   paintTheme();
   syncBookmarks();
+
+  // 공개 확인은 기사 수집과 별개의 관측이다. 늦은 확인만으로 지각 발행을 단정하지 않는다.
+  const monitor = $("monitor-dialog");
+  const localTime = new Intl.DateTimeFormat("ko-KR", {
+    timeZone: "Asia/Seoul", hourCycle: "h23", hour: "2-digit", minute: "2-digit", second: "2-digit"
+  });
+  const clock = iso => iso && Number.isFinite(Date.parse(iso)) ? localTime.format(new Date(iso)) : "–";
+  const monitorDate = () => selected && selected !== latest ? selected : dateKey(Date.now() + 9 * 3600000);
+  const timing = row => row?.on_time === true ? "정시 확인" : row?.on_time === false ? "마감 후 확인" : "미확인";
+  const trigger = type => type === "schedule" ? "예약" : type === "workflow_dispatch" ? "수동·보조" : "미확인";
+  const sourceOK = s => s.status === "ok" || s.status === "empty";
+  const sourceLabels = {ok: "정상", empty: "신규 없음", timeout: "시간 초과", network: "연결 오류", http: "HTTP 오류", parse: "형식 오류"};
+  const resultLabels = {confirmed: "공개 확인", collection_failed: "수집 실패", build_failed: "생성 실패",
+    publish_failed: "발행 실패", unverified: "공개 미확인"};
+  const actionLabels = {publish: "첫 발행", refresh: "보강", force: "재발행", skip: "기존 호 점검", probe: "별도 점검"};
+  let records, checking = false;
+
+  function describeRun(event, action, result) {
+    return [trigger(event), actionLabels[action] || "점검", resultLabels[result] || "결과 미확인"].join(" · ");
+  }
+  function runLink(id, attempt) {
+    const path = "https://github.com/danny-secnews/danny-secnews.github.io/actions/runs/" + id;
+    return link("실행 기록", /^\d+$/.test(attempt) ? path + "/attempts/" + attempt : path, true);
+  }
+  function renderRuns(runs) {
+    const details = el("details", null, "monitor-runs");
+    details.append(el("summary", "실행 이력 " + runs.length + "회"));
+    for (const run of [...runs].reverse()) {
+      const line = el("p", clock(run.started_at) + " · " + describeRun(run.trigger, run.action, run.result));
+      const errors = Object.keys(run.errors || {}).length;
+      if (errors) line.append(el("b", " · 수집원 오류 " + errors + "곳", "monitor-alert"));
+      if (/^\d+$/.test(run.id)) line.append(" ", runLink(run.id, run.attempt));
+      details.append(line);
+    }
+    return details;
+  }
+
+  function renderSources(row) {
+    const block = el("section", null, "monitor-detail");
+    const list = row.sources;
+    const healthy = list.filter(sourceOK).length;
+    const head = el("div", null, "row");
+    head.append(el("h3", "수집원별 결과"), el("strong", list.length ? "정상 " + healthy + " / " + list.length : "기록 없음"));
+    block.append(head);
+    if (!list.length) return block;
+    const scope = row.source_result === "probe" ? "별도 점검입니다. 공개된 기사와 다를 수 있습니다."
+      : row.source_result === "unverified" ? "저장소에 반영했지만 공개 여부는 확인되지 않았습니다."
+      : row.source_result === "failed" ? "실패한 수집 결과로, 공개본에 반영되지 않았습니다." : "발행에 사용한 수집 결과입니다.";
+    block.append(el("p", clock(row.sources_at) + " · " + scope));
+    const table = el("table");
+    table.id = "monitor-sources";
+    table.append(el("caption", "주소별 수집 상태와 기사 수", "sr-only"));
+    const titles = table.createTHead().insertRow();
+    for (const label of ["수집원", "결과", "읽음", "후보", "선정"]) titles.append(el("th", label));
+    const body = table.createTBody();
+    for (const s of [...list].sort((a, b) => b.streak - a.streak || Number(sourceOK(a)) - Number(sourceOK(b)))) {
+      const tr = body.insertRow();
+      tr.append(el("th", s.name));
+      const status = s.status === "http" && s.http_status ? "HTTP " + s.http_status : sourceLabels[s.status] || "미확인";
+      const cell = tr.insertCell();
+      cell.append(el("span", status, "badge " + (sourceOK(s) ? s.status === "ok" ? "global" : "" : "attention")));
+      if (!sourceOK(s) && s.streak >= 2) cell.append(el("b", s.streak + "회 연속 실패"));
+      else if (s.attempts > 1) cell.append(el("small", s.attempts + "회 시도"));
+      for (const n of [s.parsed, s.recent, s.included]) tr.insertCell().textContent = sourceOK(s) && Number.isInteger(n) ? n : "–";
+    }
+    block.append(table, el("p", "후보는 수집 기간 안의 기사이며, 선정은 분야별 조건과 중복 제거를 적용한 건수입니다. ‘신규 없음’은 정상 응답입니다."));
+    return block;
+  }
+
+  function showMonitorDay(key) {
+    const row = records.get(key);
+    for (const btn of $("monitor-week").children) btn.setAttribute("aria-pressed", String(btn.dataset.date === key));
+    const panel = $("monitor-day");
+    const title = el("div", null, "row");
+    title.append(el("h3", niceDate(key)), el("strong", timing(row), "badge " + (row?.on_time === false ? "attention" : "")));
+    panel.replaceChildren(title);
+    if (!row) {
+      panel.append(el("p", "이 날짜의 점검 기록이 없어 공개 시각과 수집 상태를 확인할 수 없습니다."));
+      return;
+    }
+    const times = el("dl");
+    const updated = row.latest_generated_at && row.latest_generated_at !== row.first_generated_at;
+    for (const [label, stamp] of [["첫 수집", row.first_generated_at], ["첫 공개 확인", row.first_confirmed_at],
+      ["보강 수집", updated ? row.latest_generated_at : null], ["최근 점검", row.last_checked_at]]) {
+      const field = el("div");
+      field.append(el("dt", label), el("dd", clock(stamp)));
+      times.append(field);
+    }
+    panel.append(times);
+    if (row.first_confirmed_at) {
+      panel.append(el("p", "첫 확인 방식은 " + trigger(row.first_trigger) + "입니다. 실제 공개 시각은 첫 확인보다 이를 수 있습니다."));
+    }
+    const summary = el("p", describeRun(row.last_trigger, row.last_action, row.last_result),
+      row.last_result === "confirmed" ? "" : "monitor-alert");
+    if (/^\d+$/.test(row.run_id)) summary.append(" ", runLink(row.run_id));
+    panel.append(summary);
+    if (row.last_result !== "confirmed" && row.last_success_at) {
+      panel.append(el("p", "마지막으로 공개를 확인한 시각은 " + clock(row.last_success_at) + "입니다."));
+    }
+    if (Array.isArray(row.runs) && row.runs.length > 1) panel.append(renderRuns(row.runs));
+    panel.append(renderSources(row));
+  }
+
+  function renderMonitor() {
+    if (!monitor) return; // 이전 HTML이 캐시에 남아 있어도 기사와 검색은 그대로 작동한다.
+    const date = monitorDate();
+    const row = records?.get(date);
+    const list = row?.sources || [];
+    const errors = list.filter(s => !sourceOK(s));
+    const alert = $("monitor-warning");
+    const opener = $("monitor-open");
+    const summary = [];
+    if (!checking && !records) summary.push("발행·수집 상태를 불러오지 못했습니다.");
+    if (records && selected === latest && !row && Date.now() > Date.parse(date + "T08:40:00+09:00")) {
+      summary.push("오늘 점검 기록이 아직 없습니다. 정시 공개 여부는 미확인입니다.");
+    }
+    if (row && row.last_result !== "confirmed") summary.push("최근 점검 결과는 ‘" + (resultLabels[row.last_result] || "미확인") + "’입니다.");
+    if (errors.length) {
+      const scope = row.source_result === "probe" ? "별도 점검" : "최근 수집";
+      summary.push(scope + "에서 수집원 " + errors.length + "곳에 오류가 있었습니다.");
+      const repeated = errors.filter(s => s.streak >= 2);
+      if (repeated.length) summary.push(repeated.map(s => s.name).join(", ") + "에서 2회 이상 연속으로 실패했습니다.");
+    }
+    alert.textContent = summary.join(" ");
+    alert.hidden = !summary.length;
+    opener.classList.toggle("monitor-alert", !!summary.length);
+    opener.hidden = false;
+    const count = list.length ? (list.length - errors.length) + "/" + list.length : checking ? "…" : "미확인";
+    $("monitor-count").textContent = count;
+    opener.title = niceDate(date) + " · " + timing(row) + (list.length ? " · 수집원 정상 " + count : "");
+    if (!monitor.open) return;
+    $("monitor-refresh").disabled = checking;
+    $("monitor-message").textContent = checking ? "상태를 확인하고 있습니다." : !records ? "점검 기록을 읽지 못했습니다. 다시 확인해 주세요." : "";
+    $("monitor-week").hidden = !records;
+    $("monitor-day").hidden = !records;
+    const span = $("monitor-window");
+    span.hidden = !records || selected !== latest;
+    if (!records) return;
+    if (!span.hidden) {
+      const since = dateKey(Date.parse(date) - 29 * day);
+      const recent = [...records.values()].filter(item => item.date >= since && item.date <= date);
+      const timely = recent.filter(item => item.on_time === true).length;
+      const late = recent.filter(item => item.on_time === false).length;
+      span.textContent = "최근 30일 · 정시 확인 " + timely + "일 · 마감 후 확인 " + late
+        + "일 · 미확인 " + (30 - timely - late) + "일 (기록 시작 전 포함)";
+    }
+    $("monitor-week").replaceChildren(...weekOf(date).map(key => {
+      const item = records.get(key);
+      const btn = button(null);
+      btn.dataset.date = key;
+      btn.append(el("span", md(key)), el("b", timing(item)));
+      btn.disabled = !item;
+      if (item?.on_time === false) btn.className = "monitor-alert";
+      btn.onclick = () => showMonitorDay(key);
+      return btn;
+    }));
+    showMonitorDay(date);
+  }
+  async function readMonitor() {
+    if (checking) return;
+    checking = true;
+    renderMonitor();
+    try {
+      const data = await readJSON("monitor");
+      if (data.version !== 1 || !Array.isArray(data.days) || !data.days.every(row =>
+        validDate(row?.date) && Array.isArray(row.sources) && row.sources.every(s => typeof s?.name === "string")
+        && (row.runs == null || (Array.isArray(row.runs) && row.runs.every(r => typeof r?.started_at === "string"))))) throw new Error();
+      records = new Map(data.days.map(row => [row.date, row]));
+    } catch {
+      records = null;
+    } finally {
+      checking = false;
+      renderMonitor();
+    }
+  }
+  if (monitor) {
+    $("monitor-open").onclick = () => {
+      monitor.showModal();
+      renderMonitor();
+      $("monitor-body").scrollTop = 0;
+    };
+    $("monitor-close").onclick = () => monitor.close();
+    $("monitor-refresh").onclick = readMonitor;
+    readMonitor();
+  }
 
   function warning(message, url, label) {
     const note = $("notice");
@@ -377,6 +562,7 @@
   async function load(key) {
     const id = ++loadID;
     selected = key;
+    renderMonitor();
     $("date").value = key;
     $("date-label").textContent = niceDate(key);
     $("notice").hidden = true;

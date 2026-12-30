@@ -2,12 +2,14 @@
 from __future__ import annotations
 
 import gzip
+import hashlib
 import html
 import json
 import re
 import ssl
 import urllib.error
 import urllib.request
+import zlib
 from urllib.parse import urljoin
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -22,10 +24,12 @@ TAG_RE = re.compile(r"<[^>]+>")
 WS_RE = re.compile(r"\s+")
 
 
-def fetch(url: str, timeout: int = 15, retries: int = 1) -> bytes | None:
-    ctx = ssl.create_default_context()
-    last = None
-    for attempt in range(retries + 1):
+def fetch(url: str, timeout: int = 15, retries: int = 1, *, report: dict | None = None) -> bytes | None:
+    """마지막 요청의 결과만 기록한다. URL, 응답 본문과 예외 문구는 출력하지 않는다."""
+    if report is None:
+        report = {}
+    for attempt in range(1, retries + 2):
+        report.update(attempts=attempt, http_status=None)
         try:
             req = urllib.request.Request(
                 url,
@@ -36,14 +40,21 @@ def fetch(url: str, timeout: int = 15, retries: int = 1) -> bytes | None:
                     "Accept-Encoding": "gzip",
                 },
             )
-            with urllib.request.urlopen(req, timeout=timeout, context=ctx) as resp:
+            with urllib.request.urlopen(req, timeout=timeout, context=ssl.create_default_context()) as resp:
+                report["http_status"] = resp.status
                 raw = resp.read()
                 if resp.headers.get("Content-Encoding") == "gzip":
                     raw = gzip.decompress(raw)
+                report["status"] = "ok"
                 return raw
+        except urllib.error.HTTPError as exc:
+            report.update(status="http", http_status=exc.code)
+            exc.close()
+        except (gzip.BadGzipFile, EOFError, zlib.error):
+            report["status"] = "parse"
         except Exception as exc:  # noqa: BLE001
-            last = exc
-    print(f"  [!] fetch 실패: {url} ({last})")
+            reason = exc.reason if isinstance(exc, urllib.error.URLError) else exc
+            report["status"] = "timeout" if isinstance(reason, TimeoutError) else "network"
     return None
 
 
@@ -123,16 +134,18 @@ def to_text(raw: bytes) -> str | None:
     return None
 
 
-def parse_feed(raw: bytes, source: str) -> list[dict]:
+def parse_feed(raw: bytes, source: str, *, strict: bool = False) -> list[dict]:
+    """수집 시 strict를 켜 정상 빈 피드와 해석 실패를 구별한다."""
     text = to_text(raw)
-    if not text:
-        print(f"  [!] decode failed: {source}")
-        return []
     try:
-        root = ET.fromstring(text)
-    except ET.ParseError as exc:
-        print(f"  [!] XML parse failed: {source} ({exc})")
+        root = ET.fromstring(text or "")
+    except ET.ParseError:
+        if strict:
+            raise
         return []
+    kind = strip_ns(root.tag)
+    if strict and not (kind == "feed" or (kind in ("rss", "RDF") and _first(root, {"channel"}) is not None)):
+        raise ValueError("피드 형식 오류")
 
     entries: list[dict] = []
     nodes = [n for n in root.iter() if strip_ns(n.tag) in ("item", "entry")]
@@ -175,6 +188,8 @@ def parse_feed(raw: bytes, source: str) -> list[dict]:
                 "published_dt": published,
             }
         )
+    if strict and nodes and not entries:
+        raise ValueError("읽을 수 있는 기사 없음")
     return entries
 
 
@@ -190,11 +205,10 @@ def parse_board(raw: bytes, base_url: str, source: str) -> list[dict]:
     """Parse a standard Korean government bulletin board (eGovFrame style).
 
     Looks for article links carrying an nttId and a nearby YYYY-MM-DD date.
-    Returns [] and logs when the layout does not match, so the run continues.
+    Returns [] when the layout does not match, so the run continues.
     """
     text = to_text(raw)
     if not text:
-        print(f"  [!] decode failed: {source}")
         return []
 
     found: dict[str, dict] = {}
@@ -232,8 +246,6 @@ def parse_board(raw: bytes, base_url: str, source: str) -> list[dict]:
                 "published_dt": published,
             }
 
-    if not found:
-        print(f"  [!] board parse: no article links found ({source}) - layout may differ")
     return list(found.values())
 
 
@@ -265,6 +277,33 @@ def strip_internal(data: dict) -> dict:
     return data
 
 
+def read_source(feed: dict, cutoff: datetime) -> tuple[list[dict], dict]:
+    """주소 하나의 수집·해석 결과와 분야별 분류 전 후보를 돌려준다."""
+    url = feed["url"]
+    report = {
+        "id": hashlib.sha256(url.encode()).hexdigest()[:16],
+        "name": feed["name"], "status": "network", "http_status": None,
+        "parsed": 0, "recent": 0, "included": 0, "attempts": 0,
+    }
+    raw = fetch(url, report=report)
+    if raw is None:
+        return [], report
+    try:
+        if feed.get("type") == "board":
+            entries = parse_board(raw, url, feed["name"])
+            if not entries:
+                raise ValueError("게시판 형식 오류")
+        else:
+            entries = parse_feed(raw, feed["name"], strict=True)
+    except (ET.ParseError, ValueError, LookupError):
+        report["status"] = "parse"
+        return [], report
+
+    recent = [e for e in entries if e["published_dt"] is None or e["published_dt"] >= cutoff]
+    report.update(parsed=len(entries), recent=len(recent), status="ok" if recent else "empty")
+    return recent, report
+
+
 def collect(config: dict, now: datetime | None = None) -> dict:
     now = now or datetime.now(KST)
     site = config["site"]
@@ -274,6 +313,7 @@ def collect(config: dict, now: datetime | None = None) -> dict:
 
     result = {"generated_at": now.isoformat(), "date": now.strftime("%Y-%m-%d"), "categories": []}
     seen: set[str] = set()
+    sources: dict[str, tuple[list[dict], dict]] = {}
 
     for category in config["categories"]:
         items: list[dict] = []
@@ -281,23 +321,21 @@ def collect(config: dict, now: datetime | None = None) -> dict:
         required = [k.lower() for k in category.get("require_keywords", [])]
         for feed in category["feeds"]:
             print(f"  · {category['name']} / {feed['name']}")
-            raw = fetch(feed["url"])
-            if not raw:
-                continue
-            if feed.get("type") == "board":
-                entries = parse_board(raw, feed["url"], feed["name"])
-            else:
-                entries = parse_feed(raw, feed["name"])
+            url = feed["url"]
+            if url not in sources:
+                sources[url] = read_source(feed, cutoff)
+            entries, report = sources[url]
             # A source that is on-topic by definition (e.g. the regulator's own
             # press releases) can skip the category keyword filter.
             feed_required = [] if feed.get("bypass_filter") else required
-            for entry in entries:
-                key = normalize_title(entry["title"])
+            for original in entries:
+                key = normalize_title(original["title"])
                 if not key or key in seen:
                     continue
+                # 같은 원문을 다른 분야에서도 필터링할 수 있게 캐시의 날짜·요약은 유지한다.
+                entry = original.copy()
+                entry["source"] = feed["name"]
                 dt = entry.pop("published_dt", None)
-                if dt is not None and dt < cutoff:
-                    continue
                 if dt is None:
                     entry["published"] = now.isoformat()
                     dt = now
@@ -310,6 +348,7 @@ def collect(config: dict, now: datetime | None = None) -> dict:
                 entry["highlight"] = any(k in blob for k in keywords)
                 entry["cves"] = extract_cves(entry["title"], entry["summary"])
                 entry["sort_key"] = dt.isoformat()
+                entry["_report"] = report
                 items.append(entry)
 
         items.sort(key=lambda e: (not e["highlight"], e["sort_key"]), reverse=False)
@@ -318,6 +357,7 @@ def collect(config: dict, now: datetime | None = None) -> dict:
         items = items[:limit]
         for item in items:
             item.pop("sort_key", None)
+            item.pop("_report")["included"] += 1
 
         result["categories"].append(
             {"id": category["id"], "name": category["name"], "emoji": category.get("emoji", "•"), "items": items}
@@ -325,6 +365,9 @@ def collect(config: dict, now: datetime | None = None) -> dict:
         print(f"    -> {len(items)}건")
 
     result["total"] = sum(len(c["items"]) for c in result["categories"])
+    result["sources"] = [report for _, report in sources.values()]
+    for report in result["sources"]:
+        print(f"  · {report['name']} {report['status']} / 최근 {report['recent']}건 / 수록 {report['included']}건")
     return strip_internal(result)
 
 
