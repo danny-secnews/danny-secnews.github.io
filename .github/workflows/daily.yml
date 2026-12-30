@@ -10,9 +10,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "auto 자동 판단 / test 수집·검증만 / force 오늘자 다시 발행"
+        description: "auto 자동 / probe 수집원 점검·상태 공개 / test 시험만 / force 오늘자 재발행"
         type: choice
-        options: [auto, test, force]
+        options: [auto, probe, test, force]
         default: auto
       allow_empty:
         description: "force 또는 test에서만 수집 0건 허용"
@@ -30,10 +30,10 @@ jobs:
   publish:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 15
     env:
       MODE: ${{ inputs.mode || 'auto' }}
-      EMPTY: ${{ inputs.mode != 'auto' && inputs.allow_empty && '--allow-empty' || '' }}
+      EMPTY: ${{ (inputs.mode == 'test' || inputs.mode == 'force') && inputs.allow_empty && '--allow-empty' || '' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -48,17 +48,23 @@ jobs:
         id: plan
         run: python scripts/publication.py plan --mode "$MODE"
       - name: 수집 및 페이지 생성
+        id: collect
         if: steps.plan.outputs.action != 'skip'
+        timeout-minutes: 7
         run: |
+          report="$RUNNER_TEMP/sources.json"
           if [[ "$MODE" == auto ]]; then
-            python scripts/build.py --protect-existing
+            python scripts/build.py --protect-existing --report "$report"
+          elif [[ "$MODE" == probe ]]; then
+            python scripts/build.py --sources-only --report "$report"
           else
-            python scripts/build.py $EMPTY
+            python scripts/build.py $EMPTY --report "$report"
           fi
       - name: 포털 목록 갱신
-        if: steps.plan.outputs.action != 'skip'
+        if: steps.plan.outputs.action != 'skip' && inputs.mode != 'probe'
         run: python tools/build_manifest.py --no-nav
       - name: 기사·본문·목록·RSS 일치 확인
+        id: check
         env:
           DAY: ${{ steps.plan.outputs.day }}
         run: |
@@ -66,7 +72,8 @@ jobs:
           python scripts/publication.py check --day "$DAY" $EMPTY
           git diff --exit-code -- docs/index.html
       - name: 오늘자 파일만 커밋
-        if: steps.plan.outputs.action != 'skip' && inputs.mode != 'test'
+        id: publish
+        if: steps.plan.outputs.action != 'skip' && inputs.mode != 'test' && inputs.mode != 'probe'
         env:
           DAY: ${{ steps.plan.outputs.day }}
         run: |
@@ -93,7 +100,35 @@ jobs:
             git push origin HEAD:main
           fi
       - name: 운영 사이트 최신호 확인
+        id: live
         if: inputs.mode != 'test'
         env:
           DAY: ${{ steps.plan.outputs.day }}
-        run: python scripts/publication.py live --day "$DAY" $EMPTY
+        run: python scripts/publication.py live --day "$DAY" --proof "$RUNNER_TEMP/live.json" $EMPTY
+      - name: 발행 및 수집원 상태 기록
+        if: ${{ !cancelled() && steps.plan.outcome == 'success' && inputs.mode != 'test' }}
+        env:
+          PLAN_ACTION: ${{ steps.plan.outputs.action }}
+          PLAN_TIME: ${{ steps.plan.outputs.started }}
+          COLLECT_RESULT: ${{ steps.collect.outcome }}
+          CHECK_RESULT: ${{ steps.check.outcome }}
+          PUSH_RESULT: ${{ steps.publish.outcome }}
+          LIVE_RESULT: ${{ steps.live.outcome }}
+        run: |
+          set -euo pipefail
+          # 실패한 빌드의 산출물과 격리한다. 공개 검증을 마친 뒤 상태 파일 하나만 반영한다.
+          dir="$RUNNER_TEMP/monitor"
+          git fetch origin main
+          git worktree add --detach "$dir" origin/main
+          python scripts/monitor.py --file "$dir/docs/data/monitor.json" \
+            --report "$RUNNER_TEMP/sources.json" --proof "$RUNNER_TEMP/live.json"
+          git -C "$dir" add -- docs/data/monitor.json
+          if ! git -C "$dir" diff --cached --quiet; then
+            git -C "$dir" -c user.name=boho-daily-bot \
+              -c user.email=41898282+github-actions[bot]@users.noreply.github.com \
+              commit -m "monitor: 발행 및 수집 상태 갱신"
+            if ! git -C "$dir" push origin HEAD:main; then
+              git -C "$dir" pull --rebase origin main
+              git -C "$dir" push origin HEAD:main
+            fi
+          fi

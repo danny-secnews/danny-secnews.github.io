@@ -7,6 +7,7 @@ import os
 import time
 import xml.etree.ElementTree as ET
 from datetime import datetime, time as clock, timedelta, timezone
+from http.client import HTTPException
 from pathlib import Path
 from typing import Callable
 from urllib.request import Request, urlopen
@@ -65,16 +66,33 @@ def public_reader(base: str, timeout: int = 8) -> Read:
     return read
 
 
-ISSUE_ERRORS = (OSError, ValueError, KeyError, TypeError, AttributeError, ET.ParseError)
+ISSUE_ERRORS = (OSError, HTTPException, ValueError, KeyError, TypeError, AttributeError, ET.ParseError)
 
 
-def verify_live(base: str, day: str, expected: datetime, allow_empty: bool) -> int:
+def verify_live(base: str, day: str, expected: datetime, allow_empty: bool,
+                proof: Path | None = None) -> int:
     until = time.monotonic() + 180
     while True:
         try:
-            actual = inspect_issue(public_reader(base), day, allow_empty)
-            if actual >= expected:
-                print(f"공개 확인 {datetime.now(KST).isoformat()} / 수집 {actual.isoformat()}")
+            documents = {}
+            fetch = public_reader(base)
+
+            def read(path: str) -> bytes:
+                documents[path] = fetch(path)
+                return documents[path]
+
+            actual = inspect_issue(read, day, allow_empty)
+            # 같은 수의 기사를 보강했을 때도 이전 HTML과 새 JSON의 혼합을 허용하지 않는다.
+            current = (f"data/{day}.json", f"daily/{day}.html", "daily/index.html")
+            if actual == expected and all(documents[path].replace(b"\r\n", b"\n") ==
+                                          (DOCS / path).read_bytes().replace(b"\r\n", b"\n")
+                                          for path in current):
+                now = datetime.now(KST)
+                issue = json.loads(documents[current[0]])
+                if proof:
+                    proof.write_text(json.dumps({"confirmed_at": now.isoformat(),
+                        "generated_at": actual.isoformat(), "total": issue["total"]}), encoding="utf-8")
+                print(f"공개 확인 {now.isoformat()} / 수집 {actual.isoformat()}")
                 return 0
             print("이전 수집본이 보입니다.")
         except ISSUE_ERRORS as err:
@@ -89,7 +107,8 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("command", choices=("plan", "check", "live"))
     ap.add_argument("--day")
-    ap.add_argument("--mode", choices=("auto", "force", "test"), default="auto")
+    ap.add_argument("--mode", choices=("auto", "force", "test", "probe"), default="auto")
+    ap.add_argument("--proof", type=Path)
     ap.add_argument("--allow-empty", action="store_true")
     args = ap.parse_args()
     now = datetime.now(KST)
@@ -112,10 +131,10 @@ def main() -> int:
             print("::warning::08:40 이후 미발행 복구를 시도합니다.")
         if os.getenv("GITHUB_OUTPUT"):
             with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
-                print(f"action={action}\nday={day}", file=output)
+                print(f"action={action}\nday={day}\nstarted={now.isoformat()}", file=output)
     elif args.command == "live":
         base = json.loads((DOCS.parent / "feeds.json").read_bytes())["site"]["base_url"]
-        return verify_live(base, day, stamp, args.allow_empty)
+        return verify_live(base, day, stamp, args.allow_empty, args.proof)
     else:
         print(f"발행본 검증 완료 {stamp.isoformat()}")
     return 0
