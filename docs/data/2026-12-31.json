@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:47:12.480977+09:00",
+  "generated_at": "2026-12-31T08:12:20.207058+09:00",
   "date": "2026-12-31",
   "categories": [
     {
@@ -305,6 +305,14 @@
           ]
         },
         {
+          "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+          "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+          "source": "BleepingComputer",
+          "published": "2026-12-31T07:47:28+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
           "title": "Princess Cruises phishing emails use real customer booking data",
           "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
           "source": "BleepingComputer",
@@ -341,14 +349,6 @@
           "link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
           "source": "BleepingComputer",
           "published": "2026-12-30T22:10:18+09:00",
-          "highlight": false,
-          "cves": []
-        },
-        {
-          "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
-          "link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
-          "source": "BleepingComputer",
-          "published": "2026-12-30T21:51:52+09:00",
           "highlight": false,
           "cves": []
         }
