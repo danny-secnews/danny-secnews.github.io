@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel>
+    <title>SecNews · 보안공지</title>
+    <link>https://danny-secnews.github.io/topics/</link>
+    <description>보안공지 관련 새 소식과 변경 이력</description>
+    <language>ko</language>
+    <item>
+      <title>Webmin 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73347</link>
+      <guid isPermaLink="false">secnews:article:5d9074fc3097b85631105725103d2f7a2fb7f2e6cbc58b8c5fac4d17d3944125</guid>
+      <category>보안공지</category>
+      <description>2026-12-30 · KISA 보안공지</description>
+      <pubDate>Wed, 30 Dec 2026 09:45:57 +0900</pubDate>
+    </item>
+    <item>
+      <title>MongoDB 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73346</link>
+      <guid isPermaLink="false">secnews:article:3c285a60316601cae803b962acf8b45c53166a9fe32108a3c800523bd055dcbc</guid>
+      <category>보안공지</category>
+      <description>2026-12-29 · KISA 보안공지</description>
+      <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
+    </item>
+    <item>
+      <title>연말연시·설 연휴 기간 사이버공격 대비 주의사항</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73345</link>
+      <guid isPermaLink="false">secnews:article:f591d36858a907c9b513a53e7348411705cf0edeafd580be5eabce152c1bb202</guid>
+      <category>보안공지</category>
+      <description>2026-12-25 · KISA 보안공지</description>
+      <pubDate>Fri, 25 Dec 2026 12:21:21 +0900</pubDate>
+    </item>
+    <item>
+      <title>ServiceNow 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73344</link>
+      <guid isPermaLink="false">secnews:article:022740a1228b5101fa1c15f18b4fe0849fb490c5df64da190dfdb0df0fe6c569</guid>
+      <category>보안공지</category>
+      <description>2026-12-25 · KISA 보안공지</description>
+      <pubDate>Fri, 25 Dec 2026 12:21:21 +0900</pubDate>
+    </item>
+    <item>
+      <title>VMware 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73343</link>
+      <guid isPermaLink="false">secnews:article:5db693172c423d9eb216c987e55305075e3eca6162b09559b9102cea7a966485</guid>
+      <category>보안공지</category>
+      <description>2026-12-23 · KISA 보안공지</description>
+      <pubDate>Wed, 23 Dec 2026 12:38:12 +0900</pubDate>
+    </item>
+    <item>
+      <title>Keycloak 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73342</link>
+      <guid isPermaLink="false">secnews:article:6d54d7976c078b2cf2d0b8b8d96f67bf586be571e18c4f94bdf6d587c1e1cc30</guid>
+      <category>보안공지</category>
+      <description>2026-12-23 · KISA 보안공지</description>
+      <pubDate>Wed, 23 Dec 2026 12:38:12 +0900</pubDate>
+    </item>
+    <item>
+      <title>2026년 사이버 위협 정보 분석·공유 시스템(C-TAS) 활용 우수사례집</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000127&amp;searchWrd=&amp;menuNo=205021&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73341</link>
+      <guid isPermaLink="false">secnews:article:fd3a47d657d90ddb0f8f2977234234d22645df65f9ade5b4fdb20cbfcd02d7eb</guid>
+      <category>보안공지</category>
+      <description>2026-12-22 · KISA 보고서·가이드</description>
+      <pubDate>Tue, 22 Dec 2026 13:10:38 +0900</pubDate>
+    </item>
+    <item>
+      <title>Obsoft 랜섬웨어 분석 보고서</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000127&amp;searchWrd=&amp;menuNo=205021&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73338</link>
+      <guid isPermaLink="false">secnews:article:30582b1c5b2524ab7feba3d6b251ac61ce33f4f160e8c6cce74147569e023c43</guid>
+      <category>보안공지</category>
+      <description>2026-12-21 · KISA 보고서·가이드</description>
+      <pubDate>Mon, 21 Dec 2026 11:38:28 +0900</pubDate>
+    </item>
+    <item>
+      <title>F5 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73340</link>
+      <guid isPermaLink="false">secnews:article:55a7e3ff45e48a44bcbae67928cafef7056eafd7f277f0a913f716fffb2d83ae</guid>
+      <category>보안공지</category>
+      <description>2026-12-21 · KISA 보안공지</description>
+      <pubDate>Mon, 21 Dec 2026 11:38:28 +0900</pubDate>
+    </item>
+    <item>
+      <title>Ascensio System 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73339</link>
+      <guid isPermaLink="false">secnews:article:c03435a3be869df0261273e494384f8cd941ace67ccd1788ea73fbb6947c235b</guid>
+      <category>보안공지</category>
+      <description>2026-12-21 · KISA 보안공지</description>
+      <pubDate>Mon, 21 Dec 2026 11:38:28 +0900</pubDate>
+    </item>
+    <item>
+      <title>Node.js 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73337</link>
+      <guid isPermaLink="false">secnews:article:0d12db8ae87ec515495322c3d764c6766f8664cb47b3ef8786f518b89d318653</guid>
+      <category>보안공지</category>
+      <description>2026-12-19 · KISA 보안공지</description>
+      <pubDate>Sat, 19 Dec 2026 11:38:23 +0900</pubDate>
+    </item>
+    <item>
+      <title>SonicWall 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73336</link>
+      <guid isPermaLink="false">secnews:article:76e4f322dbe0e9dd1638674365ba38aa9c7099928517ead92df4dcc63461efa4</guid>
+      <category>보안공지</category>
+      <description>2026-12-19 · KISA 보안공지</description>
+      <pubDate>Sat, 19 Dec 2026 11:38:23 +0900</pubDate>
+    </item>
+    <item>
+      <title>Fortinet 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73335</link>
+      <guid isPermaLink="false">secnews:article:16cafb234dbe615ef277d7f672b12161d319cf7611928b074b9e09841976f6fc</guid>
+      <category>보안공지</category>
+      <description>2026-12-19 · KISA 보안공지</description>
+      <pubDate>Sat, 19 Dec 2026 11:38:23 +0900</pubDate>
+    </item>
+    <item>
+      <title>PHP 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73334</link>
+      <guid isPermaLink="false">secnews:article:af5e629db71aab7c8599e8ed6a2ea8e9acd2615cd56e8ed350b1494c42478398</guid>
+      <category>보안공지</category>
+      <description>2026-12-19 · KISA 보안공지</description>
+      <pubDate>Sat, 19 Dec 2026 11:38:23 +0900</pubDate>
+    </item>
+    <item>
+      <title>지란지교시큐리티 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73333</link>
+      <guid isPermaLink="false">secnews:article:ece3d0979553b21491021e81e61f987a8c1961404df8ff283d41884a3d3b94a4</guid>
+      <category>보안공지</category>
+      <description>2026-12-19 · KISA 보안공지</description>
+      <pubDate>Sat, 19 Dec 2026 11:38:23 +0900</pubDate>
+    </item>
+    <item>
+      <title>Trellix 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73332</link>
+      <guid isPermaLink="false">secnews:article:80007a03023a3b1f3adb43058bb7c54ad01b33ec8569758339a9429657ba7d74</guid>
+      <category>보안공지</category>
+      <description>2026-12-18 · KISA 보안공지</description>
+      <pubDate>Fri, 18 Dec 2026 11:42:35 +0900</pubDate>
+    </item>
+    <item>
+      <title>Cisco 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73331</link>
+      <guid isPermaLink="false">secnews:article:bb2e8d25dc27be07d10fe932a7b954cb47f9b5de6c6263ae24326b822d084173</guid>
+      <category>보안공지</category>
+      <description>2026-12-18 · KISA 보안공지</description>
+      <pubDate>Fri, 18 Dec 2026 11:42:35 +0900</pubDate>
+    </item>
+    <item>
+      <title>Apache 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73330</link>
+      <guid isPermaLink="false">secnews:article:204d516bd1f9f54420af6f12ade7438f06bcd0499656dc1d574c3e5ff410f77e</guid>
+      <category>보안공지</category>
+      <description>2026-12-18 · KISA 보안공지</description>
+      <pubDate>Fri, 18 Dec 2026 11:42:35 +0900</pubDate>
+    </item>
+    <item>
+      <title>Oracle 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73329</link>
+      <guid isPermaLink="false">secnews:article:559f59d9eb1381c5b8ee354206203e19da73f8839a102a03fb3915f6d5c2b70b</guid>
+      <category>보안공지</category>
+      <description>2026-12-16 · KISA 보안공지</description>
+      <pubDate>Wed, 16 Dec 2026 19:16:48 +0900</pubDate>
+    </item>
+    <item>
+      <title>IIS NET 취약점 보안점검 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73328</link>
+      <guid isPermaLink="false">secnews:article:51a8850c40336eba6b82774489d3f35693ce19fad1d625ca9901caed0f0b9e31</guid>
+      <category>보안공지</category>
+      <description>2026-12-16 · KISA 보안공지</description>
+      <pubDate>Wed, 16 Dec 2026 19:16:48 +0900</pubDate>
+    </item>
+    <item>
+      <title>최근 침해사고 급증에 따른 기업 보안점검 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73325</link>
+      <guid isPermaLink="false">secnews:article:9a22a3acc30072ea34d50bae0c906755bbb32b51d87e998fad016273908039eb</guid>
+      <category>보안공지</category>
+      <description>2026-12-14 · KISA 보안공지</description>
+      <pubDate>Mon, 14 Dec 2026 19:58:31 +0900</pubDate>
+    </item>
+    <item>
+      <title>SolarWinds 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73327</link>
+      <guid isPermaLink="false">secnews:article:a86c0c0ad02662a2ed2a57b69bea32bcd4dec870c44e17e322e67e386f4f5575</guid>
+      <category>보안공지</category>
+      <description>2026-12-14 · KISA 보안공지</description>
+      <pubDate>Mon, 14 Dec 2026 19:58:31 +0900</pubDate>
+    </item>
+    <item>
+      <title>Apache 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73326</link>
+      <guid isPermaLink="false">secnews:article:fec905eca37ac6f1cce197f209822d9336dd83abb2ae5b5cfffccc2696d25546</guid>
+      <category>보안공지</category>
+      <description>2026-12-14 · KISA 보안공지</description>
+      <pubDate>Mon, 14 Dec 2026 19:58:31 +0900</pubDate>
+    </item>
+    <item>
+      <title>텔레그램 Mini App 악용 계정탈취 피싱 주의 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73324</link>
+      <guid isPermaLink="false">secnews:article:a2d04fcbbad138fc43542a9551080f8f7e28152c77bf6cdb982a9a7a2a54f50c</guid>
+      <category>보안공지</category>
+      <description>2026-12-12 · KISA 보안공지</description>
+      <pubDate>Sat, 12 Dec 2026 21:27:35 +0900</pubDate>
+    </item>
+    <item>
+      <title>Goddamn 랜섬웨어 분석 보고서</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000127&amp;searchWrd=&amp;menuNo=205021&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73322</link>
+      <guid isPermaLink="false">secnews:article:2702154cdc632d36760eff85cbf5c79df58c4539a80d8a5be3c5056df10aa388</guid>
+      <category>보안공지</category>
+      <description>2026-12-11 · KISA 보고서·가이드</description>
+      <pubDate>Fri, 11 Dec 2026 21:18:51 +0900</pubDate>
+    </item>
+    <item>
+      <title>Citrix 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73323</link>
+      <guid isPermaLink="false">secnews:article:ea72210f86c985b07a137ff640bf4e3ee71db721657eb13bc42c61cd78056c37</guid>
+      <category>보안공지</category>
+      <description>2026-12-11 · KISA 보안공지</description>
+      <pubDate>Fri, 11 Dec 2026 21:18:51 +0900</pubDate>
+    </item>
+    <item>
+      <title>Microsoft 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73321</link>
+      <guid isPermaLink="false">secnews:article:9ec35837c4ceb94e51a90943b0fd1ecff98f7b50c4d868de11c50e83b03efff5</guid>
+      <category>보안공지</category>
+      <description>2026-12-11 · KISA 보안공지</description>
+      <pubDate>Fri, 11 Dec 2026 21:18:51 +0900</pubDate>
+    </item>
+    <item>
+      <title>GeoServer 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73320</link>
+      <guid isPermaLink="false">secnews:article:93155c795cb1a4c12933bbe9c1cf7308a1780decbd20d1b4ce5ee127a5ee4926</guid>
+      <category>보안공지</category>
+      <description>2026-12-11 · KISA 보안공지</description>
+      <pubDate>Fri, 11 Dec 2026 21:18:51 +0900</pubDate>
+    </item>
+    <item>
+      <title>Palo Alto Networks 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73319</link>
+      <guid isPermaLink="false">secnews:article:fcdf6a955af3a8174f790a74fe756f139b6e60d517427548d55a0c51369a16a2</guid>
+      <category>보안공지</category>
+      <description>2026-12-11 · KISA 보안공지</description>
+      <pubDate>Fri, 11 Dec 2026 21:18:51 +0900</pubDate>
+    </item>
+    <item>
+      <title>F5 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73318</link>
+      <guid isPermaLink="false">secnews:article:e91ea27b6172bb88dc39fd6dc3eb2e451e949d4b6b49f7df857a3e04ce28bf58</guid>
+      <category>보안공지</category>
+      <description>2026-12-11 · KISA 보안공지</description>
+      <pubDate>Fri, 11 Dec 2026 21:18:51 +0900</pubDate>
+    </item>
+    <item>
+      <title>Node.js 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73317</link>
+      <guid isPermaLink="false">secnews:article:85ba53aabba60c135ecd0f83d4e422c988b22f13c8e1e85d24b7eefaa3f7c0a0</guid>
+      <category>보안공지</category>
+      <description>2026-12-10 · KISA 보안공지</description>
+      <pubDate>Thu, 10 Dec 2026 20:33:12 +0900</pubDate>
+    </item>
+    <item>
+      <title>Adobe 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73316</link>
+      <guid isPermaLink="false">secnews:article:cf10a5e1715f3e2d895465264d39153501b896f9048d29d98a2b2b2efeafa7bd</guid>
+      <category>보안공지</category>
+      <description>2026-12-10 · KISA 보안공지</description>
+      <pubDate>Thu, 10 Dec 2026 20:33:12 +0900</pubDate>
+    </item>
+    <item>
+      <title>MongoDB 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73315</link>
+      <guid isPermaLink="false">secnews:article:144fabb63ebb7922a984b5b89c88b26625895aaaeb5a19730ea17885494d8e1b</guid>
+      <category>보안공지</category>
+      <description>2026-12-10 · KISA 보안공지</description>
+      <pubDate>Thu, 10 Dec 2026 20:33:12 +0900</pubDate>
+    </item>
+    <item>
+      <title>Linux 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73314</link>
+      <guid isPermaLink="false">secnews:article:54a167e0b55327732244cb3fba2e4dc441ec23ce6e37c4a1d1bdb6d5c83284d2</guid>
+      <category>보안공지</category>
+      <description>2026-12-10 · KISA 보안공지</description>
+      <pubDate>Thu, 10 Dec 2026 20:33:12 +0900</pubDate>
+    </item>
+    <item>
+      <title>Fortinet 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73310</link>
+      <guid isPermaLink="false">secnews:article:6e485c89c4ac185e00358d8dc58c7eb78cd0792c2d4bf7dace6cd61bb4b302ca</guid>
+      <category>보안공지</category>
+      <description>2026-12-10 · KISA 보안공지</description>
+      <pubDate>Thu, 10 Dec 2026 20:33:12 +0900</pubDate>
+    </item>
+    <item>
+      <title>TeamViewer 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73309</link>
+      <guid isPermaLink="false">secnews:article:ff4a2731da780e0e1e1a2cc66e23b944a37c2159963b0c51ead93cfc0fe14b55</guid>
+      <category>보안공지</category>
+      <description>2026-12-10 · KISA 보안공지</description>
+      <pubDate>Thu, 10 Dec 2026 20:33:12 +0900</pubDate>
+    </item>
+    <item>
+      <title>MS 12월 보안 위협에 따른 정기 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73308</link>
+      <guid isPermaLink="false">secnews:article:d9ba6f3f19009d141c9038f4b98fef6d84b70509ee6b7c17febc1b067438b7bd</guid>
+      <category>보안공지</category>
+      <description>2026-12-09 · KISA 보안공지</description>
+      <pubDate>Wed, 09 Dec 2026 16:55:12 +0900</pubDate>
+    </item>
+    <item>
+      <title>Microsoft 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73307</link>
+      <guid isPermaLink="false">secnews:article:be8728c83f683a4c46d89690486eb16fb883afe93d36e21b1346fd036f71726e</guid>
+      <category>보안공지</category>
+      <description>2026-12-09 · KISA 보안공지</description>
+      <pubDate>Wed, 09 Dec 2026 16:55:12 +0900</pubDate>
+    </item>
+    <item>
+      <title>SAP 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73306</link>
+      <guid isPermaLink="false">secnews:article:6691e2fddd603ce6230d04fc46d4bd70794dd557537b3546063c37f98364ccc0</guid>
+      <category>보안공지</category>
+      <description>2026-12-09 · KISA 보안공지</description>
+      <pubDate>Wed, 09 Dec 2026 16:55:12 +0900</pubDate>
+    </item>
+    <item>
+      <title>Atlassian 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73305</link>
+      <guid isPermaLink="false">secnews:article:e8f465ba6fe1b7b5125be0636ded2b66bab8a496e1e0752b1be5974864690052</guid>
+      <category>보안공지</category>
+      <description>2026-12-08 · KISA 보안공지</description>
+      <pubDate>Tue, 08 Dec 2026 17:33:43 +0900</pubDate>
+    </item>
+    <item>
+      <title>Microsoft 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73304</link>
+      <guid isPermaLink="false">secnews:article:89f7e8fa452efd70c1d92d324bab769e9cfb8dff3d4390486eb5a4158ec74915</guid>
+      <category>보안공지</category>
+      <description>2026-12-08 · KISA 보안공지</description>
+      <pubDate>Tue, 08 Dec 2026 17:33:43 +0900</pubDate>
+    </item>
+    <item>
+      <title>NVIDIA 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73303</link>
+      <guid isPermaLink="false">secnews:article:79c861eb95115d60272ea88843d42df24f6833eaff47869233ebe4a488a4bc5e</guid>
+      <category>보안공지</category>
+      <description>2026-12-08 · KISA 보안공지</description>
+      <pubDate>Tue, 08 Dec 2026 17:33:43 +0900</pubDate>
+    </item>
+    <item>
+      <title>TeamViewer 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73302</link>
+      <guid isPermaLink="false">secnews:article:6b46162bef99391c741c2cce87218391553e4bfdc82474b1b4b345d39728e91e</guid>
+      <category>보안공지</category>
+      <description>2026-12-04 · KISA 보안공지</description>
+      <pubDate>Fri, 04 Dec 2026 20:39:54 +0900</pubDate>
+    </item>
+    <item>
+      <title>Veeam 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73301</link>
+      <guid isPermaLink="false">secnews:article:588d39bd75059dcdaec8ed770239eb2f1a7315f77ebb019ec75ee4913f40fd68</guid>
+      <category>보안공지</category>
+      <description>2026-12-04 · KISA 보안공지</description>
+      <pubDate>Fri, 04 Dec 2026 20:39:54 +0900</pubDate>
+    </item>
+    <item>
+      <title>IBM 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73300</link>
+      <guid isPermaLink="false">secnews:article:a9668a78925562eaff311294627807baf40c58badc475cebfde4f0837c2b51c1</guid>
+      <category>보안공지</category>
+      <description>2026-12-04 · KISA 보안공지</description>
+      <pubDate>Fri, 04 Dec 2026 20:39:54 +0900</pubDate>
+    </item>
+    <item>
+      <title>Django 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73299</link>
+      <guid isPermaLink="false">secnews:article:e84686a58c996ea508f023135c2dea186f680a8aa1563bee7f1385c538c7b919</guid>
+      <category>보안공지</category>
+      <description>2026-12-04 · KISA 보안공지</description>
+      <pubDate>Fri, 04 Dec 2026 20:39:54 +0900</pubDate>
+    </item>
+    <item>
+      <title>Spring 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=73298</link>
+      <guid isPermaLink="false">secnews:article:415ac6b25970973fc733cab029df166e6742cd70c88bf0f69a2d5062d56650e1</guid>
+      <category>보안공지</category>
+      <description>2026-12-04 · KISA 보안공지</description>
+      <pubDate>Fri, 04 Dec 2026 20:39:54 +0900</pubDate>
+    </item>
+    <item>
+      <title>OpenSSL 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=72340</link>
+      <guid isPermaLink="false">secnews:article:c5b242ea88ecfdcf405ea0a476b03e0ceedfcf21a4959cc0874ceb6071278e06</guid>
+      <category>보안공지</category>
+      <description>2026-12-03 · KISA 보안공지</description>
+      <pubDate>Thu, 03 Dec 2026 03:28:28 +0900</pubDate>
+    </item>
+    <item>
+      <title>HPE 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=72339</link>
+      <guid isPermaLink="false">secnews:article:4272236e99b359be4eeb443a756a8fe7554c61d60987b2ff7d35770433c37b8b</guid>
+      <category>보안공지</category>
+      <description>2026-12-03 · KISA 보안공지</description>
+      <pubDate>Thu, 03 Dec 2026 03:28:28 +0900</pubDate>
+    </item>
+    <item>
+      <title>Linux 제품 보안 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&amp;bbsId=B0000133&amp;searchWrd=&amp;menuNo=205020&amp;pageIndex=1&amp;categoryCode=&amp;nttId=72338</link>
+      <guid isPermaLink="false">secnews:article:6ab411460ccf49f8d6ea7681d36f56a11e48c648665efb7dc0825362f5913bff</guid>
+      <category>보안공지</category>
+      <description>2026-12-03 · KISA 보안공지</description>
+      <pubDate>Thu, 03 Dec 2026 03:28:28 +0900</pubDate>
+    </item>
+  </channel>
+</rss>

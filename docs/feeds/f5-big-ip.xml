@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel>
+    <title>SecNews · F5 BIG-IP</title>
+    <link>https://danny-secnews.github.io/topics/</link>
+    <description>F5 BIG-IP 관련 새 소식과 변경 이력</description>
+    <language>ko</language>
+    <item>
+      <title>[보강] 운영·대기 장비 확인 방법</title>
+      <link>https://danny-secnews.github.io/kisa-cert/kisa_weekly_2026-12-21_public.html</link>
+      <guid isPermaLink="false">secnews:change:f5-report</guid>
+      <category>보강</category>
+      <description>2026-12-30 · SecNews 주간 분석에 장비별 버전과 설정 동기화 확인 방법을 정리했습니다.</description>
+    </item>
+    <item>
+      <title>[최초 공지] F5 BIG-IP 업데이트 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=73340</link>
+      <guid isPermaLink="false">secnews:change:f5-kisa</guid>
+      <category>최초 공지</category>
+      <description>2026-12-21 · KISA가 CVE-2026-41225의 영향 범위와 계열별 수정 버전을 안내했습니다.</description>
+    </item>
+    <item>
+      <title>[최초 공지] BIG-IP APM 별도 공지</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=73318</link>
+      <guid isPermaLink="false">secnews:change:f5-apm-kisa</guid>
+      <category>최초 공지</category>
+      <description>2026-12-11 · 12월 21일 공지와 대상이 다릅니다. APM 관련 CVE-2026-145717의 영향 범위는 이 공지에서 확인하세요.</description>
+    </item>
+    <item>
+      <title>F5 warns of BIG-IP APM, AI security zero-days exploited in attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/</link>
+      <guid isPermaLink="false">secnews:article:b54d0e4b953a6716ad0a2c9d346ff7c36f6927139a97b07951b7036705078bea</guid>
+      <category>해외 보안</category>
+      <description>2026-12-11 · BleepingComputer</description>
+      <pubDate>Fri, 11 Dec 2026 21:18:51 +0900</pubDate>
+    </item>
+    <item>
+      <title>F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability</title>
+      <link>https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html</link>
+      <guid isPermaLink="false">secnews:article:dfc768aefd1c474599c52840415788874406fa0be5a4be488e8bd8ce39b34fd3</guid>
+      <category>해외 보안</category>
+      <description>2026-12-10 · The Hacker News</description>
+      <pubDate>Thu, 10 Dec 2026 20:33:12 +0900</pubDate>
+    </item>
+    <item>
+      <title>F5 BIG-IP, 인증 없는 원격 코드 실행 위험…APM·트래픽 처리 설정 점검 필요</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=209642</link>
+      <guid isPermaLink="false">secnews:article:2dfd826add7585320e2478f8be43051e01f68923c43fec79be21af898ac0f70d</guid>
+      <category>국내 보안</category>
+      <description>2026-11-21 · 데일리시큐</description>
+      <pubDate>Sat, 21 Nov 2026 13:15:21 +0900</pubDate>
+    </item>
+    <item>
+      <title>F5 Warns 6 Critical BIG-IP Flaws Can Crash Traffic in Specific Setups, May Allow RCE</title>
+      <link>https://thehackernews.com/2026/11/f5-warns-6-critical-big-ip-flaws-can.html</link>
+      <guid isPermaLink="false">secnews:article:4ab4f5e03685767a0a27b7d9fc27b733513f92ea8211c6d54bcdbb0ff2caeee9</guid>
+      <category>해외 보안</category>
+      <description>2026-11-19 · The Hacker News</description>
+      <pubDate>Thu, 19 Nov 2026 13:29:09 +0900</pubDate>
+    </item>
+    <item>
+      <title>F5 BIG-IP APM 제로데이 실제 공격…인증 없이 원격코드 실행</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=208595</link>
+      <guid isPermaLink="false">secnews:article:d6d257e885e1630d059207ee12d7e066ff7d9ffb626683a9cc5f219dbda24f65</guid>
+      <category>국내 보안</category>
+      <description>2026-09-24 · 데일리시큐</description>
+      <pubDate>Thu, 24 Sep 2026 08:46:37 +0900</pubDate>
+    </item>
+    <item>
+      <title>F5 Patches Critical BIG-IP APM Zero-Day Exploited for Unauthenticated RCE on OAuth Servers</title>
+      <link>https://thehackernews.com/2026/09/f5-patches-critical-big-ip-apm-zero-day.html</link>
+      <guid isPermaLink="false">secnews:article:54af9eeed99cf72334722e55c1e3ebb257964735b394e9a7edb4bbd624bf9c97</guid>
+      <category>해외 보안</category>
+      <description>2026-09-24 · The Hacker News</description>
+      <pubDate>Thu, 24 Sep 2026 08:46:37 +0900</pubDate>
+    </item>
+    <item>
+      <title>F5 patches BIG-IP APM zero-day flaw exploited in RCE attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/f5-warns-of-big-ip-apm-remote-code-execution-zero-day-exploited-in-attacks/</link>
+      <guid isPermaLink="false">secnews:article:e1f16ad60edbc25a9b408cfdda5961b6eb0c3994ea7604c454523d8dc582cab6</guid>
+      <category>해외 보안</category>
+      <description>2026-09-24 · BleepingComputer</description>
+      <pubDate>Thu, 24 Sep 2026 08:46:37 +0900</pubDate>
+    </item>
+  </channel>
+</rss>

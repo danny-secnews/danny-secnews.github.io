@@ -42,8 +42,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: 발행 조건 시험
-        run: python -m unittest discover -s scripts
+      - name: 일반호 발행 조건 시험
+        run: |
+          # 부가 기능의 회귀 시험은 편집 워크플로에서 수행한다.
+          for suite in build collect publication monitor; do
+            python -m unittest discover -s scripts -p "test_$suite.py"
+          done
       - name: 한국 날짜와 발행 상태 확인
         id: plan
         run: python scripts/publication.py plan --mode "$MODE"
@@ -71,7 +75,15 @@ jobs:
           python tools/build_manifest.py --no-nav --check
           python scripts/publication.py check --day "$DAY" $EMPTY
           git diff --exit-code -- docs/index.html
-      - name: 오늘자 파일만 커밋
+      - name: 검색·검토 조치·주제별 구독 갱신
+        id: hub
+        if: steps.plan.outputs.action != 'skip' && inputs.mode != 'probe'
+        continue-on-error: true
+        run: |
+          python scripts/desk.py
+          python scripts/search_index.py
+          python scripts/hub.py
+      - name: 오늘자 파일 및 검증한 부가 자료 커밋
         id: publish
         if: steps.plan.outputs.action != 'skip' && inputs.mode != 'test' && inputs.mode != 'probe'
         env:
@@ -81,24 +93,53 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -- "docs/daily/$DAY.html" docs/daily/index.html "docs/data/$DAY.json" \
             docs/data/archive.json docs/data/manifest.json docs/rss.xml
+          if [[ "${{ steps.hub.outcome }}" == success ]]; then
+            git add -- docs/data/desk.json docs/data/search docs/topics docs/feeds
+          else
+            echo "::warning::검색·구독 갱신 실패. 이전 부가 자료를 유지하고 일반호만 발행합니다."
+            # 이 실행 전용 checkout에서 미완성된 부가 자료가 재시도를 막지 않게 한다.
+            git restore --worktree -- docs/data/desk.json docs/data/search docs/topics docs/feeds
+          fi
           if git diff --staged --quiet; then
             echo "변경 없음"
             exit 0
           fi
           git commit -m "publish: $DAY 보안이슈"
-          # 다른 변경은 보존한다. 목록만 충돌하면 최신 main의 문서를 포함해 다시 만든다.
+          # 자동 생성 파일만 충돌하면 최신 main의 문서와 함께 다시 만든다.
           if ! git push origin HEAD:main; then
             git fetch origin main
             if ! git rebase origin/main; then
-              [[ "$(git diff --name-only --diff-filter=U)" == docs/data/manifest.json ]] || exit 1
+              conflicts=$(git diff --name-only --diff-filter=U)
+              [[ -n "$conflicts" ]] || exit 1
+              if grep -Ev '^docs/(data/(manifest\.json|desk\.json|search/[^/]+\.json)|topics/.*index\.html|feeds/[^/]+\.xml)$' <<< "$conflicts"; then exit 1; fi
               python tools/build_manifest.py --no-nav
               git add -- docs/data/manifest.json
+              if [[ "${{ steps.hub.outcome }}" == success ]]; then
+                python scripts/desk.py
+                python scripts/search_index.py
+                python scripts/hub.py
+                git add -- docs/data/desk.json docs/data/search docs/topics docs/feeds
+              fi
               GIT_EDITOR=true git rebase --continue
+            fi
+            if [[ "${{ steps.hub.outcome }}" == success ]]; then
+              python scripts/desk.py
+              python scripts/search_index.py
+              python scripts/hub.py
+              git add -- docs/data/desk.json docs/data/search docs/topics docs/feeds
+              if ! git diff --cached --quiet; then git commit -m "portal: 최신 분석과 구독 동기화"; fi
             fi
             python tools/build_manifest.py --no-nav --check
             python scripts/publication.py check --day "$DAY" $EMPTY
             git push origin HEAD:main
           fi
+      - name: 시험 모드 부가 자료 검증
+        if: inputs.mode == 'test'
+        run: |
+          test "${{ steps.hub.outcome }}" = success
+          python scripts/desk.py --check
+          python scripts/search_index.py --check
+          python scripts/hub.py --check
       - name: 운영 사이트 최신호 확인
         id: live
         if: inputs.mode != 'test'

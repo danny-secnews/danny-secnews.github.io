@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel>
+    <title>SecNews · ServiceNow AI Platform</title>
+    <link>https://danny-secnews.github.io/topics/</link>
+    <description>ServiceNow AI Platform 관련 새 소식과 변경 이력</description>
+    <language>ko</language>
+    <item>
+      <title>[보강] 인스턴스별 조치 확인 방법</title>
+      <link>https://danny-secnews.github.io/kisa-cert/kisa_weekly_2026-12-21_public.html</link>
+      <guid isPermaLink="false">secnews:change:sn-report</guid>
+      <category>보강</category>
+      <description>2026-12-30 · SecNews 주간 분석에서 두 취약점의 해결 여부를 따로 남기는 방법을 소개합니다.</description>
+    </item>
+    <item>
+      <title>서비스나우 AI 플랫폼 취약점, 패치 전 실제 악용…미 연방 민간기관에 25일까지 조치 요구</title>
+      <link>https://www.dailysecu.com/news/articleView.html?idxno=210482</link>
+      <guid isPermaLink="false">secnews:article:5ff5c2f9cd6284c12444ad16d8a541ede0157cdfabb0ddf3fb86a33970b76576</guid>
+      <category>국내 보안</category>
+      <description>2026-12-25 · 데일리시큐</description>
+      <pubDate>Fri, 25 Dec 2026 12:21:21 +0900</pubDate>
+    </item>
+    <item>
+      <title>[최초 공지] ServiceNow AI Platform 패치 권고</title>
+      <link>https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=73344</link>
+      <guid isPermaLink="false">secnews:change:sn-kisa</guid>
+      <category>최초 공지</category>
+      <description>2026-12-24 · CVE-2026-129922와 CVE-2026-138442의 수정 패치를 각각 확인할 수 있습니다.</description>
+    </item>
+    <item>
+      <title>서비스나우·아이폰 백업 결함 ‘실제 악용’... 미국 CISA, 연방기관에 25일까지 조치 명령</title>
+      <link>https://www.boannews.com/news/articleView.html?idxno=148185</link>
+      <guid isPermaLink="false">secnews:article:72212aa2ffa48f2907e99c0b0882e3f844f3ccd8a7bc52c4c1611d83d8a99cc7</guid>
+      <category>국내 보안</category>
+      <description>2026-12-24 · 보안뉴스 사건·사고</description>
+      <pubDate>Thu, 24 Dec 2026 12:41:07 +0900</pubDate>
+    </item>
+    <item>
+      <title>ServiceNow warns of AI Platform zero-day exploited in attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/</link>
+      <guid isPermaLink="false">secnews:article:3380de9b3fc1eca463c90f7747c82bd586fa1a16a9b65c5a268e7e42e14cb212</guid>
+      <category>해외 보안</category>
+      <description>2026-12-24 · BleepingComputer</description>
+      <pubDate>Thu, 24 Dec 2026 12:41:07 +0900</pubDate>
+    </item>
+    <item>
+      <title>Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution</title>
+      <link>https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html</link>
+      <guid isPermaLink="false">secnews:article:c2b894121577beff70958242759d2c16ac64543b5cc33c702a247d77b3c7a75a</guid>
+      <category>해외 보안</category>
+      <description>2026-12-19 · The Hacker News</description>
+      <pubDate>Sat, 19 Dec 2026 11:38:23 +0900</pubDate>
+    </item>
+  </channel>
+</rss>
