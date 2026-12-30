@@ -16,8 +16,11 @@
 <link rel="preload" href="assets/pretendard.woff2" as="font" type="font/woff2" crossorigin>
 <script>try { const t = localStorage.getItem('secnews:theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
 <link rel="stylesheet" href="assets/home.css?v=monitor1">
+<link rel="stylesheet" href="assets/hub.css?v=1">
 <script src="assets/briefings.js" defer></script>
-<script src="assets/home.js?v=monitor1" defer></script>
+<script src="assets/search-engine.js?v=1" defer></script>
+<script src="assets/home.js?v=hub1" defer></script>
+<script src="assets/hub.js?v=1" defer></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -48,9 +51,10 @@
       <a href="daily/">데일리 브리핑</a>
       <a href="kisa-cert/">KISA 주간</a>
       <a href="law/">법령·제도</a>
+      <a href="topics/">주제별 보기</a>
     </nav>
     <div class="tools">
-      <button id="search-open" aria-label="뉴스 검색" aria-keyshortcuts="/" aria-haspopup="dialog"><svg class="icon"><use href="#search"/></svg><span>뉴스 검색</span><kbd>/</kbd></button>
+      <button id="search-open" aria-label="뉴스·분석 통합 검색" aria-keyshortcuts="/" aria-haspopup="dialog"><svg class="icon"><use href="#search"/></svg><span>뉴스·분석 검색</span><kbd>/</kbd></button>
       <button id="saved-open" class="icon-btn" title="저장한 기사" aria-label="저장한 기사" aria-haspopup="dialog"><svg class="icon"><use href="#bookmark"/></svg></button>
       <button id="theme" class="icon-btn" aria-label="테마 전환"><svg class="icon"><use href="#moon"/></svg></button>
     </div>
@@ -95,6 +99,14 @@
       <div id="total"></div>
       <div id="chart" role="group" aria-label="일별 기사 수집 건수. 날짜를 선택하면 해당 브리핑을 엽니다."></div>
     </section>
+    <section class="panel" id="action-panel" aria-labelledby="priority-heading" hidden>
+      <div class="row">
+        <h2 id="priority-heading"><svg class="icon"><use href="#shield"/></svg>오늘 확인할 조치</h2>
+        <div class="desk-links"><a id="my-topics" href="topics/#interests">관심 주제 설정 →</a></div>
+      </div>
+      <div id="action-list"></div>
+      <div id="action-expanded" hidden></div>
+    </section>
     <section class="panel feed" id="feed" aria-labelledby="feed-heading">
       <div class="row">
         <h2 id="feed-heading"><svg class="icon"><use href="#news"/></svg>보안 뉴스 <span id="count" aria-live="polite"></span></h2>
@@ -125,11 +137,19 @@
   </div>
 </main>
 <footer class="container">
-  <span>SecNews <b>·</b> Danny Kim</span><span>공개 자료를 모아 정리합니다. 자세한 내용은 각 원문에서 확인하세요.</span>
+  <span>SecNews <b>·</b> Danny Kim</span><a href="topics/#interests">내 관심 소식</a><a href="topics/#subscriptions">분야별 RSS 구독</a><span>자세한 내용은 각 원문에서 확인하세요.</span>
 </footer>
 <dialog id="dialog" aria-labelledby="dialog-title">
   <div class="row"><h2 id="dialog-title">뉴스 검색</h2><button id="close-dialog" class="icon-btn" aria-label="닫기"><svg class="icon"><use href="#close"/></svg></button></div>
-  <div class="search-field"><svg class="icon"><use href="#search"/></svg><input id="query" type="search" autocomplete="off" placeholder="제목, 출처, CVE 번호로 검색" aria-label="뉴스 검색"></div>
+  <div class="search-field"><svg class="icon"><use href="#search"/></svg><input id="query" type="search" maxlength="100" autocomplete="off" placeholder="제품명, CVE 번호 또는 정책 주제" aria-label="뉴스·분석 검색"></div>
+  <div class="search-options" id="search-options" hidden>
+    <div role="group" aria-label="발행일 기준 검색 기간">
+      <button data-days="7" aria-pressed="false">7일</button><button data-days="90" aria-pressed="true">90일</button><button data-days="365" aria-pressed="false">1년</button>
+    </div>
+    <div role="group" aria-label="자료 종류">
+      <button data-kind="all" aria-pressed="true">전체</button><button data-kind="news" aria-pressed="false">뉴스</button><button data-kind="report" aria-pressed="false">분석</button>
+    </div>
+  </div>
   <p id="info" aria-live="polite"></p>
   <ul class="articles" id="results"></ul>
 </dialog>

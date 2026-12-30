@@ -297,23 +297,73 @@
     $("articles").children[first]?.querySelector("a").focus({preventScroll: true});
   };
 
-  function renderResults() {
-    const search = mode === "search";
-    const query = $("query").value.trim().toLowerCase().split(/\s+/);
-    const items = search ? weekly.filter(it => {
+  let searchDays = 90, kind = "all", searchRequest = 0;
+  function showRows(items, message) {
+    const list = $("results");
+    $("info").textContent = message;
+    list.replaceChildren();
+    list.scrollTop = 0;
+    if (!items.length) list.append(el("li", mode === "search" ? "일치하는 자료가 없습니다." : "뉴스 옆의 북마크를 눌러 기사를 저장하세요.", "empty"));
+    let position = 0;
+    function next() {
+      const batch = items.slice(position, mode === "saved" ? items.length : position+25);
+      list.append(...batch.map(articleRow));
+      position += batch.length;
+      if (position < items.length) {
+        const more = button("검색 결과 더보기", "more");
+        const li = el("li");
+        li.append(more);
+        list.append(li);
+        more.onclick = () => {
+          li.remove();
+          const i = position;
+          next();
+          list.children[i]?.querySelector("a")?.focus({preventScroll:true});
+        };
+      }
+      syncBookmarks();
+    }
+    next();
+  }
+  async function renderResults() {
+    const request = ++searchRequest;
+    if (mode !== "search") return showRows([...saved.values()].reverse(), "이 브라우저에 저장한 자료입니다.");
+    const query = $("query").value.trim();
+    const words = query.toLowerCase().split(/\s+/);
+    const local = kind === "report" ? [] : weekly.filter(it => {
       const text = [it.title, it.source, ...it.cves].join(" ").toLowerCase();
-      return query.every(q => text.includes(q));
-    }) : [...saved.values()].reverse();
-    $("info").textContent = search ? searchScope + " · 중복 제외 " + items.length + "건" : "이 브라우저에 저장한 기사입니다.";
-    $("results").replaceChildren(...items.map(articleRow));
-    if (!items.length) $("results").append(el("li", search ? "일치하는 기사가 없습니다." : "뉴스 옆의 북마크를 눌러 기사를 저장하세요.", "empty"));
-    $("results").scrollTop = 0;
-    syncBookmarks();
+      return words.every(q => text.includes(q));
+    });
+    const fallback = () => showRows(local, "통합 색인에 연결하지 못했습니다. " + searchScope + " 뉴스만 검색 가능");
+    if (!window.SecNewsSearch) return fallback();
+    showRows(local.slice(0, 10), "발행 자료를 검색하고 있습니다.");
+    try {
+      const result = await window.SecNewsSearch.search(query, {date:selected, days:searchDays, kind});
+      if (request !== searchRequest) return;
+      const rows = result.items.filter(validItem);
+      if (result.incomplete) {
+        const links = new Set(rows.map(r=>r.link));
+        rows.push(...local.filter(r=>!links.has(r.link)));
+      }
+      showRows(rows, result.from + " ~ " + result.to + " · 중복 제외 " + rows.length + "건" +
+        (result.incomplete ? " (일부 자료 미확인)" : ""));
+    } catch { if (request === searchRequest) fallback(); }
+  }
+  if ($("search-options")) {
+    for (const option of $("search-options").querySelectorAll("button")) {
+      option.onclick = () => {
+        for (const btn of option.parentElement.children) btn.setAttribute("aria-pressed", String(btn === option));
+        if (option.dataset.days) searchDays = Number(option.dataset.days);
+        else kind = option.dataset.kind;
+        renderResults();
+      };
+    }
   }
   function showDialog(which) {
     mode = which;
     const search = mode === "search";
-    $("dialog-title").textContent = search ? "뉴스 검색" : "저장한 기사";
+    $("dialog-title").textContent = search ? "뉴스·분석 통합 검색" : "저장한 자료";
+    if ($("search-options")) $("search-options").hidden = !search || !window.SecNewsSearch;
     document.querySelector(".search-field").hidden = !search;
     $("query").value = "";
     renderResults();
@@ -564,6 +614,7 @@
     selected = key;
     renderMonitor();
     $("date").value = key;
+    window.dispatchEvent(new Event("secnews:date"));
     $("date-label").textContent = niceDate(key);
     $("notice").hidden = true;
     $("notice").replaceChildren();
@@ -584,7 +635,7 @@
     articles = issue?.items || [];
     weekly = week;
     searchScope = md(keys[0]) + " – " + md(key) + " 발행분" + (incomplete.length ? " (일부 누락)" : "");
-    $("search-open").disabled = !weekly.length;
+    $("search-open").disabled = !weekly.length && !window.SecNewsSearch;
     $("share").hidden = !issue;
     active = "all";
     limit = pageSize;
