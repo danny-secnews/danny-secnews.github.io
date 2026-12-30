@@ -16,7 +16,8 @@
     ["", "홈"],
     ["daily", "데일리 브리핑"],
     ["kisa-cert", "KISA 주간"],
-    ["law", "법령·제도"]
+    ["law", "법령·제도"],
+    ["topics", "주제별 보기"]
   ];
 
   var me = document.currentScript;
@@ -72,7 +73,7 @@
       .home {min-height:58px; font-size:22px}
       .home img {width:27px; height:auto; margin-right:7px}
       .links {order:1; width:100%; justify-content:space-between; gap:0 8px}
-      .links a {min-height:44px; font-size:clamp(13px,3.8vw,16px)}
+      .links a {min-height:44px; font-size:clamp(12px,3.35vw,16px)}
     }
   ` + TONES;
 
@@ -126,6 +127,29 @@
   nav.appendChild(inner);
   shadow.appendChild(nav);
   body.insertBefore(host, body.firstChild);
+
+  // 기존 고유주소에서도 동일한 사건의 정정과 철회를 표시한다.
+  if (window.fetch && /^(kisa-cert|law)\/.+\.html$/.test(rel)) {
+    fetch(new URL("data/desk.json", root).href, {cache:"no-cache"})
+      .then(function(r){ return r.ok ? r.json() : null; })
+      .then(function(data){
+        if (!data || !Array.isArray(data.events)) return;
+        var related = new Set(data.events.filter(function(e){
+          return new URL(e.link).pathname === path && new URL(e.link).hostname === "danny-secnews.github.io";
+        }).map(function(e){ return e.case_id; }));
+        var changes = data.events.filter(function(e){
+          return related.has(e.case_id) && (e.type === "correction" || e.type === "withdrawal");
+        });
+        changes.reverse().forEach(function(e){
+          if (!/^[a-z0-9-]+$/.test(e.topic)) return;
+          var info = document.createElement("a");
+          info.href = new URL("topics/" + e.topic + "/", root).href;
+          info.textContent = (e.type==="withdrawal"?"철회":"정정")+" · "+e.date+" · "+e.note+"  → 변경 이력";
+          info.style.cssText = "display:block;padding:12px 20px;background:#fff0db;color:#803500;font:600 15px/1.55 sans-serif;";
+          shadow.append(info);
+        });
+      }).catch(function(){ /* 원문은 자체적으로 읽을 수 있다. */ });
+  }
 
   // 페이지 배경 밝기에 맞춰 색 선택 (본문이 다크 모드를 지원하지 않으면 바도 밝게 유지)
   function luminance(color) {
