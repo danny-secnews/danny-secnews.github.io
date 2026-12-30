@@ -1,0 +1,345 @@
+{
+  "generated_at": "2026-12-30T09:45:57.981923+09:00",
+  "date": "2026-12-30",
+  "categories": [
+    {
+      "id": "kisa",
+      "name": "KISA 보안공지·취약점",
+      "emoji": "🚨",
+      "items": [
+        {
+          "title": "Webmin 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73347",
+          "source": "KISA 보안공지",
+          "published": "2026-12-29T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "MongoDB 제품 보안 업데이트 권고",
+          "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73346",
+          "source": "KISA 보안공지",
+          "published": "2026-12-29T23:59:00+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "name": "개인정보보호 동향",
+      "emoji": "🛡️",
+      "items": [
+        {
+          "title": "[카드뉴스] \"이력서 본문도 안 열었는데 털렸다\"… 이수시스템 해킹으로 드러난 '파일명'의 함정",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148348",
+          "source": "보안뉴스",
+          "published": "2026-12-30T09:34:10+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "법무부 K-ETA·비자포털·하이코리아 잇단 해킹…외국인 개인정보 39만8000건 유출 추정",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210591",
+          "source": "데일리시큐",
+          "published": "2026-12-29T20:29:19+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "글로우픽, 기존 해킹과 별개로 8만3858명 개인정보 추가 유출…2021년부터 외부 수집 확인",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210590",
+          "source": "데일리시큐",
+          "published": "2026-12-29T20:25:37+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "네오위즈 피망, 클라우드 접근 키 악용으로 개인정보 유출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148333",
+          "source": "보안뉴스",
+          "published": "2026-12-29T18:04:18+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "‘엽떡’ 웹 서버 파일 업로드 공격 당했다... 개인정보 유출 가능성",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148325",
+          "source": "보안뉴스",
+          "published": "2026-12-29T17:26:21+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "학술연구정보서비스, 회원 정보·소셜 로그인 정보 유출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148324",
+          "source": "보안뉴스",
+          "published": "2026-12-29T15:34:55+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "매트릭스클라우드 해킹, 오뚜기로 번졌다... 고객 개인정보 1621건 유출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148320",
+          "source": "보안뉴스",
+          "published": "2026-12-29T15:15:29+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "의료인 커뮤니티 플랫폼 ‘메디스태프’, 외부 공격으로 개인정보 유출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148318",
+          "source": "보안뉴스",
+          "published": "2026-12-29T15:06:55+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "토스증권 개인정보 유출... 업무 대금 지급 대상자 명단 노출 탓",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148316",
+          "source": "보안뉴스",
+          "published": "2026-12-29T14:46:42+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "사이버차르 속도... “국가안보실 중심 사이버 보안 전담기구 구성 중”",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148315",
+          "source": "보안뉴스 공공·정책",
+          "published": "2026-12-29T14:35:02+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "의협, 홈페이지 해킹에 협회원 개인정보 유출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148314",
+          "source": "보안뉴스",
+          "published": "2026-12-29T14:28:15+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "“묻기 전 스스로 생각하고, 개인정보 입력 금지”... 학교 생성형 AI 활용 기준 나와",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148311",
+          "source": "보안뉴스 공공·정책",
+          "published": "2026-12-29T12:00:00+09:00",
+          "highlight": true,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "국내 보안뉴스",
+      "emoji": "🇰🇷",
+      "items": [
+        {
+          "title": "보안기자들이 선정한 “2027 사이버보안 Hot Keywords”",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148282",
+          "source": "보안뉴스",
+          "published": "2026-12-30T09:45:03+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "구글 제미나이 시험 환경에 공격자 침입... 하이드로젠·카본 모델 2종 코드 유출",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148340",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-30T09:26:56+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[단독] 삼성그룹 1TB 데이터 탈취 주장한 하이플록, 한 달 만에 “일부 자료 공개”…해외 8개국 언급, 진위여부 조사 필요",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210593",
+          "source": "데일리시큐",
+          "published": "2026-12-30T08:13:54+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[테크칼럼] 외부 업체에 맡긴 키로 들어오는 공격... 12월 API 키 사고와 대응 방안",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148321",
+          "source": "보안뉴스",
+          "published": "2026-12-29T17:17:40+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "과기정통부, 클라우드사 보안점검책 긴급마련... CSP들과 간담회",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148319",
+          "source": "보안뉴스",
+          "published": "2026-12-29T15:13:11+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "임시 작업 공간 속 코드 노출됐을 수도... 미스트랄AI, ‘바이브’ 샌드박스 침해 공개",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148304",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-29T13:30:00+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[이슈 체크] 카카오클라우드 기반 전북 공공기관 9곳 업무시스템 해킹...카카오클라우드 침해 정황 확인보다 6일 앞서 발생",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210579",
+          "source": "데일리시큐",
+          "published": "2026-12-29T10:54:44+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "‘콜센터 솔루션’ 기업 매트릭스클라우드 서버 해킹... 공급망 여파",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148301",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-29T10:13:31+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "동원F&B 고객 전화번호 유출... ‘매트릭스 클라우드’ 해킹 탓",
+          "link": "https://www.boannews.com/news/articleView.html?idxno=148299",
+          "source": "보안뉴스 사건·사고",
+          "published": "2026-12-29T09:51:06+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "[김승주 교수 칼럼] AI 해킹, 공포를 조장할 때가 아니라 대비할 때다",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210592",
+          "source": "데일리시큐",
+          "published": "2026-12-30T01:31:49+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "넷스카우트, 패킷 분석 기반 양자내성암호 전환 지원…숨은 암호화 보안 위험 식별",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210589",
+          "source": "데일리시큐",
+          "published": "2026-12-29T18:25:31+09:00",
+          "highlight": false,
+          "cves": []
+        },
+        {
+          "title": "누리랩 “스타벅스 5천원권 받으려다 스마트폰 해킹”…암호화폐 지갑까지 위협",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210587",
+          "source": "데일리시큐",
+          "published": "2026-12-29T18:20:11+09:00",
+          "highlight": false,
+          "cves": []
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "해외 주요 이슈",
+      "emoji": "🌐",
+      "items": [
+        {
+          "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+          "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+          "source": "BleepingComputer",
+          "published": "2026-12-30T05:36:45+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+          "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+          "source": "BleepingComputer",
+          "published": "2026-12-30T04:17:32+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-81735"
+          ]
+        },
+        {
+          "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+          "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+          "source": "The Hacker News",
+          "published": "2026-12-30T01:11:48+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+          "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+          "source": "BleepingComputer",
+          "published": "2026-12-30T00:00:16+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Red Hat takes Ansible Galaxy offline following security breach",
+          "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+          "source": "BleepingComputer",
+          "published": "2026-12-29T21:28:42+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "source": "CISA Advisories",
+          "published": "2026-12-29T21:00:00+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2020-15175"
+          ]
+        },
+        {
+          "title": "Citrix discloses breach, urges customers to rotate credentials",
+          "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+          "source": "BleepingComputer",
+          "published": "2026-12-29T17:14:58+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+          "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+          "source": "The Hacker News",
+          "published": "2026-12-29T16:50:25+09:00",
+          "highlight": true,
+          "cves": [
+            "CVE-2026-81735"
+          ]
+        },
+        {
+          "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+          "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+          "source": "The Hacker News",
+          "published": "2026-12-29T13:18:04+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+          "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+          "source": "The Hacker News",
+          "published": "2026-12-29T13:07:44+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+          "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+          "source": "The Hacker News",
+          "published": "2026-12-29T12:48:40+09:00",
+          "highlight": true,
+          "cves": []
+        },
+        {
+          "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+          "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+          "source": "The Hacker News",
+          "published": "2026-12-29T12:17:05+09:00",
+          "highlight": true,
+          "cves": []
+        }
+      ]
+    }
+  ],
+  "total": 38
+}
