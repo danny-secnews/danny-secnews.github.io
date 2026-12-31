@@ -25,6 +25,15 @@
   },
   {
    "cat": "daily",
+   "date": "2027-01-01",
+   "title": "2027년 1월 1일 (금)",
+   "url": "daily/2027-01-01.html",
+   "headline": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "total": 41,
+   "major": 37
+  },
+  {
+   "cat": "daily",
    "date": "2026-12-31",
    "title": "2026년 12월 31일 (목)",
    "url": "daily/2026-12-31.html",

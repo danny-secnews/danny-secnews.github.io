@@ -1,5 +1,11 @@
 [
   {
+    "date": "2027-01-01",
+    "total": 41,
+    "headline": "CISA Adds One Known Exploited Vulnerability to Catalog",
+    "published_at": "2027-01-01T06:41:03.010213+09:00"
+  },
+  {
     "date": "2026-12-31",
     "total": 40,
     "headline": "2026년 하반기 침해사고 원인분석 및 대응조치 서비스 동향보고서",
