@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ko" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; style-src 'self' 'unsafe-inline'">
+  <title>N2SF 보안기술검토 | SecNews Compliance Watch</title>
+  <meta name="description" content="국가 망 보안체계의 정보서비스 모델별 점검표와 N2SF·CSAP·개인정보보호 관련 변경 이력, 시행 일정을 확인하세요.">
+  <link rel="icon" href="../assets/mark.svg">
+  <link rel="alternate" type="application/rss+xml" href="rss.xml" title="Compliance Watch 검토 자료">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="watch.css">
+  <script defer data-site-nav src="../assets/site-nav.js"></script>
+  <script defer src="watch.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <div class="row">
+      <span class="eyebrow">COMPLIANCE WATCH &nbsp; / &nbsp; 1.0</span>
+      <a href="rss.xml">검토 자료 RSS ↗</a>
+    </div>
+    <h1>N2SF 보안기술검토</h1>
+    <p>국가 망 보안체계 적용 사업의 설계와 증빙을 준비하세요.</p>
+    <nav aria-label="페이지 내 이동">
+      <a href="#review">사업별 점검표</a><a href="#week">주간 동향</a><a href="#updates">변경 이력</a><a href="#dates">시행 일정</a>
+    </nav>
+  </header>
+  <noscript>점검표와 변경 이력은 자바스크립트가 필요합니다. 아래 공식 자료 또는 RSS를 이용하세요.</noscript>
+  <p id="error" role="alert" hidden></p>
+  <div class="layout">
+    <section id="review" class="panel" aria-labelledby="review-title" hidden>
+      <div class="row"><h2 id="review-title">사업별 점검표</h2><span id="progress" role="status"></span></div>
+      <progress value="0" max="1" aria-label="검토 상태를 지정한 항목"></progress>
+      <label for="model">정보서비스 모델 <small>가이드라인 1.0 기준</small></label>
+      <select id="model"></select>
+      <div id="focus"></div>
+      <fieldset><legend>추가 검토 범위</legend>
+        <label><input type="checkbox" id="cloud">민간 클라우드 · CSAP</label>
+        <label><input type="checkbox" id="privacy">개인정보 처리</label>
+      </fieldset>
+      <p class="hint">선택한 범위별로 이 화면에서만 상태를 유지합니다. 새로고침하면 초기화됩니다. 실제 사업정보는 입력하지 마세요.</p>
+      <div class="row exports">
+        <button id="draft" class="primary">검토서 초안 받기</button>
+        <button id="csv">점검대장 CSV</button>
+        <button id="reset">현재 범위 초기화</button>
+      </div>
+      <p class="hint">전체 선택 범위를 내보냅니다. 검색은 화면에만 적용됩니다.</p>
+      <div class="row filter">
+        <input id="query" type="search" maxlength="80" placeholder="통제 주제, 조문, 증빙 검색" aria-label="점검표 검색">
+        <label><input type="checkbox" id="todo">미검토·보완만</label>
+      </div>
+      <p id="found" class="hint" role="status"></p>
+      <div id="checks"></div>
+    </section>
+    <aside>
+      <section class="panel" id="week" aria-labelledby="week-title">
+        <h2 id="week-title">주간 동향</h2>
+        <div id="summary" role="status">공식 출처 확인 기록을 불러오는 중입니다.</div>
+        <p class="hint">자동 대조 범위에는 NCSC 기본지침 PDF와 KISA 공지·자료 등이 포함됩니다. NCSC 가이드라인 본문과 부록의 판본은 별도로 확인하세요.</p>
+        <details id="sources"><summary>수집원별 상태와 차이</summary><div></div></details>
+      </section>
+      <section class="panel" id="dates">
+        <h2>시행 일정</h2>
+        <p class="hint">한국 날짜 기준 · 확인한 조문만 표시</p>
+        <div id="calendar"></div>
+      </section>
+      <section class="panel" id="reference">
+        <h2>등급과 적용 근거</h2>
+        <p><b>C 기밀 · S 민감 · O 공개</b></p>
+        <p>업무기능별로 정보를 분류하고 결합 시 등급 상향 필요성을 검토하세요. 업무정보, 시스템, 도메인 등급을 각각 기록합니다.</p>
+        <a href="https://www.ncsc.go.kr/template/resources/file/nis_guide_lines_2023_1_31.pdf#page=58">국가 사이버보안 기본지침 제39조의2~5 ↗</a>
+        <a href="https://www.ncsc.go.kr/ko/main/PageLink.html?token=MDEyMzQ1Njc4OWFiY2RlZrBvBnCd4cC_Aqu-HrYk1bi4IwVbci5a1FamchlW1qNssCyKZu6ZLfUXAiW9SUOAvKlgmp4pbcUcyETJn6NrHSIACCUP_xvUj35ZGb7sJqI4">NCSC 보안가이드라인 1.0 · 본문과 부록 2종 ↗</a>
+        <details>
+          <summary>공식 배포 파일의 SHA-256 대조값</summary>
+          <p class="hint">2026-12-31에 확인한 1.0 배포본 기준입니다. 값이 다르면 최신 판본과 파일명을 원문에서 먼저 확인하세요.</p>
+          <p>본문 PDF</p><code>8702ca53d94ae226365b16b19e71a445a94e2f8237b801c1b4dbd96db689aad7</code>
+          <p>부록 1 · 보안통제 항목 해설서 PDF</p><code>808930e4b48d270967939c7c04b4b9a0cbf14f705d0b5e129d10e5a8d58a3d83</code>
+          <p>부록 2 · 정보서비스 모델 해설서 ZIP</p><code>920786f7aef901018a3d766a5b58b996e67cf25b9509c5772acd27bc40243f39</code>
+        </details>
+        <a href="https://www.ncsc.go.kr/">NCSC 자료실 → 지침·가이드에서 최신 판본 검색 ↗</a>
+        <a href="https://www.kisa.or.kr/401/form?postSeq=3626">KISA 도입 지원사업의 모델·역할 예시 ↗</a>
+        <a href="https://www.kisa.or.kr/20604/form?lang_type=KO&amp;postSeq=23171">한국인터넷진흥원의 「국가 망 보안 체계(N2SF) 실증 사례집」 ↗</a>
+        <a href="https://isms-p.or.kr/ntcn/rcsrm/selectGnrlRcsrmList.do">ISMS-P 인증기준 자료실 ↗</a>
+        <a href="https://www.g2b.go.kr/">나라장터에서 사업 공고 확인 ↗</a>
+      </section>
+    </aside>
+  </div>
+  <section class="panel" id="updates" hidden>
+    <div class="row"><h2>변경 이력과 실무 영향</h2>
+      <select id="topic" aria-label="변경 분야"><option value="">모든 분야</option><option>N2SF</option><option>CSAP</option><option>개인정보보호</option></select>
+    </div>
+    <p class="hint" id="asof"></p>
+    <div id="notices"></div>
+  </section>
+  <footer>SecNews의 실무 제안입니다. 공식 통제 전체 목록이나 발주기관의 보안성 검토 결과로 사용할 수 없습니다. 적용 여부와 예외는 최신 원문과 기관 지침을 확인하세요. <a href="../law/">법령·제도 보기</a></footer>
+</main>
+</body>
+</html>

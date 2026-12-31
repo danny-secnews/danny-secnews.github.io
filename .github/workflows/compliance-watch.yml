@@ -1,0 +1,78 @@
+name: Compliance Watch
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/compliance-watch.yml"
+      - "tools/watch/**"
+      - "docs/n2sf/**"
+  schedule:
+    - cron: "37 0 * * *" # 매일 09:37 KST. 매주 월요일에 직전 주 집계 전환
+  workflow_dispatch:
+    inputs:
+      publish:
+        type: boolean
+        default: false
+        description: "상태 파일 반영 (기본은 실수집 시험만)"
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: node --test tools/watch/test_ui.cjs
+      - run: python -B -m unittest discover -s tools/watch -v
+        env:
+          WATCH_BASE: ${{ github.event.pull_request.base.sha || github.sha }}
+
+      - name: 공식 출처 연결 시험 (동일 저장소 PR, 결과 파일은 폐기)
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+        run: |
+          python -B tools/watch/monitor.py --previous docs/n2sf/status.json --output "$RUNNER_TEMP/probe.json"
+          jq -c '.sources[] | {id,status,reason,count:(.entries|length)}' "$RUNNER_TEMP/probe.json"
+
+  collect:
+    needs: verify
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    concurrency: compliance-watch-main
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 공식 출처 대조
+        run: |
+          python -B tools/watch/monitor.py --previous docs/n2sf/status.json --output "$RUNNER_TEMP/status.json" >> "$GITHUB_STEP_SUMMARY"
+      - name: 상태 파일 하나만 갱신
+        if: github.event_name == 'schedule' || inputs.publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          # 예약 실행이 심하게 밀려도 데일리 발행·복구 시간대에는 쓰지 않는다.
+          hour=$(TZ=Asia/Seoul date +%H)
+          if (( 10#$hour >= 2 && 10#$hour < 9 )); then
+            echo "::warning::데일리 발행 시간대에는 Watch 갱신을 건너뜁니다."
+            exit 0
+          fi
+          path=docs/n2sf/status.json
+          sha=$(git rev-parse "HEAD:$path")
+          jq -n --arg sha "$sha" --rawfile data "$RUNNER_TEMP/status.json" \
+            '{message:"watch: 공식 출처 대조 기록", branch:"main", sha:$sha, content:($data|@base64)}' |
+            gh api --method PUT "repos/$GITHUB_REPOSITORY/contents/$path" --input - --silent
