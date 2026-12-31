@@ -4,6 +4,7 @@ import hashlib
 import json
 import os
 import re
+from collections import Counter
 from datetime import date, datetime, timedelta, timezone
 from html.parser import HTMLParser
 from pathlib import Path
@@ -11,6 +12,8 @@ from tempfile import NamedTemporaryFile
 from urllib.parse import parse_qsl, urljoin, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 from urllib.robotparser import RobotFileParser
+
+from news_quality import LABEL, annotate, feeds, history, remember
 
 # Only 'page' and its origin's robots.txt are requested. Link targets are never visited.
 # Label, fixed page, expected site marker in title, local labels mapped to menu links.
@@ -61,6 +64,7 @@ SITES = {
 AGENT = "SecNews/1.0 (+https://danny-secnews.github.io/)"
 KST = timezone(timedelta(hours=9))
 DATA = Path(__file__).resolve().parents[1] / "docs" / "data"
+FEEDS = Path(__file__).resolve().parents[1] / "feeds.json"
 
 
 class NoRedirect(HTTPRedirectHandler):
@@ -209,6 +213,11 @@ def own_summary(today, root=DATA):
     first, last = today - timedelta(days=30), today - timedelta(days=1)
     days = total = highlights = two_media = 0
     seen, repeated = set(), set()
+    config = feeds(json.loads(FEEDS.read_bytes()))
+    # 비교 기간 첫날에도 직전 7일분을 조회한다.
+    prior = history(root, first.isoformat())
+    levels, publishers = Counter(), Counter()
+    month, week = Counter(), Counter()
     for offset in range(30):
         day = first + timedelta(days=offset)
         path = root / f"{day}.json"
@@ -219,21 +228,56 @@ def own_summary(today, root=DATA):
             raise ValueError("issue date mismatch")
         days += 1
         links = set()
+        folded = issue.get("repeated", [])
+        if not isinstance(folded, list):
+            raise ValueError("invalid folded items")
+        periods = (month, week) if day >= today - timedelta(days=7) else (month,)
+        for period in periods:
+            period["folded"] += len(folded)
         for category in issue["categories"]:
             for item in category["items"]:
                 total += 1
                 highlights += item.get("highlight") is True
                 links.add(item["link"])
-                two_media += urlsplit(item["link"]).hostname in {"www.dailysecu.com", "www.boannews.com"}
+                host = urlsplit(item["link"]).hostname
+                two_media += host in {"www.dailysecu.com", "www.boannews.com"}
+                # 당시 저장한 분류를 우선하고, 구형 발행본은 현재 수집 기준으로 보완한다.
+                source = item.get("source") or host
+                fields = annotate({**item, "source": source}, category.get("id", ""),
+                                  config.get(source, {}), prior, issue["date"])
+                priority = item.get("priority") or fields["priority"]
+                state = item.get("state") or fields["state"]
+                if priority not in LABEL or state not in {"new", "repeat", "updated"}:
+                    raise ValueError("invalid published classification")
+                levels[priority] += 1
+                publishers[item.get("publisher") or fields["publisher"]] += 1
+                for period in periods:
+                    period[state] += 1
+        remember(prior, issue)
         repeated.update(seen & links)
         seen.update(links)
     title = f"\n### SecNews 자체 점검 · {first} ~ {last}\n\n일반호 {days}/30일, 수록 {total:,}건. "
     if not total:
-        return title + "발행 자료를 확인하세요.\n"
+        return title + f"접힌 기사 {month['folded']:,}건. 발행 자료를 확인하세요.\n"
+    urgency = ", ".join(f"{label} {levels[k]:,}건({levels[k]/total:.1%})" for k, label in LABEL.items())
+    top = publishers.most_common(2)
+    largest = top[0][1]
+    pair = sum(n for _, n in top)
+
+    def counts(period, values):
+        return (f"- {period} · 신규 {values['new']:,}건, 재수록 {values['repeat']:,}건, "
+                f"제목·CVE 변경 {values['updated']:,}건, 별도로 접힌 기사 {values['folded']:,}건\n")
+
     return (title + f"주요 표시 {highlights:,}건({highlights / total:.1%}), "
             f"보안뉴스와 데일리시큐 {two_media:,}건({two_media / total:.1%}). "
             f"고유 주소 {len(seen):,}개 중 {len(repeated):,}개가 서로 다른 날에 재등장했습니다.\n\n"
-            "재등장한 원문 중 실제로 바뀐 사항이 구분되는지, 검토한 조치를 바로 찾을 수 있는지 확인하세요.\n")
+            f"- 수록 기사 분류 · {urgency}\n"
+            f"- 발행처 {len(publishers):,}곳 · 최다 1곳 {largest:,}건({largest/total:.1%}), "
+            f"상위 {len(top)}곳 합계 {pair:,}건({pair/total:.1%})\n"
+            + counts("최근 30일", month) + counts("최근 7일", week)
+            + "\n각 기사를 직전 7일의 수록분과 비교했습니다. 분류가 없는 과거 기사는 현재 기준으로 계산합니다. "
+            "접힌 기사는 수록 건수와 비율에서 제외합니다. "
+            "제목이나 수집한 CVE가 달라지면 변경으로 셉니다. 본문 수정 여부는 원문을 확인하세요.\n")
 
 
 def main():

@@ -87,6 +87,15 @@ footer.site p + p { margin-top: 4px; }
   font-size: 15px;
 }
 .summary strong { color: var(--accent); }
+.issue-counts { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 6px; font-weight: 680; }
+.issue-rule { margin-top: 5px; font-size: 14px; color: var(--text); }
+.issue-lead {
+  display: flex; align-items: baseline; gap: 12px; margin-top: 14px;
+  padding-top: 12px; border-top: 1px solid var(--line);
+}
+.issue-lead strong { flex: none; }
+.issue-lead a { color: var(--text); font-weight: 650; text-decoration: none; }
+.issue-lead a:hover { text-decoration: underline; }
 .share {
   display: block;
   margin: 14px 0 24px auto;
@@ -115,15 +124,15 @@ footer.site p + p { margin-top: 4px; }
 .items, .archive ul { list-style: none; margin: 0; padding: 0; }
 .items li { padding: 16px 0; }
 .items li + li, .archive li + li { border-top: 1px solid var(--line); }
-.items a.t, .archive a {
+.items a.t, .items a.repeat-title, .archive a {
   color: var(--text);
   text-decoration: none;
   font-size: 17px;
   font-weight: 650;
   line-height: 1.48;
 }
-.items a.t { display: block; margin-bottom: 5px; }
-.items a.t:hover, .archive a:hover { color: var(--accent); }
+.items a.t, .items a.repeat-title { display: block; margin-bottom: 5px; }
+.items a.t:hover, .items a.repeat-title:hover, .archive a:hover { color: var(--accent); }
 .sub, .desc, .empty { color: var(--muted); font-size: 14px; }
 .empty { padding: 16px 0; }
 .items .sub { display: inline; }
@@ -139,7 +148,17 @@ footer.site p + p { margin-top: 4px; }
   color: var(--accent);
   letter-spacing: 0;
 }
-.badge.hot { background: var(--hot-bg); color: var(--hot); }
+.badge.hot, .badge.urgent { background: var(--hot-bg); color: var(--hot); }
+.badge.normal { color: var(--muted); background: transparent; border: 1px solid currentColor; }
+.priority-info {
+  display: flex; align-items: baseline; gap: 8px; margin-bottom: 5px;
+  font-size: 14px; color: var(--muted);
+}
+.priority-info .badge { flex: none; margin: 0; font-size: 13px; font-weight: 720; }
+.items .prior-day { display: inline-block; margin-left: 8px; font-size: 14px; }
+.repeat-list summary { padding-bottom: 13px; font-size: 17px; font-weight: 680; cursor: pointer; }
+.repeat-list[open] summary { border-bottom: 1px solid var(--line); }
+.repeat-list .issue-rule { margin-top: 12px; color: var(--muted); }
 .archive li { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .archive a { padding: 13px 0; font-size: 16px; flex: 1; }
 .archive .n { color: var(--muted); font-size: 14px; }
@@ -151,7 +170,9 @@ footer.site p + p { margin-top: 4px; }
   header.site { padding-top: 26px; }
   h2 { font-size: 18px; }
   .cat, .archive, .block { padding: 18px 16px 4px; margin-top: 16px; }
-  .items a.t { font-size: 16px; }
+  .items a.t, .items a.repeat-title { font-size: 16px; }
+  .issue-lead { display: block; }
+  .issue-lead strong { display: block; margin-bottom: 4px; }
   .summary { padding: 14px 16px; }
   .share { width: 100%; }
 }

@@ -45,7 +45,7 @@ jobs:
       - name: 일반호 발행 조건 시험
         run: |
           # 부가 기능의 회귀 시험은 편집 워크플로에서 수행한다.
-          for suite in build collect publication monitor; do
+          for suite in build collect news_identity urgency news_quality publication monitor; do
             python -m unittest discover -s scripts -p "test_$suite.py"
           done
       - name: 한국 날짜와 발행 상태 확인

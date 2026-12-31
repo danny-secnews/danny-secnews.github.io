@@ -82,8 +82,9 @@
       const score = parts.length ? relevance(row, parts) : 0;
       if (score < 0) continue;
       // 날짜를 먼저 좁힌 뒤 동일한 원문 주소의 최근 수록분을 남긴다.
-      const prev = unique.get(row.link);
-      if (!prev || row.date > prev.row.date) unique.set(row.link, {row, score});
+      const id = row.identity || row.link;
+      const prev = unique.get(id);
+      if (!prev || row.date > prev.row.date) unique.set(id, {row, score});
     }
     const codes = new Set(parts.flat());
     return [...unique.values()].sort((a, b) => b.score - a.score ||
@@ -140,7 +141,14 @@
     const rows = chunks.flat().filter(row => row.date >= from && row.date <= to);
     return {items: rank(query, rows, {kind}), from, to, incomplete};
   }
-  const api = {search, rank};
+  // 옛 일반호 자체는 그대로 두고 선택한 날짜의 분류만 검색 자료에서 보충한다.
+  async function issueRows(date) {
+    if (!validDate(date)) return [];
+    const month = date.slice(0, 7);
+    const rows = await load(month + ".json", data => Array.isArray(data) && data.every(r => validRow(r, month)));
+    return rows.filter(r => r.date === date && r.cat !== "report");
+  }
+  const api = {search, rank, issueRows};
   if (typeof module === "object" && module.exports) module.exports = api;
   else host.SecNewsSearch = api;
 })(globalThis);

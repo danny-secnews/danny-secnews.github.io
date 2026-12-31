@@ -13,8 +13,10 @@
       "name": "KISA 보안공지·취약점",
       "emoji": "🚨",
       "feeds": [
-        { "name": "KISA 보안공지", "url": "https://www.boho.or.kr/kr/rss.do?bbsId=B0000133" },
-        { "name": "KISA 보고서·가이드", "url": "https://www.boho.or.kr/kr/rss.do?bbsId=B0000127" }
+        { "name": "KISA 보안공지", "publisher": "한국인터넷진흥원", "official": true,
+          "url": "https://www.boho.or.kr/kr/rss.do?bbsId=B0000133" },
+        { "name": "KISA 보고서·가이드", "publisher": "한국인터넷진흥원", "official": true,
+          "url": "https://www.boho.or.kr/kr/rss.do?bbsId=B0000127" }
       ]
     },
     {
@@ -41,11 +43,24 @@
         "privacy"
       ],
       "feeds": [
-        { "name": "개인정보보호위원회 보도자료", "type": "board", "bypass_filter": true,
+        { "name": "개인정보보호위원회 보도자료", "publisher": "개인정보보호위원회", "official": true,
+          "type": "board", "bypass_filter": true,
           "url": "https://www.pipc.go.kr/np/cop/bbs/selectBoardList.do?bbsId=BS074&mCode=C020010000" },
-        { "name": "보안뉴스 공공·정책", "url": "https://www.boannews.com/rss/S1N3.xml" },
-        { "name": "보안뉴스", "url": "https://www.boannews.com/rss/allArticle.xml" },
-        { "name": "데일리시큐", "url": "https://www.dailysecu.com/rss/allArticle.xml" }
+        { "name": "유럽개인정보보호이사회(EDPB)", "publisher": "EDPB", "official": true,
+          "url": "https://www.edpb.europa.eu/feed/news_en", "bypass_filter": true,
+          "require_title_keywords": ["data protection", "personal data", "privacy", "GDPR", "DPA", "fine", "enforcement", "guidelines", "opinion", "decision", "recommendation", "consultation", "processing", "compliance"] },
+        { "name": "보안뉴스 공공·정책", "publisher": "보안뉴스", "official": false,
+          "url": "https://www.boannews.com/rss/S1N3.xml" },
+        { "name": "보안뉴스", "publisher": "보안뉴스", "official": false,
+          "url": "https://www.boannews.com/rss/allArticle.xml" },
+        { "name": "데일리시큐", "publisher": "데일리시큐", "official": false,
+          "url": "https://www.dailysecu.com/rss/allArticle.xml" },
+        { "name": "전자신문 보안", "publisher": "전자신문", "official": false,
+          "url": "https://rss.etnews.com/04045.xml",
+          "require_title_keywords": ["개인정보", "개인 정보", "프라이버시", "고객정보", "고객 정보", "가명정보", "마이데이터", "위치정보", "신용정보", "유출", "과징금", "GDPR", "시정명령"] },
+        { "name": "시큐리티팩트", "publisher": "시큐리티팩트", "official": false,
+          "url": "https://www.securityfact.co.kr/rss/",
+          "require_title_keywords": ["개인정보", "개인 정보", "프라이버시", "고객정보", "고객 정보", "가명정보", "신용정보", "유출", "GDPR"] }
       ]
     },
     {
@@ -53,9 +68,18 @@
       "name": "국내 보안뉴스",
       "emoji": "🇰🇷",
       "feeds": [
-        { "name": "보안뉴스 사건·사고", "url": "https://www.boannews.com/rss/S1N2.xml" },
-        { "name": "보안뉴스", "url": "https://www.boannews.com/rss/allArticle.xml" },
-        { "name": "데일리시큐", "url": "https://www.dailysecu.com/rss/allArticle.xml" }
+        { "name": "보안뉴스 사건·사고", "publisher": "보안뉴스", "official": false,
+          "url": "https://www.boannews.com/rss/S1N2.xml" },
+        { "name": "보안뉴스", "publisher": "보안뉴스", "official": false,
+          "url": "https://www.boannews.com/rss/allArticle.xml" },
+        { "name": "데일리시큐", "publisher": "데일리시큐", "official": false,
+          "url": "https://www.dailysecu.com/rss/allArticle.xml" },
+        { "name": "전자신문 보안", "publisher": "전자신문", "official": false,
+          "url": "https://rss.etnews.com/04045.xml",
+          "require_title_keywords": ["보안", "사이버", "정보보호", "침해", "해킹", "해커", "유출", "탈취", "랜섬웨어", "취약점", "제로데이", "패치", "악성", "피싱", "스미싱", "디도스", "암호", "CVE-", "DDoS", "KISA"] },
+        { "name": "시큐리티팩트", "publisher": "시큐리티팩트", "official": false,
+          "url": "https://www.securityfact.co.kr/rss/",
+          "require_title_keywords": ["사이버공격", "사이버 공격", "사이버보안", "사이버 보안", "사이버위협", "사이버 위협", "해킹", "해커 ", "개인정보", "데이터 유출", "랜섬웨어", "취약점", "악성코드", "피싱", "스미싱", "다크웹", "디도스", "CVE-", "DDoS"] }
       ]
     },
     {
@@ -63,27 +87,17 @@
       "name": "해외 주요 이슈",
       "emoji": "🌐",
       "feeds": [
-        { "name": "The Hacker News", "url": "https://feeds.feedburner.com/TheHackersNews" },
-        { "name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/feed/" },
-        { "name": "CISA Advisories", "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml" }
+        { "name": "The Hacker News", "publisher": "The Hacker News", "official": false,
+          "url": "https://feeds.feedburner.com/TheHackersNews" },
+        { "name": "BleepingComputer", "publisher": "BleepingComputer", "official": false,
+          "url": "https://www.bleepingcomputer.com/feed/" },
+        { "name": "CISA Advisories", "publisher": "CISA", "official": true,
+          "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml" },
+        { "name": "CERT-EU 보안 권고", "publisher": "CERT-EU", "official": true,
+          "url": "https://cert.europa.eu/publications/security-advisories-rss" },
+        { "name": "SecurityWeek", "publisher": "SecurityWeek", "official": false,
+          "url": "https://www.securityweek.com/feed/" }
       ]
     }
-  ],
-  "highlight_keywords": [
-    "유출",
-    "침해",
-    "랜섬웨어",
-    "제로데이",
-    "긴급",
-    "zero-day",
-    "ransomware",
-    "breach",
-    "과징금",
-    "제재",
-    "개인정보보호법",
-    "CVE-",
-    "actively exploited",
-    "공급망",
-    "supply chain"
-     ]
+  ]
 }

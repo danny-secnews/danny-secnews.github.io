@@ -15,11 +15,11 @@
 <link rel="alternate" type="application/rss+xml" title="오늘의 보안이슈 RSS" href="rss.xml">
 <link rel="preload" href="assets/pretendard.woff2" as="font" type="font/woff2" crossorigin>
 <script>try { const t = localStorage.getItem('secnews:theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
-<link rel="stylesheet" href="assets/home.css?v=law2">
+<link rel="stylesheet" href="assets/home.css?v=quality1">
 <link rel="stylesheet" href="assets/hub.css?v=1">
-<script src="assets/briefings.js" defer></script>
-<script src="assets/search-engine.js?v=1" defer></script>
-<script src="assets/home.js?v=law2" defer></script>
+<script src="assets/briefings.js?v=quality1" defer></script>
+<script src="assets/search-engine.js?v=quality1" defer></script>
+<script src="assets/home.js?v=quality1" defer></script>
 <script src="assets/hub.js?v=2" defer></script>
 </head>
 <body>
@@ -82,7 +82,7 @@
   <div class="dashboard">
     <section class="feature" aria-label="주요 이슈" aria-roledescription="슬라이드">
       <div class="feature-info">
-        <div class="feature-tag"><svg class="icon"><use href="#pulse"/></svg>주요 이슈</div>
+        <div class="feature-tag"><svg class="icon"><use href="#pulse"/></svg><span id="story-grade">주요 이슈</span></div>
         <div id="story" aria-live="polite" aria-atomic="true"><h2><a href="daily/">데일리 브리핑 보기</a></h2></div>
       </div>
       <div class="carousel" hidden>
@@ -111,13 +111,31 @@
       <div class="row">
         <h2 id="feed-heading"><svg class="icon"><use href="#news"/></svg>보안 뉴스 <span id="count" aria-live="polite"></span></h2>
         <label class="sort-field">
-          <span id="sort-label">최신순</span><svg class="icon"><use href="#down"/></svg>
+          <span id="sort-label">긴급도순</span><svg class="icon"><use href="#down"/></svg>
           <select id="sort" aria-label="정렬 기준">
-            <option value="recent">최신순</option><option value="major">주요순</option><option value="source">출처순</option>
+            <option value="major">긴급도순</option><option value="recent">최신순</option><option value="source">출처순</option>
           </select>
         </label>
       </div>
       <div id="categories" role="group" aria-label="뉴스 분야"></div>
+      <div class="quality-tools">
+        <div id="grades" role="group" aria-label="긴급도"></div>
+        <label class="sort-field">
+          <span id="publisher-label">전체 발행처</span><svg class="icon"><use href="#down"/></svg>
+          <select id="publisher" aria-label="발행처"></select>
+        </label>
+      </div>
+      <div class="quality-info">
+        <details id="duplicates" hidden>
+          <summary id="repeat-label"></summary>
+          <ul id="repeat-list"></ul>
+        </details>
+        <details>
+          <summary>분류 기준</summary>
+          <p>제목과 출처, 수집한 CVE 번호를 바탕으로 읽을 순서를 자동으로 정합니다. 실제 악용이나 즉시 조치 안내는 긴급, 취약점·사고 보도와 보안 권고는 중요, 그 밖의 자료는 일반으로 표시합니다. 내 환경에 해당하는지는 원문에서 확인하세요.</p>
+          <p>최근 7일 안에 실린 원문 중 제목과 CVE 목록이 그대로인 기사는 따로 모읍니다. 둘 중 하나라도 달라지면 변경으로 표시합니다. 다른 주소로 보도된 같은 사건은 각각 보여 줍니다.</p>
+        </details>
+      </div>
       <ul id="articles" class="articles"></ul>
       <button class="more" id="more" hidden>뉴스 더보기 <svg class="icon"><use href="#down"/></svg></button>
     </section>
