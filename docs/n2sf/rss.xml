@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>SecNews Compliance Watch</title>
+    <link>https://danny-secnews.github.io/n2sf/</link>
+    <description>N2SF · CSAP · 개인정보보호 검토 자료</description>
+    <item>
+      <title>[개인정보보호] 개인정보 보호 인증 심사 시 기술인력 참여 조건</title>
+      <guid>https://danny-secnews.github.io/n2sf/#audit</guid>
+      <link>https://danny-secnews.github.io/n2sf/#audit</link>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0900</pubDate>
+      <description>시행령 개정 · 시행 2026-12-29 · 시행령 제34조의2·제34조의5는 인증 유효기간 중 유출 등 신고 사유가 발생한 경우 등 일정 대상의 현장심사에 자격을 갖춘 기술인력이 참여할 수 있도록 했습니다. · 실무 제안 · 우선 · 인증 심사 준비 시 · 적용 조건별 해당 여부를 확인하고 기술 검증에 사용할 설정 내역과 시정조치 결과를 정리하세요. · 증빙 · 해당 시 심사 대상 시스템의 기술 증빙 보완 · https://www.law.go.kr/lsRvsDocListP.do?lsId=011468</description>
+    </item>
+    <item>
+      <title>[개인정보보호] 에이전틱 AI 도입 시 개인정보 처리 점검</title>
+      <guid>https://danny-secnews.github.io/n2sf/#agent-guide</guid>
+      <link>https://danny-secnews.github.io/n2sf/#agent-guide</link>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0900</pubDate>
+      <description>안내서 · 별도 시행일 없음 · 개인정보위가 에이전틱 AI의 개발·제공 및 도입·활용 과정에서 개인정보 처리를 지원하는 안내서를 게시했습니다. · 실무 제안 · 계획 · 모델 2 설계 시 · AI가 호출할 수 있는 도구와 개인정보 전달 범위를 목록화하고 과도한 권한의 차단 결과를 남기세요. · 증빙 · 외부 도구 연계 시 호출 권한표와 시험 결과 추가 · https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&amp;mCode=D010030000&amp;nttId=12765</description>
+    </item>
+    <item>
+      <title>[개인정보보호] 안전성 확보조치 기준 안내서 11월판</title>
+      <guid>https://danny-secnews.github.io/n2sf/#privacy-guide</guid>
+      <link>https://danny-secnews.github.io/n2sf/#privacy-guide</link>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0900</pubDate>
+      <description>안내서 · 별도 시행일 없음 · 개인정보위가 7월 1일 고시 개정 사항 등을 반영한 안내서를 게시했습니다. 게시일과 고시의 시행일은 구분합니다. · 실무 제안 · 계획 · 정기점검 시 확인 · 접근권한 관리 절차와 점검대장의 근거를 대조하고 바뀐 절차와 담당자를 기록하세요. · 증빙 · 운영 절차가 변경되면 대장 양식과 표본 갱신 · https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&amp;mCode=I030010000&amp;nttId=12611</description>
+    </item>
+    <item>
+      <title>[개인정보보호] 인공지능기술 개발을 위한 개인정보 처리 특례</title>
+      <guid>https://danny-secnews.github.io/n2sf/#ai-law</guid>
+      <link>https://danny-secnews.github.io/n2sf/#ai-law</link>
+      <pubDate>Tue, 08 Sep 2026 00:00:00 +0900</pubDate>
+      <description>법률 공포 · 시행 2027-03-09 · 제21910호는 일정 요건과 보호위원회 심의·의결 등을 전제로 한 특례를 신설했습니다. 일반적인 생성형 AI 서비스 이용에 일괄 적용할 수 없습니다. · 실무 제안 · 우선 · 데이터 활용 계획 수립 전 · 처리 근거, 익명·가명 처리 가능성, 위험요인평가와 심의 자료를 구분해 검토하세요. · 증빙 · 특례 활용을 검토하는 경우 평가·심의 서류 준비 · https://www.law.go.kr/LSW/lsInfoP.do?ancNo=21910&amp;ancYd=20260908&amp;efYd=20270309&amp;lsiSeq=289415</description>
+    </item>
+    <item>
+      <title>[CSAP] 공공부문 특화 요구사항과 해설서 정정 구분</title>
+      <guid>https://danny-secnews.github.io/n2sf/#csap-guide</guid>
+      <link>https://danny-secnews.github.io/n2sf/#csap-guide</link>
+      <pubDate>Tue, 28 Jul 2026 00:00:00 +0900</pubDate>
+      <description>해설서 정정 · 별도 시행일 없음 · 7월판은 흩어져 있던 공공부문 특화 요구사항을 14번 항목에 모았습니다. 7월 28일 파일 교체는 오탈자와 표현 수정으로 안내됐습니다. · 실무 제안 · 계획 · 인증 준비 시 확인 · 기존 증빙 색인과 7월판의 항목 위치를 대조하세요. 파일 교체만으로 새 통제 의무를 부여하지 않습니다. · 증빙 · 항목 이동은 색인 갱신, 통제 변경은 별도 검토 · https://www.isms-p.or.kr/ntcn/rcsrm/selectGnrlVrtlRcsrmDetail.do?searchRcsrmMngId=RCSRMID_000000010180</description>
+    </item>
+    <item>
+      <title>[N2SF] 생성형 AI와 클라우드 문서체계 도입 지원</title>
+      <guid>https://danny-secnews.github.io/n2sf/#pilot</guid>
+      <link>https://danny-secnews.github.io/n2sf/#pilot</link>
+      <pubDate>Wed, 17 Jun 2026 00:00:00 +0900</pubDate>
+      <description>사업 동향 · 별도 시행일 없음 · KISA가 실증 후속 단계의 도입 지원을 발표했습니다. 모델 2와 모델 8이 활용 예시로 소개됐습니다. · 실무 제안 · 참고 · 제안 준비 시 참고 · 입력 데이터, 외부 저장 위치와 반출 경로를 모델별로 비교하세요. 현재 모집 여부는 별도 공고에서 확인하세요. · 증빙 · 지원 사례를 채택하는 경우에만 비교표 추가 · https://www.kisa.or.kr/402/form?postSeq=2600</description>
+    </item>
+    <item>
+      <title>[N2SF] 업무정보 등급과 처리 위치를 설계에 반영</title>
+      <guid>https://danny-secnews.github.io/n2sf/#scope</guid>
+      <link>https://danny-secnews.github.io/n2sf/#scope</link>
+      <pubDate>Fri, 01 May 2026 00:00:00 +0900</pubDate>
+      <description>지침 신설 · 시행 2026-05-01 · 국가 사이버보안 기본지침 제3장에 국가 망 보안체계 절이 신설됐습니다. 제39조의2~5에서 등급 식별, 처리, 시스템 위치와 통제를 다룹니다. · 실무 제안 · 우선 · 설계 착수 전 · 기존 망 구성도에 업무기능별 정보등급과 연계 경로를 표시하고 등급 차이가 있는 경로의 통제 근거를 첨부하세요. · 증빙 · 정보등급 분류표와 구성도의 누락 구간 보완 · https://www.ncsc.go.kr/template/resources/file/nis_guide_lines_2023_1_31.pdf#page=58</description>
+    </item>
+    <item>
+      <title>[N2SF] 보안성 검토 의뢰 시 자체 보안대책의 범위 확인</title>
+      <guid>https://danny-secnews.github.io/n2sf/#submission</guid>
+      <link>https://danny-secnews.github.io/n2sf/#submission</link>
+      <pubDate>Fri, 01 May 2026 00:00:00 +0900</pubDate>
+      <description>지침 개정 · 시행 2026-05-01 · 제17조 제4호는 N2SF·클라우드·AI 관련 사업에서 해당 가이드라인의 체크리스트와 산출물 등을 자체 보안대책에 포함하도록 명시합니다. · 실무 제안 · 우선 · 공고 준비 시 우선 확인 · 검토 주체와 예외를 발주기관에 확인하고 제출 문서별 버전과 누락 항목을 대조하세요. · 증빙 · 의뢰 문서 편철 및 판본 확인 필요 · https://www.ncsc.go.kr/template/resources/file/nis_guide_lines_2023_1_31.pdf#page=39</description>
+    </item>
+    <item>
+      <title>[N2SF] 실증 사례를 기관별 설계에 적용하는 방법</title>
+      <guid>https://danny-secnews.github.io/n2sf/#examples</guid>
+      <link>https://danny-secnews.github.io/n2sf/#examples</link>
+      <pubDate>Mon, 13 Apr 2026 00:00:00 +0900</pubDate>
+      <description>사례집 · 별도 시행일 없음 · 한국인터넷진흥원의 「국가 망 보안 체계(N2SF) 실증 사례집」이 공개됐습니다. 기관별 환경에 맞춰 재설계할 때 활용할 참고 자료입니다. · 실무 제안 · 참고 · 설계 시 참고 · 사례와 대상 기관의 연결 시스템, 허용 통신과 운영 정책 차이를 표로 남기세요. · 증빙 · 적용 시 기관별 차이 분석표 추가 · https://www.kisa.or.kr/20604/form?lang_type=KO&amp;postSeq=23171</description>
+    </item>
+    <item>
+      <title>[개인정보보호] 개인정보 보호 인증 의무 관련 조항의 별도 시행</title>
+      <guid>https://danny-secnews.github.io/n2sf/#cert-law</guid>
+      <link>https://danny-secnews.github.io/n2sf/#cert-law</link>
+      <pubDate>Tue, 10 Mar 2026 00:00:00 +0900</pubDate>
+      <description>법률 공포 · 시행 2027-07-01 · 법 제32조의2 제1항 단서와 제75조 제2항 제15호에 별도 시행일이 정해졌습니다. 모든 사업자의 인증 취득 기한을 뜻하지 않습니다. · 실무 제안 · 계획 · 시행 전 · 하위법령상 적용 대상과 경과조치를 다시 확인하고 대상 여부 판단표와 인증 일정을 구분해 남기세요. · 증빙 · 대상 판단과 근거 보관 후 일정 재검토 · https://www.law.go.kr/lsRvsDocListP.do?lsId=011357</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,14 @@
+[
+  {"id":"n2sf-guideline","topic":"n2sf","label":"국가사이버안보센터 · 국가 사이버보안 기본지침 PDF","url":"https://www.ncsc.go.kr/template/resources/file/nis_guide_lines_2023_1_31.pdf","mode":"pdf"},
+  {"id":"n2sf-casebook","topic":"n2sf","label":"한국인터넷진흥원 · N2SF 실증 사례집 게시문","url":"https://www.kisa.or.kr/20604/form?postSeq=23171","mode":"casebook"},
+  {"id":"n2sf-guide","topic":"n2sf","label":"국가사이버안보센터 · N2SF 가이드라인 게시물","url":"https://www.ncsc.go.kr/main/cop/bbs/selectBoardArticle.do?bbsId=InstructionGuide_main&nttId=218023","mode":"guide"},
+  {"id":"n2sf-list","topic":"n2sf","label":"KISA · 사례집 목록 중 N2SF","url":"https://www.kisa.or.kr/20604","mode":"board"},
+  {"id":"n2sf-notice","topic":"n2sf","label":"KISA · 공지사항 중 N2SF","url":"https://kisa.or.kr/rss/401","mode":"rss"},
+  {"id":"n2sf-press","topic":"n2sf","label":"KISA · 보도자료 중 N2SF","url":"https://kisa.or.kr/rss/402","mode":"rss"},
+  {"id":"csap-list","topic":"csap","label":"KISA · 자료실 중 클라우드 보안인증","url":"https://www.isms-p.or.kr/ntcn/rcsrm/selectGnrlVrtlRcsrmList.do","mode":"board"},
+  {"id":"pipa","topic":"privacy","label":"국가법령정보센터 · 개인정보 보호법 제정·개정문","url":"https://www.law.go.kr/lsRvsDocListP.do?lsId=011357","mode":"amendment"},
+  {"id":"pipa-decree","topic":"privacy","label":"국가법령정보센터 · 개인정보 보호법 시행령 제정·개정문","url":"https://www.law.go.kr/lsRvsDocListP.do?lsId=011468","mode":"amendment"},
+  {"id":"privacy-law","topic":"privacy","label":"개인정보위 · 법령 목록 및 표시 날짜","url":"https://pipc.go.kr/np/default/page.do?mCode=D010010000","mode":"board"},
+  {"id":"privacy-notices","topic":"privacy","label":"개인정보위 · 훈령·예규·고시","url":"https://pipc.go.kr/np/cop/bbs/selectBoardList.do?bbsId=BS216&mCode=D010020010","mode":"board"},
+  {"id":"privacy-guides","topic":"privacy","label":"개인정보위 · 안내서","url":"https://pipc.go.kr/np/cop/bbs/selectBoardList.do?bbsId=BS217&mCode=D010030000","mode":"board"}
+]
