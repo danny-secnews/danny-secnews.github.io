@@ -6,6 +6,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 from datetime import datetime, timezone
+from urllib.error import HTTPError, URLError
 from urllib.request import Request
 
 import monitor as watch
@@ -72,6 +73,7 @@ class WatchTest(unittest.TestCase):
         state = run(first, 1, fail)
         row = state["sources"][0]
         self.assertEqual(row["status"], "error")
+        self.assertEqual(row["reason"], "timeout")
         self.assertEqual(row["last_success"], first["checked_at"])
         self.assertEqual(row["digest"], first["sources"][0]["digest"])
         self.assertNotIn("untrusted", json.dumps(state))
@@ -90,10 +92,27 @@ class WatchTest(unittest.TestCase):
         state = run(day=-1)
         for i in range(8):
             state = run(state, i, change if i >= 4 else fake)
-        self.assertEqual(state["weekly"], dict(start="2026-12-28", end="2027-01-03",
+        self.assertEqual(state["weekly"], dict(start="2026-12-28", end="2027-01-03", unconfirmed=[],
                          complete=True, days=7, changes=["n2sf-guideline"]))
         self.assertFalse(run(state, 21)["weekly"]["complete"])
         self.assertEqual(len(run(state, 45)["history"]), 1)
+
+    def test_one_failed_source_is_distinct_from_successful_coverage(self):
+        def partial(url, pdf):
+            if "InstructionGuide" in url:
+                raise HTTPError(url, 503, "private", {}, None)
+            return fake(url, pdf)
+        state = run(day=-1, config=CONFIG)
+        for day in range(8):
+            state = run(state, day, partial if day == 1 else fake, CONFIG)
+            if day == 1:
+                self.assertEqual(state["sources"][2]["reason"], "http-503")
+        self.assertFalse(state["weekly"]["complete"])
+        self.assertEqual(state["weekly"]["unconfirmed"], ["n2sf-guide"])
+        self.assertEqual(state["weekly"]["days"], 7)
+        def tls_failure(*args):
+            raise URLError(watch.ssl.SSLError("private"))
+        self.assertEqual(run(get=tls_failure)["sources"][0]["reason"], "tls")
 
     def test_sunday_utc_monday_kst(self):
         state = watch.collect(CONFIG, BOOT, datetime(2027, 1, 3, 15, tzinfo=timezone.utc), fake)

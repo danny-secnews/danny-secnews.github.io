@@ -165,6 +165,12 @@ test("온전한 직전 주만 변경 없음으로 표시하고 오래된 기록�
   assert.match(await heading(), /후보 없음/);
   history[2].complete = false;
   assert.match(await heading(), /보류/);
+  history[2].unconfirmed = ["guide"];
+  state.sources.push({id:"law", label:"법령", url:"https://www.law.go.kr/", status:"unchanged"});
+  const partial = await page(state);
+  assert.ok(partial.summary.children.some(x => x.textContent?.includes("비교 완료 1곳")));
+  assert.ok(partial.summary.children.some(x => x.textContent?.includes("미확인 · 지침")));
+  history[2].unconfirmed = [];
   history[2].complete = true;
   state.checked_at = new Date(now.getTime()-48*3600000).toISOString();
   assert.match(await heading(), /보류/);

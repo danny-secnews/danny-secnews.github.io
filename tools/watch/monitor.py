@@ -3,10 +3,12 @@ import argparse
 import hashlib
 import json
 import re
+import ssl
 from datetime import date, datetime, timedelta, timezone
 from html.parser import HTMLParser
 from http.client import HTTPException
 from pathlib import Path
+from urllib.error import HTTPError, URLError
 from urllib.parse import urljoin, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 from xml.etree import ElementTree as ET
@@ -38,7 +40,7 @@ def fetch(url, pdf=False):
     host(url)
     limit = (32 if pdf else 3) * 1024 * 1024
     req = Request(url, headers={"User-Agent": "SecNews/1.0 (+https://danny-secnews.github.io/)"})
-    with build_opener(OfficialRedirect()).open(req, timeout=15) as response:
+    with build_opener(OfficialRedirect()).open(req, timeout=25 if host(url) == "ncsc.go.kr" else 15) as response:
         data = response.read(limit + 1)
         if response.status != 200 or not data or len(data) > limit:
             raise ValueError("invalid response")
@@ -212,6 +214,7 @@ def weekly(history, today):
     rows = [d for d in history if str(start) <= d["date"] <= str(end)]
     complete = len(rows) == 7 and all(d["complete"] for d in rows)
     return dict(start=str(start), end=str(end), days=len(rows), complete=complete,
+                unconfirmed=sorted({s for d in rows for s in d["unconfirmed"]}),
                 changes=sorted({s for d in rows for s in d["changes"]}))
 
 
@@ -241,10 +244,13 @@ def previous(state, config, now):
         stamp = date.fromisoformat(day["date"])
         if stamp > now.date() or (history and str(stamp) <= history[-1]["date"]):
             raise ValueError("invalid history order")
-        if not isinstance(day["complete"], bool) or not set(day["changes"]) <= set(old):
+        missing = set(day.get("unconfirmed", [] if day["complete"] else old))
+        if (not isinstance(day["complete"], bool) or not set(day["changes"]) <= set(old)
+                or not missing <= set(old) or bool(missing) == day["complete"]):
             raise ValueError("invalid history")
         if now.date() - stamp < 35 * DAY:
-            history.append(dict(date=str(stamp), complete=day["complete"], changes=sorted(set(day["changes"]))))
+            history.append(dict(date=str(stamp), complete=day["complete"], unconfirmed=sorted(missing),
+                                changes=sorted(set(day["changes"]))))
     return old, history
 
 
@@ -265,8 +271,12 @@ def collect(config, state, now, get=fetch):
             row[key] = last.get(key, [])
         try:
             digest, entries = inspect(source, get)
-        except (OSError, HTTPException):
-            row.update(status="error", reason="network")
+        except HTTPError as err:
+            row.update(status="error", reason=f"http-{err.code}")
+        except (OSError, HTTPException) as err:
+            cause = err.reason if isinstance(err, URLError) else err
+            reason = "timeout" if isinstance(cause, TimeoutError) else "network"
+            row.update(status="error", reason="tls" if isinstance(cause, ssl.SSLError) else reason)
         except (ValueError, ET.ParseError):
             row.update(status="error", reason="format")
         else:
@@ -281,12 +291,13 @@ def collect(config, state, now, get=fetch):
     if not sources or len(sources) != len({s["id"] for s in sources}):
         raise ValueError("empty or duplicate sources")
     changes = {s["id"] for s in sources if s["status"] == "changed"}
-    complete = all(s["status"] in ("changed", "unchanged") for s in sources)
+    missing = {s["id"] for s in sources if s["status"] in ("error", "baseline")}
     if history and history[-1]["date"] == str(now.date()):
         earlier = history.pop()
         changes.update(earlier["changes"])
-        complete = complete and earlier["complete"]
-    history.append(dict(date=str(now.date()), complete=complete, changes=sorted(changes)))
+        missing.update(earlier["unconfirmed"])
+    history.append(dict(date=str(now.date()), complete=not missing, changes=sorted(changes),
+                        unconfirmed=sorted(missing)))
     return dict(version=1, checked_at=stamp, sources=sources, history=history,
                 weekly=weekly(history, now.date()))
 

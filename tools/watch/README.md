@@ -33,4 +33,4 @@ node --test tools/watch/test_ui.cjs
 python -B tools/watch/monitor.py --previous docs/n2sf/status.json --output /tmp/watch-probe.json
 ~~~
 
-마지막 명령만 공식 사이트를 조회합니다. network는 연결·HTTP 오류, format은 응답 크기·구조·허용한 출처 조건 등을 확인합니다. 문제가 생기면 Compliance Watch만 중지하고 마지막 정상 상태 파일을 복원합니다. 수집기 또는 출처 수정 후 쓰기 없는 수동 실행부터 확인합니다. 기존 발행을 강제 실행하거나 데일리 파일을 되돌릴 필요가 없습니다.
+마지막 명령만 공식 사이트를 조회합니다. http-숫자는 서버 응답, timeout은 시간 초과, tls는 보안 연결 오류, network는 기타 연결 오류, format은 응답 크기·구조·허용 출처 조건 등을 확인합니다. 7일 모두 기록이 있으면 비교 완료 범위와 일부 기간 미확인 출처를 구분합니다. 문제가 생기면 Compliance Watch만 중지하고 마지막 정상 상태 파일을 복원합니다. 수집기 또는 출처 수정 후 쓰기 없는 수동 실행부터 확인합니다. 기존 발행을 강제 실행하거나 데일리 파일을 되돌릴 필요가 없습니다.

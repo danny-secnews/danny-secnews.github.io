@@ -193,19 +193,29 @@ function snapshot(state) {
       new Date(week.start).getUTCDay() !== 1) throw Error();
   const days = state.history.filter(d => d.date >= week.start && d.date <= week.end);
   const events = new Set(days.flatMap(d => d.changes));
+  const gaps = new Set(days.flatMap(d => d.unconfirmed || []));
   if (days.length !== week.days || new Set(days.map(d => d.date)).size !== days.length ||
-      events.size !== week.changes.length || week.changes.some(id => !events.has(id))) throw Error();
+      events.size !== week.changes.length || week.changes.some(id => !events.has(id)) ||
+      [...events, ...gaps].some(id => !rows.some(s => s.id === id))) throw Error();
   const failed = rows.filter(s => s.status === "error").length;
   const changed = rows.filter(s => s.status === "changed").length;
   const sinceEnd = (Date.parse(today) - Date.parse(week.end))/86400000;
   const stale = age > 36*3600000 || age < -300000 || sinceEnd < 1 || sinceEnd > 7;
-  const complete = !stale && week.complete === true && week.days === 7 && days.every(d => d.complete === true);
+  const complete = !stale && !gaps.size && week.complete === true && week.days === 7 &&
+    days.every(d => d.complete === true);
   const text = week.changes.length ? "변경 후보 " + week.changes.length + "곳" :
     complete ? "비교한 범위에서 변경 후보 없음" : "변경 여부 확인 보류";
   summary.replaceChildren(node("time", week.start + " ~ " + week.end),
     node("h3", text + (complete ? "" : " · 불완전")),
     node("p", week.days + "일 기록 · 목록 이동이나 파일 교체도 포함됩니다. 기준 개정 여부는 원문을 확인하세요."));
   if (stale) summary.append(node("p","기록 시각을 확인하세요. 최신 상태를 보장할 수 없습니다.","warn"));
+  if (!stale && week.days === 7 && gaps.size && days.every(d => d.complete || d.unconfirmed?.length)) {
+    const covered = rows.filter(s => !gaps.has(s.id));
+    summary.append(node("p", "7일간 비교 완료 " + covered.length + "곳 · 이 중 변경 후보 " +
+      covered.filter(s => events.has(s.id)).length + "곳"));
+    summary.append(node("p", "일부 또는 전체 기간 미확인 · " +
+      rows.filter(s => gaps.has(s.id)).map(s => s.label).join(", "), "warn"));
+  }
   for (const s of rows.filter(s => events.has(s.id) || s.status === "changed")) {
     const event = node("p");
     event.append(node("b", events.has(s.id) ? "직전 주 · " : "최근 수집 · "), link([s.label, s.url]));
@@ -222,7 +232,7 @@ function snapshot(state) {
   body.append(node("p","직전 주에 변경된 출처를 표시합니다. 차이는 출처별 마지막 변경 시점 기준이며 목록 진입·이탈은 각 3건까지 표시합니다."));
   for (const s of rows) {
     const row = node("article");
-    row.append(link([s.label,s.url]), node("p", names[s.status] +
+    row.append(link([s.label,s.url]), node("p", names[s.status] + (s.reason ? " (" + s.reason + ")" : "") +
       (week.changes.includes(s.id) ? " · 직전 주 변경" : ""), s.status==="error" ? "warn" : ""));
     if (s.last_success) row.append(node("p","마지막 성공 " + s.last_success.slice(0,16).replace("T"," "), "hint"));
     if (s.last_change) {
