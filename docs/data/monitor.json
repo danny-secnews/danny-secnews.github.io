@@ -1,12 +1,12 @@
 {
  "version": 1,
- "updated_at": "2026-12-31T12:39:18.146833+09:00",
+ "updated_at": "2026-12-31T12:51:51.100946+09:00",
  "days": [
   {
    "first_confirmed_at": "2026-12-31T07:48:00.702235+09:00",
    "first_generated_at": "2026-12-31T07:47:12.480977+09:00",
    "latest_generated_at": "2026-12-31T08:12:20.207058+09:00",
-   "last_success_at": "2026-12-31T12:39:17.860856+09:00",
+   "last_success_at": "2026-12-31T12:51:50.796256+09:00",
    "first_trigger": "schedule",
    "total": 40,
    "on_time": true,
@@ -127,9 +127,9 @@
    "date": "2026-12-31",
    "last_trigger": "schedule",
    "last_action": "skip",
-   "run_id": "52895394091",
+   "run_id": "52896915078",
    "last_result": "confirmed",
-   "last_checked_at": "2026-12-31T12:39:18.146833+09:00",
+   "last_checked_at": "2026-12-31T12:51:51.100946+09:00",
    "runs": [
     {
      "id": "52855966514",
@@ -173,6 +173,16 @@
      "started_at": "2026-12-31T12:39:16.921256+09:00",
      "result": "confirmed",
      "confirmed_at": "2026-12-31T12:39:17.860856+09:00",
+     "generated_at": "2026-12-31T08:12:20.207058+09:00"
+    },
+    {
+     "id": "52896915078",
+     "attempt": "1",
+     "trigger": "schedule",
+     "action": "skip",
+     "started_at": "2026-12-31T12:51:49.416757+09:00",
+     "result": "confirmed",
+     "confirmed_at": "2026-12-31T12:51:50.796256+09:00",
      "generated_at": "2026-12-31T08:12:20.207058+09:00"
     }
    ]
