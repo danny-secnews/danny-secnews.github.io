@@ -20,8 +20,8 @@ BOOT = dict(version=1, checked_at=None, sources=[], history=[], weekly=None)
 def fake(url, pdf):
     if pdf:
         return PDF
-    if "InstructionGuide" in url:
-        return "<h1>국가 망 보안체계 보안 가이드라인 1.0</h1><a>N2SF.zip</a>".encode()
+    if "2060207" in url:
+        return "<tr><td>국가 망 보안체계 보안 가이드라인 1.0</td><td>2026-11-05</td></tr>".encode()
     if "lsRvsDocListP" in url:
         kind = "대통령령" if "011468" in url else "법률"
         return f"개인정보 보호법 [시행 2027. 3. 9.] [{kind} 제21910호, 2026. 9. 8., 일부개정]".encode()
@@ -43,7 +43,7 @@ def change(url, pdf):
 
 class WatchTest(unittest.TestCase):
     def test_guide_and_amendment_header_changes(self):
-        config = [s for s in CONFIG if s["mode"] in ("guide", "amendment")]
+        config = [s for s in CONFIG if s["id"] == "n2sf-guide" or s["mode"] == "amendment"]
         base = run(config=config)
         def edit(url, pdf):
             return fake(url, pdf).replace(b"1.0", b"1.1").replace(b"21910", b"22000")
@@ -99,7 +99,7 @@ class WatchTest(unittest.TestCase):
 
     def test_one_failed_source_is_distinct_from_successful_coverage(self):
         def partial(url, pdf):
-            if "InstructionGuide" in url:
+            if "2060207" in url:
                 raise HTTPError(url, 503, "private", {}, None)
             return fake(url, pdf)
         state = run(day=-1, config=CONFIG)

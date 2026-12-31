@@ -6,7 +6,7 @@
     "grade": ["기본지침 제39조의2", "https://www.ncsc.go.kr/template/resources/file/nis_guide_lines_2023_1_31.pdf#page=58"],
     "flow": ["기본지침 제39조의3~5", "https://www.ncsc.go.kr/template/resources/file/nis_guide_lines_2023_1_31.pdf#page=59"],
     "cloud": ["기본지침 제24조의4", "https://www.ncsc.go.kr/template/resources/file/nis_guide_lines_2023_1_31.pdf#page=47"],
-    "model": ["NCSC 정보서비스 모델 해설서 · 부록 2", "https://www.ncsc.go.kr/main/cop/bbs/selectBoardArticle.do?bbsId=InstructionGuide_main&nttId=218023"],
+    "model": ["KISA 정보서비스 모델 도입 지원사업", "https://www.kisa.or.kr/401/form?postSeq=3626"],
     "case": ["한국인터넷진흥원의 「국가 망 보안 체계(N2SF) 실증 사례집」", "https://www.kisa.or.kr/20604/form?lang_type=KO&postSeq=23171"],
     "news": ["KISA 도입 지원 발표", "https://www.kisa.or.kr/402/form?postSeq=2600"],
     "csap": ["KISA 보안인증기준 해설서", "https://www.isms-p.or.kr/ntcn/rcsrm/selectGnrlVrtlRcsrmDetail.do?searchRcsrmMngId=RCSRMID_000000010180"],

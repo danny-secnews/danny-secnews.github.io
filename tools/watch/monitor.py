@@ -163,14 +163,6 @@ def amendment_entries(board, source_id):
     return sorted({clean(header) for header in headers[:50]})
 
 
-def guide_entries(board):
-    entries = {clean(s) for s in board.text + board.links if N2SF.search(s)
-               and re.search(r"가이드라인|해설서|보안통제|\.pdf|\.zip", s, re.I)}
-    if not entries:
-        raise ValueError("unrecognized guideline")
-    return sorted(entries)[:50]
-
-
 def inspect(source, get):
     mode, url = source["mode"], source["url"]
     raw = get(url, mode == "pdf")
@@ -184,11 +176,9 @@ def inspect(source, get):
         board = Board()
         board.feed(raw.decode("utf-8-sig"))
         board.close()
-        if mode in ("board", "guide", "amendment"):
+        if mode in ("board", "amendment"):
             if mode == "amendment":
                 entries = amendment_entries(board, source["id"])
-            elif mode == "guide":
-                entries = guide_entries(board)
             else:
                 entries = board_entries(board, source["topic"])
             body = "\n".join(entries)
@@ -261,7 +251,7 @@ def collect(config, state, now, get=fetch):
     sources = []
     for source in config:
         host(source["url"])
-        if source["mode"] not in {"pdf", "board", "rss", "casebook", "amendment", "guide"}:
+        if source["mode"] not in {"pdf", "board", "rss", "casebook", "amendment"}:
             raise ValueError("invalid mode")
         last = old.get(source["id"], {})
         row = {k: source[k] for k in ("id", "topic", "label", "url")}
