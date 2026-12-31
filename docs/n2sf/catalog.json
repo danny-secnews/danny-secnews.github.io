@@ -6,7 +6,7 @@
     "grade": ["기본지침 제39조의2", "https://www.ncsc.go.kr/template/resources/file/nis_guide_lines_2023_1_31.pdf#page=58"],
     "flow": ["기본지침 제39조의3~5", "https://www.ncsc.go.kr/template/resources/file/nis_guide_lines_2023_1_31.pdf#page=59"],
     "cloud": ["기본지침 제24조의4", "https://www.ncsc.go.kr/template/resources/file/nis_guide_lines_2023_1_31.pdf#page=47"],
-    "model": ["KISA 정보서비스 모델 도입 지원사업", "https://www.kisa.or.kr/401/form?postSeq=3626"],
+    "model": ["NCSC 가이드라인 1.0 · 부록 2 정보서비스 모델 해설서", "https://www.ncsc.go.kr/ko/main/PageLink.html?token=MDEyMzQ1Njc4OWFiY2RlZrBvBnCd4cC_Aqu-HrYk1bi4IwVbci5a1FamchlW1qNssCyKZu6ZLfUXAiW9SUOAvKlgmp4pbcUcyETJn6NrHSIACCUP_xvUj35ZGb7sJqI4"],
     "case": ["한국인터넷진흥원의 「국가 망 보안 체계(N2SF) 실증 사례집」", "https://www.kisa.or.kr/20604/form?lang_type=KO&postSeq=23171"],
     "news": ["KISA 도입 지원 발표", "https://www.kisa.or.kr/402/form?postSeq=2600"],
     "csap": ["KISA 보안인증기준 해설서", "https://www.isms-p.or.kr/ntcn/rcsrm/selectGnrlVrtlRcsrmDetail.do?searchRcsrmMngId=RCSRMID_000000010180"],
@@ -17,6 +17,13 @@
     "law": ["개인정보 보호법 제21445호 부칙 제1조", "https://www.law.go.kr/lsRvsDocListP.do?lsId=011357"]
   },
   "notices": [
+    {
+      "id":"model-guide","priority":"우선","evidence":"적용 판본과 원문 해시, 선택한 모델과 제외 근거 기록",
+      "topic":"N2SF","date":"2025-09-30","kind":"가이드라인 공개","effective":null,"ref":"model",
+      "title":"보안가이드라인 1.0과 모델별 해설서 확인",
+      "change":"국가사이버안보센터가 초안을 보완한 정식판을 게시했습니다. 본문, 보안통제 항목 해설서, 정보서비스 모델 11종 해설서로 구성됩니다.",
+      "action":"사업 착수 전 · 기관이 요구하는 판본과 부록을 확인하고 모델을 조합할 때는 각 모델의 통제 범위와 중복·누락을 대조하세요."
+    },
     {
       "id":"scope","priority":"우선","evidence":"정보등급 분류표와 구성도의 누락 구간 보완",
       "topic":"N2SF","date":"2026-05-01","kind":"지침 신설","effective":"2026-05-01","ref":"grade",
