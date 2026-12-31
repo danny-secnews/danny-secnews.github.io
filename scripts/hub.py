@@ -13,6 +13,7 @@ from email.utils import format_datetime
 from pathlib import Path
 from urllib.parse import urlsplit
 from desk import official
+from news_identity import key as story_key
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
@@ -86,13 +87,20 @@ def channels(desk: dict, issues: list[dict]) -> dict[str, str]:
             for article in cat["items"]:
                 url = article["link"]
                 identity = official(url) or url
-                if identity in seen or urlsplit(url).scheme not in {"http", "https"}:
+                key = story_key(url)
+                if not key:
                     continue
-                seen.add(identity)
-                digest = hashlib.sha256(str(identity).encode()).hexdigest()
+                # 기존 구독 식별자는 유지한다. 발행 시 확인한 변경분만 새 소식으로 전한다.
+                updated = article.get("state") == "updated"
+                if key in seen and not updated:
+                    continue
+                seen.add(key)
+                version = str(identity) if not updated else f"{key}#{issue['date']}"
+                digest = hashlib.sha256(version.encode()).hexdigest()
                 entry = {"guid": "secnews:article:" + digest, "date": issue["date"],
                          "stamp": issue["generated_at"], "category": SECTIONS[cat["id"]],
-                         "title": article["title"], "link": url, "description": article["source"]}
+                         "title": ("[수집 정보 변경] " if updated else "") + article["title"],
+                         "link": url, "description": article["source"]}
                 rows[cat["id"]].append(entry)
                 for topic in desk["topics"]:
                     if (topic["id"], identity) in event_urls:

@@ -5,11 +5,12 @@ import html
 import json
 import os
 import sys
-from datetime import datetime
+from datetime import date as calendar_date, datetime
 from email.utils import format_datetime
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from collect import KST, collect, strip_internal  # noqa: E402
+from news_quality import LABEL, sort_key  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOCS = os.path.join(ROOT, "docs")
@@ -38,33 +39,89 @@ def kdate(date_str: str) -> str:
     return f"{dt.year}년 {dt.month}월 {dt.day}일 ({days[dt.weekday()]})"
 
 
-def render_items(items: list[dict]) -> str:
+def top_item(data: dict) -> dict | None:
+    """발행 분야 순서와 무관하게 대표 기사를 고른다. 옛 호의 주요 표시는 유지한다."""
+    def rank(item):
+        if item.get("priority") not in LABEL:
+            return (int(bool(item.get("highlight"))), False, False, "")
+        return sort_key({"official": False, "state": "new", **item})
+
+    return max((item for cat in data["categories"] for item in cat["items"]), key=rank, default=None)
+
+
+def previous_link(item: dict) -> str:
+    stamp = item.get("previous")
+    try:
+        if calendar_date.fromisoformat(stamp).isoformat() != stamp:
+            return ""
+    except (ValueError, TypeError):
+        return ""
+    return f'<a class="prior-day" href="{stamp}.html">이전 수록 {stamp}</a>'
+
+
+def render_items(items: list[dict], *, repeated: bool = False) -> str:
     if not items:
         return '<p class="empty">신규 항목이 없습니다.</p>'
     rows = []
     for it in items:
-        badges = []
-        if it.get("highlight"):
-            badges.append('<span class="badge hot">주요</span>')
+        badges, context = [], []
+        level = it.get("priority")
+        if not repeated:
+            if level in LABEL:
+                context.append(f'<span class="badge {level}">{LABEL[level]}</span>')
+                if it.get("reason"):
+                    context.append(f'<span class="priority-reason">{E(it["reason"])}</span>')
+            elif level not in LABEL and it.get("highlight"):
+                badges.append('<span class="badge hot">주요</span>')
+        if it.get("official"):
+            badges.append('<span class="badge">공식 기관</span>')
         for cve in it.get("cves", []):
             badges.append(f'<span class="badge">{E(cve)}</span>')
+        if it.get("state") == "updated":
+            badges.append('<span class="badge">제목 또는 CVE 변경</span>')
+        if repeated or it.get("state") == "updated":
+            badges.append(previous_link(it))
+        context_html = f'<div class="priority-info">{"".join(context)}</div>' if context else ""
         badge_html = f'<div class="badges">{"".join(badges)}</div>' if badges else ""
-        # 기사 요약·본문 발췌(RSS summary)는 게시하지 않는다: 제목·출처·링크·CVE만 싣는다.
+        when = fmt_time(it.get("published"), it["source"])
+        sub = E(it["source"]) + (" · " + when if when else "")
+        # 지난 호의 동일 기사는 본문 건수(class="t")와 분리한다. RSS 발췌문은 싣지 않는다.
+        link_class = "repeat-title" if repeated else "t"
         rows.append(
-            f'<li class="{"hot" if it.get("highlight") else ""}">'
-            f'<a class="t" href="{E(it["link"])}" target="_blank" rel="noopener noreferrer">{E(it["title"])}</a>'
-            f'<div class="sub">{E(it["source"])} · {fmt_time(it.get("published"), it["source"])}</div>'
+            f'<li>{context_html}'
+            f'<a class="{link_class}" href="{E(it["link"])}" target="_blank" rel="noopener noreferrer">{E(it["title"])}</a>'
+            f'<div class="sub">{sub}</div>'
             f"{badge_html}</li>"
         )
     return f'<ul class="items">{"".join(rows)}</ul>'
 
 
 def render_body(data: dict, site: dict, page_url: str) -> str:
-    hot = sum(1 for c in data["categories"] for i in c["items"] if i.get("highlight"))
+    items = [i for c in data["categories"] for i in c["items"]]
+    urgent = sum(i.get("priority") == "urgent" for i in items)
+    important = sum(i.get("priority") == "important" for i in items)
+    normal = sum(i.get("priority") == "normal" for i in items)
+    legacy = sum(1 for i in items if i.get("priority") not in LABEL and i.get("highlight"))
+    hot = urgent + important + legacy
+    details = ""
+    if "repeated" in data or any(i.get("priority") in LABEL for i in items):
+        publishers = {i.get("publisher") or i["source"] for i in items}
+        details = (
+            '<div class="issue-counts">'
+            f'<span>발행처 {len(publishers)}곳</span><span>긴급 {urgent}건</span>'
+            f'<span>중요 {important}건</span><span>일반 {normal}건</span></div>'
+            '<p class="issue-rule">제목·출처·CVE를 바탕으로 읽을 순서를 자동 분류합니다.</p>'
+        )
+        top = top_item(data)
+        if top and top.get("priority") in {"urgent", "important"}:
+            details += (
+                '<p class="issue-lead"><strong>먼저 읽기</strong>'
+                f'<a href="{E(top["link"])}" target="_blank" rel="noopener noreferrer">{E(top["title"])}</a></p>'
+            )
     parts = [
-        '<div class="summary">오늘 수집된 항목은 <strong>총 '
-        f'{data["total"]}건</strong>이며, 이 중 주의가 필요한 주요 이슈는 '
-        f"<strong>{hot}건</strong>입니다.</div>",
+        '<div class="summary">이번 호에 실린 기사 <strong>총 '
+        f'{data["total"]}건</strong> 중 주요 이슈는 '
+        f"<strong>{hot}건</strong>입니다.{details}</div>",
         f'<button class="share" onclick="copyLink(this)" data-url="{E(page_url)}">'
         "🔗 카카오톡 공유용 링크 복사</button>",
     ]
@@ -73,6 +130,13 @@ def render_body(data: dict, site: dict, page_url: str) -> str:
             f'<section class="cat"><h2>{cat["emoji"]} {E(cat["name"])} '
             f'<span class="count">{len(cat["items"])}</span></h2>'
             f'{render_items(cat["items"])}</section>'
+        )
+    if data.get("repeated"):
+        parts.append(
+            '<details class="cat repeat-list"><summary>지난 7일에 이미 실린 기사 '
+            f'<span class="count">{len(data["repeated"])}건</span></summary>'
+            '<p class="issue-rule">같은 원문에서 제목과 CVE 목록에 변화가 없어 이번 호 집계에서 제외했습니다.</p>'
+            f'{render_items(data["repeated"], repeated=True)}</details>'
         )
     return "\n".join(parts)
 
@@ -93,7 +157,7 @@ PAGE = """<!doctype html>
 <link rel="canonical" href="{url}">
 <link rel="icon" href="{assets}/mark.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="{site_title}" href="{base}/rss.xml">
-<link rel="stylesheet" href="{assets}/style.css">
+<link rel="stylesheet" href="{assets}/style.css?v=quality1">
 <script src="{assets}/site-nav.js" defer data-site-nav></script>
 </head>
 <body>
@@ -221,7 +285,7 @@ def main() -> int:
         data["generated_at"] = now.isoformat()
     else:
         print(f"[1/3] 피드 수집 ({now:%Y-%m-%d %H:%M} KST)")
-        data = collect(config, now=now)
+        data = collect(config, now=now, data_dir=os.path.join(DOCS, "data"))
 
     # 게시 경계: mock 등 어느 경로로 들어온 데이터든 JSON·HTML로 쓰기 전에 내부 전용 필드를 뺀다.
     strip_internal(data)
@@ -257,16 +321,8 @@ def main() -> int:
     with open(data_path, "w", encoding="utf-8") as fp:
         json.dump(data, fp, ensure_ascii=False, indent=2)
 
-    headline = ""
-    for cat in data["categories"]:
-        for item in cat["items"]:
-            if item.get("highlight"):
-                headline = item["title"]
-                break
-        if headline:
-            break
-    if not headline and data["categories"] and data["categories"][0]["items"]:
-        headline = data["categories"][0]["items"][0]["title"]
+    top = top_item(data)
+    headline = top["title"] if top else ""
     desc = f"{kdate(date)} · 총 {data['total']}건 · {headline}"[:180]
 
     post_url = f"{base}/daily/{date}.html"

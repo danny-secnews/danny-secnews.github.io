@@ -10,10 +10,15 @@ import ssl
 import urllib.error
 import urllib.request
 import zlib
+from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urljoin
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from xml.etree import ElementTree as ET
+
+from news_identity import key, title_key
+from news_quality import annotate, balanced, history
 
 KST = timezone(timedelta(hours=9))
 UA = (
@@ -249,10 +254,6 @@ def parse_board(raw: bytes, base_url: str, source: str) -> list[dict]:
     return list(found.values())
 
 
-def normalize_title(title: str) -> str:
-    return re.sub(r"[^0-9a-z가-힣]", "", title.lower())[:60]
-
-
 def extract_cves(*texts: str) -> list[str]:
     found: list[str] = []
     for text in texts:
@@ -263,15 +264,16 @@ def extract_cves(*texts: str) -> list[str]:
     return found[:6]
 
 
-# RSS 요약문(summary)은 주제 필터·주요 표시·CVE 추출 같은 내부 판별에만 쓴다.
+# RSS 요약문(summary)은 주제 필터와 CVE 추출에만 쓴다.
 # 기사 본문 발췌라 게시용 JSON·HTML에는 싣지 않는다. 내부 전용 필드를 늘리면 여기에 추가.
-INTERNAL_FIELDS = ("summary",)
+INTERNAL_FIELDS = ("summary", "published_dt", "_report")
 
 
 def strip_internal(data: dict) -> dict:
     """게시 직전에 내부 판별용 필드를 기사 항목에서 제거한다 (제자리 수정 후 반환)."""
-    for category in data.get("categories", []):
-        for item in category.get("items", []):
+    groups = [category.get("items", []) for category in data.get("categories", [])]
+    for items in [*groups, data.get("repeated", [])]:
+        for item in items:
             for field in INTERNAL_FIELDS:
                 item.pop(field, None)
     return data
@@ -304,68 +306,100 @@ def read_source(feed: dict, cutoff: datetime) -> tuple[list[dict], dict]:
     return recent, report
 
 
-def collect(config: dict, now: datetime | None = None) -> dict:
+def load_sources(categories, cutoff):
+    """같은 URL은 한 번만, 같은 호스트에는 순서대로 요청한다."""
+    from urllib.parse import urlsplit
+    unique = {}
+    for category in categories:
+        for feed in category["feeds"]:
+            unique.setdefault(feed["url"], feed)
+    groups = {}
+    for url in unique:
+        groups.setdefault(urlsplit(url).hostname, []).append(url)
+
+    def read_group(urls):
+        return [(url, read_source(unique[url], cutoff)) for url in urls]
+
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        responses = dict(pair for batch in pool.map(read_group, groups.values()) for pair in batch)
+    return {url: responses[url] for url in unique}
+
+
+def collect(config: dict, now: datetime | None = None, *, data_dir=None) -> dict:
     now = now or datetime.now(KST)
     site = config["site"]
     cutoff = now - timedelta(hours=int(site.get("lookback_hours", 30)))
     limit = int(site.get("max_items_per_category", 12))
-    keywords = [k.lower() for k in config.get("highlight_keywords", [])]
+    day = now.strftime("%Y-%m-%d")
+    result = {"generated_at": now.isoformat(), "date": day, "categories": []}
+    prior = history(data_dir, day) if data_dir else {}
+    sources = load_sources(config["categories"], cutoff)
+    assigned = Counter()
+    repeats, seen = {}, set()
+    groups, latest = [], {}
 
-    result = {"generated_at": now.isoformat(), "date": now.strftime("%Y-%m-%d"), "categories": []}
-    seen: set[str] = set()
-    sources: dict[str, tuple[list[dict], dict]] = {}
+    def revision(item):
+        return item["published"], item["state"] == "updated"
 
     for category in config["categories"]:
-        items: list[dict] = []
-        # Optional per-category topic filter: an item must match at least one.
-        required = [k.lower() for k in category.get("require_keywords", [])]
+        candidates = {}
+        groups.append((category, candidates))
+        required = [k.casefold() for k in category.get("require_keywords", [])]
         for feed in category["feeds"]:
-            print(f"  · {category['name']} / {feed['name']}")
-            url = feed["url"]
-            if url not in sources:
-                sources[url] = read_source(feed, cutoff)
-            entries, report = sources[url]
-            # A source that is on-topic by definition (e.g. the regulator's own
-            # press releases) can skip the category keyword filter.
-            feed_required = [] if feed.get("bypass_filter") else required
+            entries, report = sources[feed["url"]]
+            title_terms = [k.casefold() for k in feed.get("require_title_keywords", [])]
             for original in entries:
-                key = normalize_title(original["title"])
-                if not key or key in seen:
+                ident = key(original["link"])
+                if not ident or not title_key(original["title"]):
                     continue
-                # 같은 원문을 다른 분야에서도 필터링할 수 있게 캐시의 날짜·요약은 유지한다.
+                title = original["title"].casefold()
+                if title_terms and not any(term in title for term in title_terms):
+                    continue
+                if required and not feed.get("bypass_filter"):
+                    blob = title + " " + original["summary"].casefold()
+                    if not any(term in blob for term in required):
+                        continue
                 entry = original.copy()
                 entry["source"] = feed["name"]
                 dt = entry.pop("published_dt", None)
                 if dt is None:
                     entry["published"] = now.isoformat()
-                    dt = now
-                blob = f"{entry['title']} {entry['summary']}".lower()
-                # Rejected items are not marked as seen, so a later category
-                # can still pick them up.
-                if feed_required and not any(k in blob for k in feed_required):
+                elif dt.date() > now.date():
                     continue
-                seen.add(key)
-                entry["highlight"] = any(k in blob for k in keywords)
-                entry["cves"] = extract_cves(entry["title"], entry["summary"])
-                entry["sort_key"] = dt.isoformat()
+                entry["cves"] = extract_cves(entry["title"], entry.pop("summary", ""))
+                entry.update(annotate(entry, category["id"], feed, prior, day))
+                entry["highlight"] = entry["priority"] != "normal"
                 entry["_report"] = report
-                items.append(entry)
+                # 같은 원문이 여러 피드에 있으면 확인 가능한 최신 항목을 고른다.
+                old = candidates.get(ident)
+                if old is None or revision(entry) > revision(old):
+                    candidates[ident] = entry
+                    latest[ident] = max(latest.get(ident, ()), revision(entry))
 
-        items.sort(key=lambda e: (not e["highlight"], e["sort_key"]), reverse=False)
-        items.sort(key=lambda e: e["sort_key"], reverse=True)
-        items.sort(key=lambda e: not e["highlight"])
-        items = items[:limit]
+    # 앞 분야에 남아 있는 구판이 다른 분야에서 들어온 최신 수정본을 가리지 않게 한다.
+    for category, candidates in groups:
+        for ident, item in list(candidates.items()):
+            if ident in seen or revision(item) < latest[ident]:
+                del candidates[ident]
+            elif item["state"] == "repeat":
+                repeats[ident] = (category["id"], candidates.pop(ident))
+                seen.add(ident)
+        items = balanced(list(candidates.values()), limit, assigned)
         for item in items:
-            item.pop("sort_key", None)
+            seen.add(key(item["link"]))
             item.pop("_report")["included"] += 1
-
         result["categories"].append(
             {"id": category["id"], "name": category["name"], "emoji": category.get("emoji", "•"), "items": items}
         )
-        print(f"    -> {len(items)}건")
 
+    # 재수집만 있는 날에는 직전 기사를 새 기사로 올리지 않는다. 기존 0건 발행 방지를 그대로 적용한다.
+    result["repeated"] = [{"cat": cat, **item} for cat, item in repeats.values()]
     result["total"] = sum(len(c["items"]) for c in result["categories"])
     result["sources"] = [report for _, report in sources.values()]
+    if (len(seen) != result["total"] + len(repeats)
+            or result["total"] != sum(s["included"] for s in result["sources"])):
+        raise ValueError("기사 중복 또는 수집원별 수록 건수 불일치")
+    print(f"  · 이전 7일과 같은 기사 {len(repeats)}건 별도 표시")
     for report in result["sources"]:
         print(f"  · {report['name']} {report['status']} / 최근 {report['recent']}건 / 수록 {report['included']}건")
     return strip_internal(result)

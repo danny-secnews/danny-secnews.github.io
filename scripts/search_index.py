@@ -9,6 +9,8 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
+from news_quality import annotate, feeds, remember
+
 ROOT = Path(__file__).resolve().parents[1]
 LABELS = {"domestic": "국내", "global": "해외", "privacy": "개인정보", "kisa": "KISA"}
 SERIES = {"law": "법령·제도", "kisa-cert": "KISA 주간", "daily": "통합판"}
@@ -73,7 +75,7 @@ def report(item: dict, docs: Path, base: str) -> dict:
             "cves": codes, "terms": " ".join(t for t in terms if not t.isdecimal())}
 
 
-def news(issue: dict):
+def news(issue: dict, sources: dict, seen: dict):
     for category in issue["categories"]:
         key = category["id"]
         for article in category["items"]:
@@ -82,7 +84,8 @@ def news(issue: dict):
             # RSS 본문과 요약을 복사하지 않으며 동일 URL의 발행일은 검색 범위에 따라 선택한다.
             yield {"date": issue["date"], "cat": key, "label": LABELS.get(key, category.get("name", key)),
                    "title": article["title"], "source": article["source"], "link": article["link"],
-                   "published": article.get("published") or issue["date"], "cves": article.get("cves") or []}
+                   "published": article.get("published") or issue["date"], "cves": article.get("cves") or [],
+                   **annotate(article, key, sources.get(article["source"], {}), seen, issue["date"])}
 
 
 def build(docs: Path, base: str) -> dict[str, str]:
@@ -100,13 +103,17 @@ def build(docs: Path, base: str) -> dict[str, str]:
             end = latest
     start = end - timedelta(days=364)
     groups = {}
+    sources = feeds(read(ROOT / "feeds.json"))
+    seen = {}
     for day in sorted(days):
-        if date.fromisoformat(day) < start:
+        if date.fromisoformat(day) < start - timedelta(days=7):
             continue
         issue = read(data / f"{day}.json")
         if issue["date"] != day:
             raise ValueError(f"일반호 발행일 불일치 {day}")
-        groups.setdefault(day[:7], []).extend(news(issue))
+        if date.fromisoformat(day) >= start:
+            groups.setdefault(day[:7], []).extend(news(issue, sources, seen))
+        remember(seen, issue)
     for item in manifest["items"]:
         day = item["date"]
         if not start <= date.fromisoformat(day) <= end or item["cat"] not in SERIES:

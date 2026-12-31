@@ -55,6 +55,17 @@ class HubTests(unittest.TestCase):
         self.assertEqual(row.findtext("title"), "장비 소식 0")
         self.assertEqual(parsedate_to_datetime(row.findtext("pubDate")).isoformat(), "2027-01-01T07:54:00+09:00")
 
+    def test_tracking_links_share_original_but_marked_updates_remain(self):
+        url = "https://example.org/news/1"
+        original = issue(0, url)
+        repeat = issue(1, url + "?utm_source=a")
+        changed = issue(2, url, "장비 추가 패치")
+        changed["categories"][0]["items"][0]["state"] = "updated"
+        feeds = hub.channels(self.desk, [changed, repeat, original])
+        self.assertEqual(len(set(ids(feeds["kisa"]))), 2)
+        self.assertEqual(ids(feeds["device"]), ids(feeds["kisa"]))
+        self.assertEqual(ids(feeds["kisa"])[1:], ids(hub.channels(self.desk, [original])["kisa"]))
+
     def test_article_identity_ignores_date_title_and_official_host_alias(self):
         a = hub.channels(self.desk, [issue(0, PIPC, "계정", "privacy")])
         b = hub.channels(self.desk, [issue(27, PIPC.replace("://", "://www.") + "&mCode=1", "계정 변경", "privacy")])

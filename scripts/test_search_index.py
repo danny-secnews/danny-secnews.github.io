@@ -55,6 +55,10 @@ class SearchIndexTests(unittest.TestCase):
         self.assertEqual(previous["link"], current["link"])
         self.assertNotEqual(previous["date"], current["date"])
         self.assertNotIn("summary", current)
+        self.assertEqual((previous["state"], current["state"]), ("new", "repeat"))
+        self.assertEqual(current["previous"], previous["date"])
+        self.assertEqual(current["publisher"], "테스트")
+        self.assertEqual(current["priority"], "normal")
 
     def test_only_public_reports_within_period(self):
         folder = self.docs / "kisa-cert"

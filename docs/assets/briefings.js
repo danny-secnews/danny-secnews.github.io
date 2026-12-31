@@ -1,4 +1,4 @@
-/* 일자별 발행 자료를 읽는 공통 모듈. 선택한 발행일로 끝나는 7일만 요청한다. */
+/* 일자별 발행 자료를 읽는 공통 모듈. 선택한 발행일을 포함한 7일을 보여 준다. */
 (() => {
   "use strict";
   const categories = { all: "전체", domestic: "국내", global: "해외", privacy: "개인정보", kisa: "KISA" };
@@ -24,12 +24,17 @@
     if (!cache.has(key)) {
       const request = readJSON(key).then(data => {
         if (data.date !== key || !Array.isArray(data.categories)) throw new Error("발행일 또는 자료 형식 오류");
-        const items = data.categories.flatMap(c => c.items.filter(validItem).map(item => ({
+        const format = (item, cat, name) => ({
           title: item.title, source: item.source, link: item.link, published: item.published || "",
-          cat: c.id, label: categories[c.id] || c.name, highlight: !!item.highlight,
+          cat, label: categories[cat] || name, highlight: !!item.highlight,
+          publisher: item.publisher || item.source, official: !!item.official,
+          priority: item.priority, reason: item.reason, identity: item.identity,
+          state: item.state, previous: item.previous,
           cves: Array.isArray(item.cves) ? item.cves : []
-        })));
-        return {items, generated: data.generated_at};
+        });
+        const items = data.categories.flatMap(c => c.items.filter(validItem).map(it => format(it, c.id, c.name)));
+        const repeated = (data.repeated || []).filter(validItem).map(it => format(it, it.cat));
+        return {items, repeated, generated: data.generated_at};
       }).catch(() => {
         cache.delete(key);
         return null;
@@ -50,7 +55,7 @@
     const issues = await Promise.all(keys.map(d => dates.has(d) ? readIssue(d) : null));
     const incomplete = keys.filter((d, i) => dates.has(d) && !issues[i]);
     const unique = new Map();
-    for (const data of issues) for (const item of data?.items || []) unique.set(item.link, item);
+    for (const data of issues) for (const item of data?.items || []) unique.set(item.identity || item.link, item);
     const weekly = [...unique.values()].sort(newest);
     return {keys, weekly, incomplete, issue: issues[6]};
   }

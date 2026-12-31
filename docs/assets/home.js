@@ -14,6 +14,12 @@
   };
   let selected, latest, lastReport, active = "all", limit = pageSize;
   let articles = [], weekly = [], stories = [], slide = 0;
+  let grade = "all", repeated = [];
+  const grades = {all: "전체", urgent: "긴급", important: "중요", normal: "일반"};
+  const weight = {urgent: 2, important: 1, normal: 0};
+  const byPriority = (a,b) => (weight[b.priority] ?? -1) - (weight[a.priority] ?? -1) ||
+    Number(!!b.official) - Number(!!a.official) || Number(b.state === "updated") - Number(a.state === "updated") ||
+    newest(a,b);
   let mode, searchScope = "", loadID = 0;
 
   function el(tag, text, cls) {
@@ -59,19 +65,19 @@
     return time(md(key) + " " + it.published.slice(11, 16), it.published);
   }
   function chooseStories() {
-    // 분야별 1건. 국내 사고·유출 키워드가 제목에 직접 나온 기사부터 노출한다.
     stories = [];
     for (const cat of ["privacy", "domestic", "global", "kisa"]) {
-      const group = articles.filter(it => it.cat === cat);
-      const item = group.find(it => it.highlight && /유출|탈취|침해|랜섬웨어|제로데이|해킹/.test(it.title))
-        || group.find(it => it.highlight) || group[0];
+      const item = articles.filter(it => it.cat === cat).sort(byPriority)[0];
       if (item) stories.push(item);
     }
+    stories.sort(byPriority);
     slide = 0;
     showStory();
   }
   function showStory() {
     const item = stories[slide];
+    $("story-grade").textContent = item?.priority === "urgent" ? "긴급 이슈" :
+      item?.priority === "important" ? "중요 이슈" : "주요 이슈";
     const title = el("h2");
     title.append(item ? link(item.title, item.link, true) : link("데일리 브리핑 보기", "daily/"));
     $("story").replaceChildren(title);
@@ -218,7 +224,7 @@
   const saved = new Map();
   try {
     const existing = JSON.parse(localStorage.getItem(storageKey) || "[]");
-    for (const item of existing) if (validItem(item)) saved.set(item.link, item);
+    for (const item of existing) if (validItem(item)) saved.set(item.identity || item.link, item);
   } catch { /* private browsing */ }
   function syncBookmarks() {
     $("saved-open").classList.toggle("filled", saved.size > 0);
@@ -238,9 +244,10 @@
     toastTimer = setTimeout(() => { $("toast").textContent = ""; }, 2500);
   }
   function toggle(item, btn) {
-    const remove = saved.has(item.link);
-    if (remove) saved.delete(item.link);
-    else saved.set(item.link, item);
+    const id = item.identity || item.link;
+    const remove = saved.has(id);
+    if (remove) saved.delete(id);
+    else saved.set(id, item);
     try {
       localStorage.setItem(storageKey, JSON.stringify([...saved.values()]));
       toast(remove ? "저장을 취소했습니다." : "이 브라우저에 기사를 저장했습니다.");
@@ -259,27 +266,68 @@
     const row = el("li");
     const a = link(null, item.link, true);
     const meta = el("div", null, "meta");
-    meta.append(el("span", item.label, "badge " + item.cat), item.source, timestamp(item));
+    if (Object.hasOwn(weight, item.priority)) {
+      meta.append(el("span", grades[item.priority], "badge " + item.priority));
+    }
+    meta.append(el("span", item.label, "badge " + item.cat));
+    if (item.official) meta.append(el("span", "공식", "badge global"));
+    meta.append(item.source, timestamp(item));
     for (const cv of item.cves || []) meta.append(el("span", cv, "badge"));
     a.append(meta, el("h3", item.title));
+    if (item.reason) a.append(el("p", item.reason, "grade-reason"));
+    if (item.state === "updated" && validDate(item.previous)) {
+      meta.append(el("span", md(item.previous) + " 대비 제목 또는 CVE 변경", "badge revised"));
+    }
     const btn = button(null, "save icon-btn");
     btn.append(icon("bookmark"));
-    btn.dataset.link = item.link;
+    btn.dataset.link = item.identity || item.link;
     btn.dataset.title = item.title;
     btn.onclick = () => toggle(item, btn);
     row.append(a, btn);
     return row;
   }
+  function inCategory(it) { return active === "all" || it.cat === active; }
+  function resetSources() {
+    const counts = new Map();
+    for (const item of articles.filter(inCategory)) {
+      counts.set(item.publisher, (counts.get(item.publisher) || 0) + 1);
+    }
+    const entries = [...counts].sort(([a],[b]) => a.localeCompare(b, "ko"));
+    $("publisher").replaceChildren(new Option("전체 발행처 " + counts.size + "곳", ""),
+      ...entries.map(([name,n]) => new Option(name + " · " + n + "건", name)));
+    $("duplicates").open = false;
+    const group = repeated.filter(inCategory);
+    $("duplicates").hidden = !group.length;
+    $("repeat-label").textContent = "이전에 실린 기사 " + group.length + "건";
+    $("repeat-list").replaceChildren(...group.map(item => {
+      const li = el("li");
+      if (validDate(item.previous)) {
+        li.append(link(md(item.previous) + " 수록", "?date=" + item.previous + "#feed"));
+      }
+      li.append(link(item.title + " ↗", item.link, true));
+      return li;
+    }));
+    grade = "all";
+  }
   function renderFeed() {
-    const items = articles.filter(it => active === "all" || it.cat === active);
+    const publisher = $("publisher").value;
+    $("publisher-label").textContent = $("publisher").selectedOptions[0].textContent;
+    const group = articles.filter(it => inCategory(it) && (!publisher || publisher === it.publisher));
+    for (const btn of $("grades").children) {
+      const id = btn.dataset.id;
+      const count = id === "all" ? group.length : group.filter(it => it.priority === id).length;
+      btn.replaceChildren(grades[id] + " ", el("b", count));
+      btn.setAttribute("aria-pressed", String(grade === id));
+    }
+    const items = group.filter(it => grade === "all" || it.priority === grade);
     switch ($("sort").value) {
-      case "major": items.sort((a,b) => Number(b.highlight) - Number(a.highlight) || newest(a,b)); break;
+      case "major": items.sort(byPriority); break;
       case "source": items.sort((a,b) => a.source.localeCompare(b.source, "ko") || newest(a,b)); break;
       default: items.sort(newest);
     }
     $("count").textContent = items.length;
     $("articles").replaceChildren(...items.slice(0, limit).map(articleRow));
-    if (!items.length) $("articles").append(el("li", "해당 분야에 수집된 기사가 없습니다.", "empty"));
+    if (!items.length) $("articles").append(el("li", "선택한 조건에 맞는 기사가 없습니다.", "empty"));
     $("more").hidden = limit >= items.length;
     for (const cat of $("categories").children) cat.setAttribute("aria-pressed", String(cat.dataset.id === active));
     syncBookmarks();
@@ -287,9 +335,16 @@
   for (const [key, name] of Object.entries(categories)) {
     const tab = button(name);
     tab.dataset.id = key;
-    tab.onclick = () => { active = key; limit = pageSize; renderFeed(); };
+    tab.onclick = () => { active = key; limit = pageSize; resetSources(); renderFeed(); };
     $("categories").append(tab);
   }
+  for (const key of Object.keys(grades)) {
+    const choice = button(grades[key]);
+    choice.dataset.id = key;
+    choice.onclick = () => { grade = key; limit = pageSize; renderFeed(); };
+    $("grades").append(choice);
+  }
+  $("publisher").onchange = () => { grade = "all"; limit = pageSize; renderFeed(); };
   $("sort").onchange = () => {
     $("sort-label").textContent = $("sort").selectedOptions[0].textContent;
     limit = pageSize;
@@ -348,8 +403,8 @@
       if (request !== searchRequest) return;
       const rows = result.items.filter(validItem);
       if (result.incomplete) {
-        const links = new Set(rows.map(r=>r.link));
-        rows.push(...local.filter(r=>!links.has(r.link)));
+          const links = new Set(rows.map(r => r.identity || r.link));
+          rows.push(...local.filter(r => !links.has(r.identity || r.link)));
       }
       showRows(rows, result.from + " ~ " + result.to + " · 중복 제외 " + rows.length + "건" +
         (result.incomplete ? " (일부 자료 미확인)" : ""));
@@ -630,6 +685,16 @@
     const keys = weekOf(key);
     drawWeek(keys);
     const {issue, weekly: week, incomplete} = await readWeek(key, daily);
+    let rows = issue?.items || [];
+    if (rows.some(it => !it.priority) && window.SecNewsSearch?.issueRows) {
+      try {
+        const historic = await Promise.race([
+          window.SecNewsSearch.issueRows(key),
+          new Promise(resolve => setTimeout(() => resolve([]), 3500))
+        ]);
+        rows = rows.map(it => historic.find(old => old.link === it.link && old.title === it.title) || it);
+      } catch { /* 분류 자료를 읽지 못해도 기존 일반호는 표시한다. */ }
+    }
     if (id !== loadID) return; // 응답을 기다리는 동안 발행일이 바뀐 경우
     setStatus(issue);
     if (incomplete.length) {
@@ -638,13 +703,17 @@
       retry.onclick = () => load(key);
       $("notice").append(" ", retry);
     }
-    articles = issue?.items || [];
+    articles = rows.filter(it => it.state !== "repeat");
+    repeated = [...(issue?.repeated || []), ...rows.filter(it => it.state === "repeat")];
+    $("grades").hidden = articles.some(it => !it.priority);
+    if ($("grades").hidden) warning("일부 긴급도 자료를 읽지 못해 분류 필터를 숨겼습니다.");
     weekly = week;
     searchScope = md(keys[0]) + " – " + md(key) + " 발행분" + (incomplete.length ? " (일부 누락)" : "");
     $("search-open").disabled = !weekly.length && !window.SecNewsSearch;
     $("share").hidden = !issue;
     active = "all";
     limit = pageSize;
+    resetSources();
     chooseStories();
     renderFeed();
     renderAdvisories();

@@ -39,7 +39,6 @@ class SourceTests(unittest.TestCase):
         config = {
             "site": {"lookback_hours": 30, "max_items_per_category": limit},
             "categories": categories or [{"id": "all", "name": "전체", "feeds": [FEED]}],
-            "highlight_keywords": ["긴급"],
         }
         output = io.StringIO()
         with redirect_stdout(output), patch.object(collect.ssl, "create_default_context"), \
@@ -56,7 +55,7 @@ class SourceTests(unittest.TestCase):
             {"id": "local", "name": "국내", "feeds": [dict(FEED, name="일반 자료")]},
         ]
         raw = rss(item("공지", summary="정책 private-marker"),
-                  item("변경", "2026-12-30T02:00:00+09:00", "긴급 CVE-2026-12345"),
+                  item("취약점 긴급 패치", "2026-12-30T02:00:00+09:00", "CVE-2026-12345"),
                   item("일반"), item("이전", "2026-12-30T01:59:59+09:00"))
         data = self.run_collect([Response(raw)], categories, limit=1)
         self.assertEqual(data["sources"], [{
@@ -67,7 +66,8 @@ class SourceTests(unittest.TestCase):
         first, second = [c["items"][0] for c in data["categories"]]
         self.assertEqual(first["title"], "공지")
         self.assertEqual(second["source"], "일반 자료")
-        self.assertEqual(second["title"], "변경")
+        self.assertEqual(second["title"], "취약점 긴급 패치")
+        self.assertEqual(second["priority"], "urgent")
         self.assertEqual(second["published"], "2026-12-30T02:00:00+09:00")
         self.assertEqual(second["cves"], ["CVE-2026-12345"])
         self.assertTrue(second["highlight"])
