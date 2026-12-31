@@ -65,6 +65,14 @@
     .links {display:flex; gap:32px; flex-wrap:wrap}
     .links a {min-height:76px; font-size:16px; font-weight:620}
     .links a[aria-current=page] {color:var(--accent); font-weight:720; box-shadow:inset 0 -3px}
+    .review {font: ${FONT};background:var(--card);color:var(--ink2);border-top:1px solid var(--rule);
+      border-bottom:1px solid var(--rule);padding:10px 24px;word-break:keep-all;overflow-wrap:anywhere;text-align:left}
+    .review .in {gap:4px 16px;flex-wrap:wrap}
+    .review strong {color:var(--ink);font-weight:700}
+    .review a {margin-left:auto;color:var(--accent);font-weight:650}
+    .review a:hover {text-decoration:underline}
+    .review .caution {color:#9e3d0e;font-weight:700}
+    .review.dark .caution {color:#ffb690}
     .rss {gap:7px; margin-left:auto; font-weight:620; min-height:40px}
     .rss svg {color:var(--accent)}
     @media (max-width:799px) {
@@ -129,7 +137,42 @@
   body.insertBefore(host, body.firstChild);
 
   // 기존 고유주소에서도 동일한 사건의 정정과 철회를 표시한다.
+  var review;
+  function overdue(day) {
+    var korea = new Date(Date.now() + 9 * 3600000).toISOString().slice(0, 10);
+    return Date.parse(korea) - Date.parse(day) > 2 * 86400000;
+  }
+  if (rel === "reviews/" || rel === "reviews/index.html") {
+    var stamp = document.getElementById("as-of");
+    if (stamp && overdue(stamp.textContent)) {
+      stamp.parentNode.appendChild(make("p", "warn", "점검이 지연되고 있습니다. 최신 정보는 각 공식 링크에서 확인하세요."));
+    }
+    function reveal() {
+      if (!/^#r-[0-9a-f]{12}$/.test(location.hash)) return;
+      var details = document.querySelector(location.hash + " details");
+      if (details) details.open = true;
+    }
+    reveal();
+    window.addEventListener("hashchange", reveal);
+  }
   if (window.fetch && /^(kisa-cert|law)\/.+\.html$/.test(rel)) {
+    fetch(new URL("data/reviews.json", root).href, {cache:"no-cache"})
+      .then(function(r){ return r.ok ? r.json() : null; })
+      .then(function(data){
+        var info = data && data.version === 1 && data.reports && data.reports[rel];
+        if (!info || !/^r-[0-9a-f]{12}$/.test(info.id) || !/^\d{4}-\d\d-\d\d$/.test(data.date)) return;
+        review = make("aside", "review " + (isDark() ? "dark" : "light"));
+        review.setAttribute("aria-label", "발행 후 공식 자료 대조");
+        var line = make("div", "in");
+        line.append(make("strong", "", "자동 대조 · " + data.date), make("span", "", info.fact));
+        if (info.warning) line.appendChild(make("span", "caution", info.warning));
+        if (overdue(data.date)) line.appendChild(make("span", "caution", "점검 지연"));
+        var detail = make("a", "", "공식 근거 보기 →");
+        detail.href = new URL("reviews/#" + info.id, root).href;
+        line.appendChild(detail);
+        review.appendChild(line);
+        shadow.appendChild(review);
+      }).catch(function(){ /* 접속 실패 시 기존 글과 정정 안내를 유지한다. */ });
     fetch(new URL("data/desk.json", root).href, {cache:"no-cache"})
       .then(function(r){ return r.ok ? r.json() : null; })
       .then(function(data){
@@ -175,6 +218,7 @@
   function paint() {
     var tone = isDark() ? "dark" : "light";
     nav.className = "bar " + tone;
+    if (review) review.className = "review " + tone;
     dateBars.forEach(function (n) { n.className = "dn " + tone; });
   }
   function applyTheme() {

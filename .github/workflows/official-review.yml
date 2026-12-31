@@ -1,0 +1,116 @@
+name: 분석 자료 대조와 유사 사이트 점검
+
+on:
+  schedule:
+    - cron: "27 4 * * *"    # 매일 13:27 KST 공식 근거
+    - cron: "43 5 1 * *"    # 매월 1일 14:43 KST 메뉴와 독자 경험 비교
+  workflow_dispatch:
+    inputs:
+      scope:
+        description: "공식 자료 또는 유사 사이트"
+        type: choice
+        options: [official, peers]
+        default: official
+      preview:
+        description: "시험만 하고 커밋하지 않음"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: secnews-review
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    outputs:
+      public: ${{ steps.publish.outputs.public }}
+      proof: ${{ steps.publish.outputs.proof }}
+    env:
+      PEERS: ${{ github.event.schedule == '43 5 1 * *' || inputs.scope == 'peers' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 대조와 비교 기능 회귀 시험
+        run: |
+          python -B -m unittest discover -s scripts -p 'test_*review*.py'
+          node --check docs/assets/site-nav.js
+          node --check docs/assets/hub.js
+      - name: 공식 근거만 읽어 보충 자료 생성
+        if: env.PEERS != 'true'
+        run: |
+          python -B scripts/official_review.py --refresh --output "$RUNNER_TEMP/check.md"
+          python -B scripts/official_review.py --check
+          python -B scripts/operations.py --verify-restore
+      - name: 공개 메뉴와 최근 30일 일반호 비교
+        if: env.PEERS == 'true'
+        run: python -B scripts/peer_review.py --state content/peer-state.json --output "$RUNNER_TEMP/check.md"
+      - name: 바뀐 자료 및 재확인 대상
+        if: always()
+        run: |
+          if test -s "$RUNNER_TEMP/check.md"; then cat "$RUNNER_TEMP/check.md" >> "$GITHUB_STEP_SUMMARY"; fi
+      - name: 검증한 파일만 반영
+        id: publish
+        if: github.event_name == 'schedule' || !inputs.preview
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if [[ "$PEERS" == true ]]; then
+            git add -- content/peer-state.json
+          else
+            git add -- content/review-state.json docs/reviews/index.html docs/data/reviews.json
+          fi
+          git diff --exit-code
+          if ! git diff --cached --quiet; then
+            git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "review: 분석 근거 및 비교 기록 갱신"
+            # main이 앞서 있으면 이전 분석 기준으로 만든 결과를 덮어쓰지 않는다.
+            git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push -q origin HEAD:main
+          fi
+          if [[ "$PEERS" != true ]]; then
+            echo 'public=yes' >> "$GITHUB_OUTPUT"
+            echo "proof=$(sha256sum docs/data/reviews.json docs/reviews/index.html | sha256sum | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+          fi
+
+  verify:
+    needs: refresh
+    if: needs.refresh.outputs.public == 'yes'
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    permissions:
+      pages: write
+    steps:
+      - name: 실제 공개 파일 두 개 일치 확인 및 필요한 경우 기존 Pages 빌드 요청
+        env:
+          PROOF: ${{ needs.refresh.outputs.proof }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p docs/data docs/reviews
+          for attempt in {1..12}; do
+            base="https://danny-secnews.github.io"
+            if curl -fsS --max-time 7 "$base/data/reviews.json?verify=$GITHUB_RUN_ID-$attempt" -o docs/data/reviews.json &&
+               curl -fsS --max-time 7 "$base/reviews/?verify=$GITHUB_RUN_ID-$attempt" -o docs/reviews/index.html &&
+               [[ "$(sha256sum docs/data/reviews.json docs/reviews/index.html | sha256sum | cut -d' ' -f1)" == "$PROOF" ]]; then
+              echo "대조표와 글별 보충 정보가 공개본과 일치합니다." >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            if [[ $attempt == 4 ]]; then
+              gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent || echo "::warning::Pages 재빌드 요청을 확인하세요."
+            fi
+            sleep 12
+          done
+          echo "::error::공개본 대조 실패. 기존 Pages 배포와 main을 확인하세요."
+          exit 1

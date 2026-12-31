@@ -119,7 +119,7 @@ def layout(title: str, body: str, topic_id: str = "") -> str:
 <script>try{{document.documentElement.dataset.theme=localStorage.getItem("secnews:theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")}}catch{{}}</script>
 <script src="{project}assets/site-nav.js" data-site-nav defer></script>
 <script src="{project}assets/search-engine.js?v=1" defer></script>
-<script src="{project}assets/hub.js?v=1" defer></script>
+<script src="{project}assets/hub.js?v=2" defer></script>
 </head>
 <body><main class="container hub">
 <div class="breadcrumb"><a href="{project}">홈</a> <span>/</span> <a href="{project}topics/">주제별 보기</a></div>

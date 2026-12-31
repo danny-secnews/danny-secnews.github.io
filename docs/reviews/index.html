@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>분석 자료의 변경 사항 | SecNews</title>
+<meta name="description" content="분석 글별로 공식 보안공지, 실제 악용 취약점 등재 현황과 현행 조문을 대조한 결과입니다.">
+<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/reviews.css">
+<script src="../assets/site-nav.js" defer data-site-nav></script>
+</head>
+<body><div class="wrap">
+<header class="site">
+<p class="brand">공식 자료 자동 대조</p>
+<h1>분석 자료의 변경 사항</h1>
+<p class="meta">한국 시간 <time id="as-of">2027-01-01</time> 점검 · 분석 9건 · 추가 확인이 필요한 글 0건</p>
+<p class="guide">발행 당시 분석은 그대로 두고, 이후 확인한 공식 자료를 보여 드립니다. 글 제목을 누르면 원문으로 이동합니다.</p>
+<details class="guide"><summary>확인 범위와 읽는 법</summary>
+<p>보호나라와 개인정보위 게시물의 본문과 첨부파일 이름, 지정한 현행 조문, PostgreSQL 지원표를 비교합니다. 첨부파일 내용과 법적 판단은 별도 확인이 필요합니다. 법령 시행일은 해당 법령판 기준입니다.</p>
+<p>실제 악용 취약점 목록(KEV)은 분석 본문과 호별 원본에 명시된 고유 CVE 번호를 CISA 목록과 대조합니다. 과거 주간 신규 집계와 범위가 다릅니다. 목록에 없어도 안전하다는 뜻은 아닙니다.</p>
+<p>매일 한국 시간 13시 27분에 점검을 예약합니다. 출처에 접근할 수 없으면 마지막 성공 기록을 유지합니다. 변경 표시는 본문 정정이나 권고 철회를 뜻하지 않습니다.</p>
+</details>
+</header>
+<main><article id="r-5640322df1e5">
+<div class="meta">법령·제도 · 2026-12-30 발행 </div>
+<h2><a href="../law/2026-12-30-api-access-review.html">고객 정보 조회 API, 권한과 이상 징후를 점검하는 법</a></h2>
+<p>현행판 시행일 · 개인정보 보호법 2026-09-11 · 개인정보 보호법 시행령 2026-12-29</p>
+<details><summary>공식 근거 5건 보기</summary><ul><li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%B2%95/%EC%A0%9C29%EC%A1%B0">개인정보 보호법 제29조 ↗</a><p>법령 시행 2026-09-11 · 법률 제21445호</p></li>
+<li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%B2%95%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C30%EC%A1%B0">개인정보 보호법 시행령 제30조 ↗</a><p>법령 시행 2026-12-29 · 대통령령 제37018호</p></li>
+<li><a href="https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&amp;mCode=C020010000&amp;nttId=12759">개인정보위 보도자료 · 12759 ↗</a><p>게시 2026-12-24 · 첨부 파일명 2건</p></li>
+<li><a href="https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&amp;mCode=C020010000&amp;nttId=12241">개인정보위 보도자료 · 12241 ↗</a><p>게시 2026-07-08 · 첨부 파일명 2건</p></li>
+<li><a href="https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&amp;mCode=C020010000&amp;nttId=12749">개인정보위 보도자료 · 12749 ↗</a><p>게시 2026-12-22 · 첨부 파일명 2건</p></li></ul></details>
+</article>
+<article id="r-1ab180fc802d">
+<div class="meta">KISA 주간 · 2026-12-30 발행 </div>
+<h2><a href="../kisa-cert/kisa_weekly_2026-12-21_public.html">KISA 보호나라 보안공지 주간 리포트 (2026.12.21 ~ 12.27)</a></h2>
+<p>분석 대상 CVE 19개 중 KEV 등재 4개 · CVE-2026-149566 추가 등재 2026-12-30</p>
+<details><summary>공식 근거 7건 보기</summary><ul><li><a href="https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json">CISA 실제 악용 취약점 목록 ↗</a><p>분석 대상 CVE 19개 중 KEV 등재 4개</p><p class="warn">발행 당시 기록과 달라진 점 · CVE-2026-149566 추가 등재 2026-12-30</p><p>목록 기준 2026-12-31 · 본문 전체를 대조해 발행 당시의 주간 신규 집계와 다를 수 있습니다.</p><p>CVE 번호와 CISA 등재일</p><div class="matches"><span>CVE-2026-149566 <time>2026-12-30</time></span><span>CVE-2026-138442 <time>2026-12-22</time></span><span>CVE-2026-41225 <time>2026-12-16</time></span><span>CVE-2026-142119 <time>2026-12-15</time></span></div></li>
+<li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=73340">KISA 보안공지 · 73340 ↗</a><p>게시 2026-12-21 · 본문에 CVE-2026-41225 표기</p></li>
+<li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=73345">KISA 보안공지 · 73345 ↗</a><p>게시 2026-12-24</p></li>
+<li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=73344">KISA 보안공지 · 73344 ↗</a><p>게시 2026-12-24 · 본문에 CVE 번호 2개 표기</p></li>
+<li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=73339">KISA 보안공지 · 73339 ↗</a><p>게시 2026-12-21 · 본문에 CVE 번호 3개 표기</p></li>
+<li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=73342">KISA 보안공지 · 73342 ↗</a><p>게시 2026-12-22 · 본문에 CVE 번호 2개 표기</p></li>
+<li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=73343">KISA 보안공지 · 73343 ↗</a><p>게시 2026-12-22 · 본문에 CVE 번호 11개 표기</p></li></ul></details>
+</article>
+<article id="r-d06ae31c7c47">
+<div class="meta">KISA 주간 · 2026-10-05 발행 </div>
+<h2><a href="../kisa-cert/kisa_weekly_2026-09-28_public.html">KISA 보호나라 보안공지 주간 리포트 (2026.09.28 ~ 10.04)</a></h2>
+<p>분석 대상 CVE 26개 중 KEV 등재 11개</p>
+<details><summary>공식 근거 6건 보기</summary><ul><li><a href="https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json">CISA 실제 악용 취약점 목록 ↗</a><p>분석 대상 CVE 26개 중 KEV 등재 11개</p><p>목록 기준 2026-12-31 · 본문 전체를 대조해 발행 당시의 주간 신규 집계와 다를 수 있습니다.</p><p>CVE 번호와 CISA 등재일</p><div class="matches"><span>CVE-2026-88779 <time>2026-10-04</time></span><span>CVE-2026-102490 <time>2026-10-02</time></span><span>CVE-2026-102489 <time>2026-10-02</time></span><span>CVE-2026-104286 <time>2026-10-01</time></span><span>CVE-2026-76504 <time>2026-09-30</time></span><span>CVE-2026-86950 <time>2026-09-29</time></span><span>CVE-2026-88772 <time>2026-09-27</time></span><span>CVE-2026-88771 <time>2026-09-27</time></span><span>CVE-2026-71362 <time>2026-09-24</time></span><span>CVE-2026-94127 <time>2026-09-22</time></span><span>CVE-2026-93616 <time>2026-09-22</time></span></div></li>
+<li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=72201">KISA 보안공지 · 72201 ↗</a><p>게시 2026-09-29 · 본문에 CVE 번호 8개 표기</p></li>
+<li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=72206">KISA 보안공지 · 72206 ↗</a><p>게시 2026-10-01 · 본문에 CVE-2026-76504 표기</p></li>
+<li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=72204">KISA 보안공지 · 72204 ↗</a><p>게시 2026-09-30</p></li>
+<li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=72200">KISA 보안공지 · 72200 ↗</a><p>게시 2026-09-29 · 본문에 CVE-2026-71362 표기</p></li>
+<li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=72203">KISA 보안공지 · 72203 ↗</a><p>게시 2026-09-30 · 본문에 CVE 번호 10개 표기</p></li></ul></details>
+</article>
+<article id="r-c131ab07714a">
+<div class="meta">법령·제도 · 2026-10-01 발행 </div>
+<h2><a href="../law/incident-response-guide-2026-10-summary.html">정보통신분야 침해사고 대응 안내서(2026.10.) 요약 및 시사점</a></h2>
+<p>현행 법령 4종의 관련 조문 대조</p>
+<details><summary>공식 근거 6건 보기</summary><ul><li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%B2%95/%EC%A0%9C34%EC%A1%B0">개인정보 보호법 제34조·제28조의7 ↗</a><p>법령 시행 2026-09-11 · 법률 제21445호</p></li>
+<li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%B2%95%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C39%EC%A1%B0">개인정보 보호법 시행령 제39조·제39조의2·제39조의3·제40조 ↗</a><p>법령 시행 2026-12-29 · 대통령령 제37018호</p></li>
+<li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A0%95%EB%B3%B4%ED%86%B5%EC%8B%A0%EB%A7%9D%EC%9D%B4%EC%9A%A9%EC%B4%89%EC%A7%84%EB%B0%8F%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%A0%9C48%EC%A1%B0%EC%9D%983">정보통신망법 제48조의3·제48조의10 ↗</a><p>법령 시행 2026-10-02 · 법률 제21988호</p></li>
+<li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A0%95%EB%B3%B4%ED%86%B5%EC%8B%A0%EB%A7%9D%EC%9D%B4%EC%9A%A9%EC%B4%89%EC%A7%84%EB%B0%8F%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C58%EC%A1%B0%EC%9D%988">정보통신망법 시행령 제58조의8·제58조의9·제60조의16 ↗</a><p>법령 시행 2026-10-02 · 대통령령 제36728호</p></li>
+<li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000127&amp;menuNo=205021&amp;nttId=72205">KISA 보고서·가이드 · 72205 ↗</a><p>게시 2025-08-29 · 첨부 파일명 1건</p></li>
+<li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=72086">KISA 보안공지 · 72086 ↗</a><p>게시 2026-06-05</p></li></ul></details>
+</article>
+<article id="r-09668ba7e0ef">
+<div class="meta">법령·제도 · 2026-10-01 발행 </div>
+<h2><a href="../law/2026-10-01-network-act-amendment.html">정보통신망법·시행령 개정사항 리포트 (2026. 10. 1. 시행)</a></h2>
+<p>현행판 시행일 · 정보통신망법 2026-10-02 · 정보통신망법 시행령 2026-10-02</p>
+<details><summary>공식 근거 4건 보기</summary><ul><li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A0%95%EB%B3%B4%ED%86%B5%EC%8B%A0%EB%A7%9D%EC%9D%B4%EC%9A%A9%EC%B4%89%EC%A7%84%EB%B0%8F%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%A0%9C48%EC%A1%B0%EC%9D%983">정보통신망법 제48조의3·제48조의10 ↗</a><p>법령 시행 2026-10-02 · 법률 제21988호</p></li>
+<li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A0%95%EB%B3%B4%ED%86%B5%EC%8B%A0%EB%A7%9D%EC%9D%B4%EC%9A%A9%EC%B4%89%EC%A7%84%EB%B0%8F%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C58%EC%A1%B0%EC%9D%988">정보통신망법 시행령 제58조의8·제58조의9·제60조의16 ↗</a><p>법령 시행 2026-10-02 · 대통령령 제36728호</p></li>
+<li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A0%95%EB%B3%B4%ED%86%B5%EC%8B%A0%EB%A7%9D%EC%9D%B4%EC%9A%A9%EC%B4%89%EC%A7%84%EB%B0%8F%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%A0%9C45%EC%A1%B0%EC%9D%983">정보통신망법 제45조의3·제48조의8·제48조의9 ↗</a><p>법령 시행 2026-10-02 · 법률 제21988호</p></li>
+<li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A0%95%EB%B3%B4%ED%86%B5%EC%8B%A0%EB%A7%9D%EC%9D%B4%EC%9A%A9%EC%B4%89%EC%A7%84%EB%B0%8F%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C36%EC%A1%B0%EC%9D%987">정보통신망법 시행령 제36조의7·제60조의15 ↗</a><p>법령 시행 2026-10-02 · 대통령령 제36728호</p></li></ul></details>
+</article>
+<article id="r-f084706b5db6">
+<div class="meta">법령·제도 · 2026-10-01 발행 </div>
+<h2><a href="../law/2026-09-11-pipa-amendment.html">개인정보보호법·시행령 개정사항 리포트 (2026. 9. 11. 시행)</a></h2>
+<p>현행판 시행일 · 개인정보 보호법 2026-09-11 · 개인정보 보호법 시행령 2026-12-29</p>
+<details><summary>공식 근거 7건 보기</summary><ul><li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%B2%95/%EC%A0%9C34%EC%A1%B0">개인정보 보호법 제34조·제28조의7 ↗</a><p>법령 시행 2026-09-11 · 법률 제21445호</p></li>
+<li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%B2%95%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C39%EC%A1%B0">개인정보 보호법 시행령 제39조·제39조의2·제39조의3·제40조 ↗</a><p>법령 시행 2026-12-29 · 대통령령 제37018호</p></li>
+<li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%B2%95/%EC%A0%9C64%EC%A1%B0%EC%9D%982">개인정보 보호법 제64조의2·제75조 ↗</a><p>법령 시행 2026-09-11 · 법률 제21445호</p></li>
+<li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%B2%95/%EC%A0%9C30%EC%A1%B0%EC%9D%983">개인정보 보호법 제30조의3·제31조 ↗</a><p>법령 시행 2026-09-11 · 법률 제21445호</p></li>
+<li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%B2%95%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C32%EC%A1%B0">개인정보 보호법 시행령 제32조 ↗</a><p>법령 시행 2026-12-29 · 대통령령 제37018호</p></li>
+<li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%B2%95%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C34%EC%A1%B0%EC%9D%982">개인정보 보호법 시행령 제34조의2·제34조의5 ↗</a><p>법령 시행 2026-12-29 · 대통령령 제37018호</p></li>
+<li><a href="https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&amp;mCode=C020010000&amp;nttId=12459">개인정보위 보도자료 · 12459 ↗</a><p>게시 2026-09-10 · 첨부 파일명 2건</p></li></ul></details>
+</article>
+<article id="r-a811d1198b40">
+<div class="meta">KISA 주간 · 2026-09-28 발행 </div>
+<h2><a href="../kisa-cert/kisa_weekly_2026-09-21_public.html">KISA 보호나라 보안공지 주간 리포트 (2026.09.21 ~ 09.27)</a></h2>
+<p>분석 대상 CVE 22개 중 KEV 등재 20개</p>
+<details><summary>공식 근거 8건 보기</summary><ul><li><a href="https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json">CISA 실제 악용 취약점 목록 ↗</a><p>분석 대상 CVE 22개 중 KEV 등재 20개</p><p>목록 기준 2026-12-31 · 본문 전체를 대조해 발행 당시의 주간 신규 집계와 다를 수 있습니다.</p><p>CVE 번호와 CISA 등재일</p><div class="matches"><span>CVE-2026-88772 <time>2026-09-27</time></span><span>CVE-2026-88771 <time>2026-09-27</time></span><span>CVE-2026-87902 <time>2026-09-25</time></span><span>CVE-2026-67279 <time>2026-09-25</time></span><span>CVE-2026-65660 <time>2026-09-25</time></span><span>CVE-2026-71362 <time>2026-09-24</time></span><span>CVE-2026-5430 <time>2026-09-24</time></span><span>CVE-2026-94127 <time>2026-09-22</time></span><span>CVE-2026-93952 <time>2026-09-22</time></span><span>CVE-2026-93616 <time>2026-09-22</time></span><span>CVE-2026-85102 <time>2026-09-22</time></span><span>CVE-2026-7273 <time>2026-09-21</time></span><span>CVE-2026-53266 <time>2026-09-18</time></span><span>CVE-2025-39964 <time>2026-09-18</time></span><span>CVE-2025-39682 <time>2026-09-18</time></span><span>CVE-2026-86060 <time>2026-09-10</time></span><span>CVE-2026-67277 <time>2026-09-10</time></span><span>CVE-2026-75650 <time>2026-09-08</time></span><span>CVE-2026-16232 <time>2026-07-22</time></span><span>CVE-2026-60137 <time>2026-07-21</time></span></div></li>
+<li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=72196">KISA 보안공지 · 72196 ↗</a><p>게시 2026-09-22 · 본문에 CVE-2026-60137 표기</p></li>
+<li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=72197">KISA 보안공지 · 72197 ↗</a><p>게시 2026-09-23 · 본문에 CVE-2026-87902 표기</p></li>
+<li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=72201">KISA 보안공지 · 72201 ↗</a><p>게시 2026-09-29 · 본문에 CVE 번호 8개 표기</p></li>
+<li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=72198">KISA 보안공지 · 72198 ↗</a><p>게시 2026-09-23 · 본문에 CVE-2026-93616 표기</p></li>
+<li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=72192">KISA 보안공지 · 72192 ↗</a><p>게시 2026-09-18 · 본문에 CVE 번호 6개 표기</p></li>
+<li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=72200">KISA 보안공지 · 72200 ↗</a><p>게시 2026-09-29 · 본문에 CVE-2026-71362 표기</p></li>
+<li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=72195">KISA 보안공지 · 72195 ↗</a><p>게시 2026-09-21 · 본문에 CVE 번호 3개 표기</p></li></ul></details>
+</article>
+<article id="r-1119e5a2a2f3">
+<div class="meta">KISA 주간 · 2026-09-21 발행 </div>
+<h2><a href="../kisa-cert/kisa_weekly_2026-09-14_public.html">KISA 보호나라 보안공지 주간 리포트 (2026.09.14 ~ 09.20)</a></h2>
+<p>분석 대상 CVE 16개 중 KEV 등재 12개</p>
+<details><summary>공식 근거 9건 보기</summary><ul><li><a href="https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json">CISA 실제 악용 취약점 목록 ↗</a><p>분석 대상 CVE 16개 중 KEV 등재 12개</p><p>목록 기준 2026-12-31 · 본문 전체를 대조해 발행 당시의 주간 신규 집계와 다를 수 있습니다.</p><p>CVE 번호와 CISA 등재일</p><div class="matches"><span>CVE-2026-85102 <time>2026-09-22</time></span><span>CVE-2026-53266 <time>2026-09-18</time></span><span>CVE-2025-39964 <time>2026-09-18</time></span><span>CVE-2025-39682 <time>2026-09-18</time></span><span>CVE-2026-87886 <time>2026-09-16</time></span><span>CVE-2026-76460 <time>2026-09-16</time></span><span>CVE-2026-58704 <time>2026-09-16</time></span><span>CVE-2026-76461 <time>2026-09-14</time></span><span>CVE-2026-85706 <time>2026-09-11</time></span><span>CVE-2025-25249 <time>2026-09-09</time></span><span>CVE-2026-60004 <time>2026-08-25</time></span><span>CVE-2026-16232 <time>2026-07-22</time></span></div></li>
+<li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=72193">KISA 보안공지 · 72193 ↗</a><p>게시 2026-09-18 · 본문에 CVE 번호 2개 표기</p></li>
+<li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=72192">KISA 보안공지 · 72192 ↗</a><p>게시 2026-09-18 · 본문에 CVE 번호 6개 표기</p></li>
+<li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=72188">KISA 보안공지 · 72188 ↗</a><p>게시 2026-09-15 · 본문에 CVE-2026-60004 표기</p></li>
+<li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=72195">KISA 보안공지 · 72195 ↗</a><p>게시 2026-09-21 · 본문에 CVE 번호 3개 표기</p></li>
+<li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=72187">KISA 보안공지 · 72187 ↗</a><p>게시 2026-09-14 · 본문에 CVE-2025-25249 표기</p></li>
+<li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=72186">KISA 보안공지 · 72186 ↗</a><p>게시 2026-09-14 · 본문에 CVE-2026-85706 표기</p></li>
+<li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=72189">KISA 보안공지 · 72189 ↗</a><p>게시 2026-09-17</p></li>
+<li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=72191">KISA 보안공지 · 72191 ↗</a><p>게시 2026-09-17 · 첨부 파일명 1건</p></li></ul></details>
+</article>
+<article id="r-afc162238b5d">
+<div class="meta">KISA 주간 · 2026-09-14 발행 </div>
+<h2><a href="../kisa-cert/kisa_weekly_2026-09-07_public_final.html">KISA 보안공지 주간 리포트 (2026.09.07 ~ 09.13)</a></h2>
+<p>분석 대상 CVE 15개 중 KEV 등재 7개</p>
+<details><summary>공식 근거 10건 보기</summary><ul><li><a href="https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json">CISA 실제 악용 취약점 목록 ↗</a><p>분석 대상 CVE 15개 중 KEV 등재 7개</p><p>목록 기준 2026-12-31 · 본문 전체를 대조해 발행 당시의 주간 신규 집계와 다를 수 있습니다.</p><p>CVE 번호와 CISA 등재일</p><div class="matches"><span>CVE-2026-85706 <time>2026-09-11</time></span><span>CVE-2026-87491 <time>2026-09-09</time></span><span>CVE-2026-19490 <time>2026-09-09</time></span><span>CVE-2025-25249 <time>2026-09-09</time></span><span>CVE-2026-85880 <time>2026-09-08</time></span><span>CVE-2026-81963 <time>2026-09-08</time></span><span>CVE-2026-75650 <time>2026-09-08</time></span></div></li>
+<li><a href="https://www.postgresql.org/support/versioning/">PostgreSQL 지원 버전표 ↗</a><p>지원 중인 계열의 최신 버전 19.0, 18.7, 17.12, 16.16, 15.20 · 14 지원 종료 2026-11-12</p></li>
+<li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=72180">KISA 보안공지 · 72180 ↗</a><p>게시 2026-09-09 · 본문에 CVE 번호 996개 표기</p></li>
+<li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=73308">KISA 보안공지 · 73308 ↗</a><p>게시 2026-12-09 · 본문에 CVE 번호 1329개 표기</p></li>
+<li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=72181">KISA 보안공지 · 72181 ↗</a><p>게시 2026-09-09 · 본문에 CVE-2026-75650 표기</p></li>
+<li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=72184">KISA 보안공지 · 72184 ↗</a><p>게시 2026-09-10 · 본문에 CVE 번호 6개 표기</p></li>
+<li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=72310">KISA 보안공지 · 72310 ↗</a><p>게시 2026-11-17 · 본문에 CVE 번호 25개 표기</p></li>
+<li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=72185">KISA 보안공지 · 72185 ↗</a><p>게시 2026-09-10 · 본문에 CVE-2026-31554 표기</p></li>
+<li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=72187">KISA 보안공지 · 72187 ↗</a><p>게시 2026-09-14 · 본문에 CVE-2025-25249 표기</p></li>
+<li><a href="https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=205020&amp;nttId=72186">KISA 보안공지 · 72186 ↗</a><p>게시 2026-09-14 · 본문에 CVE-2026-85706 표기</p></li></ul></details>
+</article></main>
+<footer class="site"><a href="../kisa-cert/">KISA 주간</a> · <a href="../law/">법령·제도</a> · <a href="../">홈으로</a></footer>
+</div></body></html>

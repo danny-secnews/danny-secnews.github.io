@@ -252,6 +252,17 @@
     desk = await res.json();
     if (desk.version !== 1 || !Array.isArray(desk.actions) || !Array.isArray(desk.topics) || !Array.isArray(desk.events)) throw Error();
     sync();
+    // 변경된 공식 공지와 연결된 조치만 보류한다. 수집 오류만으로 정정·철회를 판정하지 않는다.
+    try {
+      const checks = await fetch(root+"data/reviews.json",{cache:"no-cache",signal:AbortSignal.timeout(4000)});
+      if (!checks.ok) throw Error();
+      const data = await checks.json();
+      if (data.version !== 1 || !data.reports) throw Error();
+      desk.actions = desk.actions.filter(a=>{
+        const status = data.reports[a.report];
+        return !status || (!status.lawChanged && !status.hold.some(url=>identity(url)===identity(a.source)));
+      });
+    } catch { /* 대조표를 읽지 못해도 기존 편집 검증과 만료일을 적용한다. */ }
     paintActions();
     if ($("topic-news")) showNews($("topic-news"),desk.topics.filter(t=>t.id===topicId),[],365);
     window.addEventListener("secnews:date",paintActions);

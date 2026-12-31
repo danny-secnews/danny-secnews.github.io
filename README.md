@@ -61,6 +61,9 @@ GitHub Actions에서 Python 표준 라이브러리로 생성하고 GitHub Pages�
 
 ### 검색·주제·편집 운영
 
+- [분석 자료의 변경 사항](https://danny-secnews.github.io/reviews/)은 매일 13시 27분(한국 시간)에 공식 근거 대조를 예약합니다. 기존 글 상단의 보충 정보와 근거 목록을 한 번에 갱신합니다. [자동 갱신과 변경 검토](tools/official-review.md)에 대상 추가, 오류 복구 및 확인 방법을 정리했습니다.
+- 매월 1일 14시 43분에는 [유사 사이트 7곳 비교와 개선 계획](tools/peer-review.md)의 메뉴 변화와 SecNews 최근 30일 지표를 [Actions 요약](https://github.com/danny-secnews/danny-secnews.github.io/actions/workflows/official-review.yml)에 기록합니다. 비교 결과가 편집 권고로 자동 반영되지 않습니다.
+
 - [편집 지침](tools/desk-guide.md)에 따라 검토한 근거와 정정·철회를 관리합니다. 기존 글의 주소와 전체 RSS는 유지합니다.
 - [편집과 복원](tools/operations-guide.md)에 4주 편집 주기, 비공개 평가, 복원 훈련 절차가 있습니다. 한국 시간 목요일 10시 17분 예약 점검과 수동 실행에서 일정과 후보 수를 Actions 요약에 표시합니다. 편집 초안은 공개하지 않습니다.
 - 새 일반호는 발행 과정에서 검색과 주제별 피드도 갱신합니다. 이 부가 작업이 실패하면 기존 색인과 피드를 보존하고 일반호를 먼저 발행합니다. 오류를 고친 뒤 `portal-manifest`를 수동 실행해 동기화합니다.

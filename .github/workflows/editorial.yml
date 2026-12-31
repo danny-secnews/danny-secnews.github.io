@@ -41,6 +41,15 @@ jobs:
           python scripts/desk.py
           python scripts/search_index.py
           python scripts/hub.py
+      - name: 자동 보충 자료를 바꾼 PR이면 원본 기록과 대조
+        if: github.event_name == 'pull_request'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          if ! git diff --quiet "$BASE...$HEAD" -- content/review-state.json docs/data/reviews.json docs/reviews/index.html scripts/review_page.py; then
+            python scripts/official_review.py --check
+          fi
       - name: 목록·조치·검색·구독 및 내부 링크 확인
         run: |
           python tools/build_manifest.py --no-nav --check

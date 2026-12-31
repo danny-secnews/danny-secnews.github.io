@@ -1,0 +1,69 @@
+{
+ "date": "2027-01-01",
+ "reports": {
+  "kisa-cert/kisa_weekly_2026-09-07_public_final.html": {
+   "fact": "분석 대상 CVE 15개 중 KEV 등재 7개",
+   "hold": [],
+   "id": "r-afc162238b5d",
+   "lawChanged": false,
+   "warning": ""
+  },
+  "kisa-cert/kisa_weekly_2026-09-14_public.html": {
+   "fact": "분석 대상 CVE 16개 중 KEV 등재 12개",
+   "hold": [],
+   "id": "r-1119e5a2a2f3",
+   "lawChanged": false,
+   "warning": ""
+  },
+  "kisa-cert/kisa_weekly_2026-09-21_public.html": {
+   "fact": "분석 대상 CVE 22개 중 KEV 등재 20개",
+   "hold": [],
+   "id": "r-a811d1198b40",
+   "lawChanged": false,
+   "warning": ""
+  },
+  "kisa-cert/kisa_weekly_2026-09-28_public.html": {
+   "fact": "분석 대상 CVE 26개 중 KEV 등재 11개",
+   "hold": [],
+   "id": "r-d06ae31c7c47",
+   "lawChanged": false,
+   "warning": ""
+  },
+  "kisa-cert/kisa_weekly_2026-12-21_public.html": {
+   "fact": "분석 대상 CVE 19개 중 KEV 등재 4개 · CVE-2026-149566 추가 등재 2026-12-30",
+   "hold": [],
+   "id": "r-1ab180fc802d",
+   "lawChanged": false,
+   "warning": ""
+  },
+  "law/2026-09-11-pipa-amendment.html": {
+   "fact": "현행판 시행일 · 개인정보 보호법 2026-09-11 · 개인정보 보호법 시행령 2026-12-29",
+   "hold": [],
+   "id": "r-f084706b5db6",
+   "lawChanged": false,
+   "warning": ""
+  },
+  "law/2026-10-01-network-act-amendment.html": {
+   "fact": "현행판 시행일 · 정보통신망법 2026-10-02 · 정보통신망법 시행령 2026-10-02",
+   "hold": [],
+   "id": "r-09668ba7e0ef",
+   "lawChanged": false,
+   "warning": ""
+  },
+  "law/2026-12-30-api-access-review.html": {
+   "fact": "현행판 시행일 · 개인정보 보호법 2026-09-11 · 개인정보 보호법 시행령 2026-12-29",
+   "hold": [],
+   "id": "r-5640322df1e5",
+   "lawChanged": false,
+   "warning": ""
+  },
+  "law/incident-response-guide-2026-10-summary.html": {
+   "fact": "현행 법령 4종의 관련 조문 대조",
+   "hold": [],
+   "id": "r-c131ab07714a",
+   "lawChanged": false,
+   "warning": ""
+  }
+ },
+ "version": 1
+}

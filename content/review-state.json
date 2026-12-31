@@ -1,0 +1,339 @@
+{
+ "catalog": {
+  "count": 1883,
+  "release": "2026-12-31"
+ },
+ "date": "2027-01-01",
+ "sources": {
+  "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12241": {
+   "checked": "2027-01-01",
+   "digest": "198469cafc7792d21fd467e9f977530447f25337176d4571f8f7ac5753572d8f",
+   "summary": "게시 2026-07-08 · 첨부 파일명 2건"
+  },
+  "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12459": {
+   "checked": "2027-01-01",
+   "digest": "afb32d399c45349c257b833645e1b306a627dd0cdcaaf463266b9a5da0e57ae4",
+   "summary": "게시 2026-09-10 · 첨부 파일명 2건"
+  },
+  "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12749": {
+   "checked": "2027-01-01",
+   "digest": "1cfb8345b92860cdaf817693c70714a492ad24e022bc1d282c28da92df32a3ca",
+   "summary": "게시 2026-12-22 · 첨부 파일명 2건"
+  },
+  "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12759": {
+   "checked": "2027-01-01",
+   "digest": "47980151d315af7d2f396ca538e9ab232a4c6c5b39faf78f79d7c3dfafd4085a",
+   "summary": "게시 2026-12-24 · 첨부 파일명 2건"
+  },
+  "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json#kisa-cert/kisa_weekly_2026-09-07_public_final.html": {
+   "checked": "2027-01-01",
+   "digest": "2efe8ca17245a06e4c2904a613e08b27903e2270eaf69099608a0c55d5f31b40",
+   "listed": {
+    "CVE-2025-25249": "2026-09-09",
+    "CVE-2026-19490": "2026-09-09",
+    "CVE-2026-75650": "2026-09-08",
+    "CVE-2026-81963": "2026-09-08",
+    "CVE-2026-85706": "2026-09-11",
+    "CVE-2026-85880": "2026-09-08",
+    "CVE-2026-87491": "2026-09-09"
+   },
+   "summary": "분석 대상 CVE 15개 중 KEV 등재 7개",
+   "total": 15
+  },
+  "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json#kisa-cert/kisa_weekly_2026-09-14_public.html": {
+   "checked": "2027-01-01",
+   "digest": "807727e6eb13b08c3da7c92006c398ed187cc72fd1b0aa9bb45e980905c31702",
+   "listed": {
+    "CVE-2025-25249": "2026-09-09",
+    "CVE-2025-39682": "2026-09-18",
+    "CVE-2025-39964": "2026-09-18",
+    "CVE-2026-16232": "2026-07-22",
+    "CVE-2026-53266": "2026-09-18",
+    "CVE-2026-58704": "2026-09-16",
+    "CVE-2026-60004": "2026-08-25",
+    "CVE-2026-76460": "2026-09-16",
+    "CVE-2026-76461": "2026-09-14",
+    "CVE-2026-85102": "2026-09-22",
+    "CVE-2026-85706": "2026-09-11",
+    "CVE-2026-87886": "2026-09-16"
+   },
+   "summary": "분석 대상 CVE 16개 중 KEV 등재 12개",
+   "total": 16
+  },
+  "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json#kisa-cert/kisa_weekly_2026-09-21_public.html": {
+   "checked": "2027-01-01",
+   "digest": "d2cfbb2e27f20e83b2afb2a111b1f5927fdb1abf8f43719c0c1eeb1373bfb0f7",
+   "listed": {
+    "CVE-2025-39682": "2026-09-18",
+    "CVE-2025-39964": "2026-09-18",
+    "CVE-2026-16232": "2026-07-22",
+    "CVE-2026-53266": "2026-09-18",
+    "CVE-2026-5430": "2026-09-24",
+    "CVE-2026-60137": "2026-07-21",
+    "CVE-2026-65660": "2026-09-25",
+    "CVE-2026-67277": "2026-09-10",
+    "CVE-2026-67279": "2026-09-25",
+    "CVE-2026-71362": "2026-09-24",
+    "CVE-2026-7273": "2026-09-21",
+    "CVE-2026-75650": "2026-09-08",
+    "CVE-2026-85102": "2026-09-22",
+    "CVE-2026-86060": "2026-09-10",
+    "CVE-2026-87902": "2026-09-25",
+    "CVE-2026-88771": "2026-09-27",
+    "CVE-2026-88772": "2026-09-27",
+    "CVE-2026-93616": "2026-09-22",
+    "CVE-2026-93952": "2026-09-22",
+    "CVE-2026-94127": "2026-09-22"
+   },
+   "summary": "분석 대상 CVE 22개 중 KEV 등재 20개",
+   "total": 22
+  },
+  "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json#kisa-cert/kisa_weekly_2026-09-28_public.html": {
+   "checked": "2027-01-01",
+   "digest": "5b47729c4122532bc01fee268244de82ea2617861f4fe976ce7519cefc61f3ab",
+   "listed": {
+    "CVE-2026-102489": "2026-10-02",
+    "CVE-2026-102490": "2026-10-02",
+    "CVE-2026-104286": "2026-10-01",
+    "CVE-2026-71362": "2026-09-24",
+    "CVE-2026-76504": "2026-09-30",
+    "CVE-2026-86950": "2026-09-29",
+    "CVE-2026-88771": "2026-09-27",
+    "CVE-2026-88772": "2026-09-27",
+    "CVE-2026-88779": "2026-10-04",
+    "CVE-2026-93616": "2026-09-22",
+    "CVE-2026-94127": "2026-09-22"
+   },
+   "summary": "분석 대상 CVE 26개 중 KEV 등재 11개",
+   "total": 26
+  },
+  "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json#kisa-cert/kisa_weekly_2026-12-21_public.html": {
+   "checked": "2027-01-01",
+   "digest": "00c5976080ace7c14e425d5de647ea23ea9fcdd0b3f8295428126899f2c2563a",
+   "listed": {
+    "CVE-2026-138442": "2026-12-22",
+    "CVE-2026-142119": "2026-12-15",
+    "CVE-2026-149566": "2026-12-30",
+    "CVE-2026-41225": "2026-12-16"
+   },
+   "summary": "분석 대상 CVE 19개 중 KEV 등재 4개",
+   "total": 19
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000127&menuNo=205021&nttId=72205": {
+   "checked": "2027-01-01",
+   "digest": "ae52ed7e80a5e4b49aff4f8d8a83aa6832dbfb16055f7bf0cfb0829a522801d4",
+   "summary": "게시 2025-08-29 · 첨부 파일명 1건"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72086": {
+   "checked": "2027-01-01",
+   "digest": "2390f1a98a1b7cec07e9ddb39f3c4d0ace5794aaa5c74afb8ad24bffd9561889",
+   "summary": "게시 2026-06-05"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72180": {
+   "checked": "2027-01-01",
+   "digest": "37a3fec6a1d2442bbb7ba77c6ee20eaa6ee307fad309f796282852c2ef81f64b",
+   "summary": "게시 2026-09-09 · 본문에 CVE 번호 996개 표기"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72181": {
+   "checked": "2027-01-01",
+   "digest": "979ca5915568c8752fb5daa443808e0a3a6eef3d3f8a1d3db9899e3632beeece",
+   "summary": "게시 2026-09-09 · 본문에 CVE-2026-75650 표기"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72184": {
+   "checked": "2027-01-01",
+   "digest": "29759b1aa9ceb8fd12b4aecfd87d64ef91c89e3ecdb6184520fe313e94b0c839",
+   "summary": "게시 2026-09-10 · 본문에 CVE 번호 6개 표기"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72185": {
+   "checked": "2027-01-01",
+   "digest": "1946cab42916826d271cb73ed732fab806cd880c225332d8b5dec4dca865423e",
+   "summary": "게시 2026-09-10 · 본문에 CVE-2026-31554 표기"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72186": {
+   "checked": "2027-01-01",
+   "digest": "9fb731443c2c7f4ca9f8e04e34af75126f9a7837c45b55880932e5a0c29e3804",
+   "summary": "게시 2026-09-14 · 본문에 CVE-2026-85706 표기"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72187": {
+   "checked": "2027-01-01",
+   "digest": "7098e3853c4ab1042c704e2bca9a1bf1a60b36b0e75e0e76550ff570c88c1d19",
+   "summary": "게시 2026-09-14 · 본문에 CVE-2025-25249 표기"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72188": {
+   "checked": "2027-01-01",
+   "digest": "0d1f23e4a1302db2c1297c7cd190b93028fd04ef5ca3650bab6c8ff0e9db7177",
+   "summary": "게시 2026-09-15 · 본문에 CVE-2026-60004 표기"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72189": {
+   "checked": "2027-01-01",
+   "digest": "7ad17a5e29dce18ecb5888cd50f3be9e2669839e049bbd96d0179f93c8f7784d",
+   "summary": "게시 2026-09-17"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72191": {
+   "checked": "2027-01-01",
+   "digest": "a97d2c6c9dc8ff88297bd8648022530b39f1bdd018d9227450fc8f839f75fc21",
+   "summary": "게시 2026-09-17 · 첨부 파일명 1건"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72192": {
+   "checked": "2027-01-01",
+   "digest": "60ee8ca80988ea4b9641cdca673069ddf7e22da6d6f736f42a87e7ef443da111",
+   "summary": "게시 2026-09-18 · 본문에 CVE 번호 6개 표기"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72193": {
+   "checked": "2027-01-01",
+   "digest": "d2230bf707b0adba75bb0bd326ed5dff89d8e5479dbd83831400808f13082867",
+   "summary": "게시 2026-09-18 · 본문에 CVE 번호 2개 표기"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72195": {
+   "checked": "2027-01-01",
+   "digest": "371a0210da5319bdb8ccc217e36064f4469b60466f1082442af5e9fcdec5b57a",
+   "summary": "게시 2026-09-21 · 본문에 CVE 번호 3개 표기"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72196": {
+   "checked": "2027-01-01",
+   "digest": "40b56430b0107c9a2148ced701fbf42eec3209a6b5f0666037b8aa92e76c111d",
+   "summary": "게시 2026-09-22 · 본문에 CVE-2026-60137 표기"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72197": {
+   "checked": "2027-01-01",
+   "digest": "e4c74e7504475dd64d7db606d982ac6c66da2d92a698cb5e91a16cf2fe2be7f1",
+   "summary": "게시 2026-09-23 · 본문에 CVE-2026-87902 표기"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72198": {
+   "checked": "2027-01-01",
+   "digest": "d4c3bfc24ac4a23b12490157ee0662c453201382a6657572a0e244277f9f83ae",
+   "summary": "게시 2026-09-23 · 본문에 CVE-2026-93616 표기"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72200": {
+   "checked": "2027-01-01",
+   "digest": "c5549441c74c12f8d9495814a20e24dab9b52e9692ac501906360f3aaffbd49b",
+   "summary": "게시 2026-09-29 · 본문에 CVE-2026-71362 표기"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72201": {
+   "checked": "2027-01-01",
+   "digest": "50d52a1675d22eaef0973df5eae0d889fe60eec438c16de2f7f1a3f86080028e",
+   "summary": "게시 2026-09-29 · 본문에 CVE 번호 8개 표기"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72203": {
+   "checked": "2027-01-01",
+   "digest": "54b0256a56494f1408d9b7b4d4cf5ad9c0591073b9109057a9afd90426affb4b",
+   "summary": "게시 2026-09-30 · 본문에 CVE 번호 10개 표기"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72204": {
+   "checked": "2027-01-01",
+   "digest": "569937e7e0f3f987acb60dfe4b825d4e6e89e0c27a7ed421d1796c2b690f84f2",
+   "summary": "게시 2026-09-30"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72206": {
+   "checked": "2027-01-01",
+   "digest": "f24e566b403e8079573cd2f49a1bee1f739a1febcbada605b898aae179f5b4fb",
+   "summary": "게시 2026-10-01 · 본문에 CVE-2026-76504 표기"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=72310": {
+   "checked": "2027-01-01",
+   "digest": "bbebe256123219a00add1f5d1f4b9696dd71861607f4e3af65949bcb91f1fcbc",
+   "summary": "게시 2026-11-17 · 본문에 CVE 번호 25개 표기"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73308": {
+   "checked": "2027-01-01",
+   "digest": "e497477037e012395d3321885a90abd36b60717f42f90e8519f3946965a4803a",
+   "summary": "게시 2026-12-09 · 본문에 CVE 번호 1329개 표기"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73339": {
+   "checked": "2027-01-01",
+   "digest": "0748ea4112d6ee5d27059b58e39fd60c85d60ce6506b626f5a4370346dbeb795",
+   "summary": "게시 2026-12-21 · 본문에 CVE 번호 3개 표기"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73340": {
+   "checked": "2027-01-01",
+   "digest": "1c055b6d01947d5fff593340bd38932ebedb112567400b67040ee2e7042d92e3",
+   "summary": "게시 2026-12-21 · 본문에 CVE-2026-41225 표기"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73342": {
+   "checked": "2027-01-01",
+   "digest": "0c8b569c69d0b30042ceef582798c122a65b7411f34b442690f732e7475d84ad",
+   "summary": "게시 2026-12-22 · 본문에 CVE 번호 2개 표기"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73343": {
+   "checked": "2027-01-01",
+   "digest": "176b20aebd2e1aedf1deb0040ed3bf24989db1c5b30c8d199fe56a1d9bda0a2a",
+   "summary": "게시 2026-12-22 · 본문에 CVE 번호 11개 표기"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73344": {
+   "checked": "2027-01-01",
+   "digest": "cf8d6ab7e6f52e2e5aec01c1ce4a195e05aeb94be40a21632976b05a36474f16",
+   "summary": "게시 2026-12-24 · 본문에 CVE 번호 2개 표기"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&menuNo=205020&nttId=73345": {
+   "checked": "2027-01-01",
+   "digest": "9ca24cf652a8cf60f845efc5b6e59ab9f3512ef119dc239c097c2b430d0e7246",
+   "summary": "게시 2026-12-24"
+  },
+  "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%B2%95%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C30%EC%A1%B0": {
+   "checked": "2027-01-01",
+   "digest": "769d1f5bc0e8527feca86ddaa782a4a08eb8105ef80d928c448be48ccfb5ecb6",
+   "summary": "법령 시행 2026-12-29 · 대통령령 제37018호"
+  },
+  "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%B2%95%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C32%EC%A1%B0": {
+   "checked": "2027-01-01",
+   "digest": "a397dfdc5ccefe16119890245c323ace3ca98f8f69a6433096860c3ebd3d8cd4",
+   "summary": "법령 시행 2026-12-29 · 대통령령 제37018호"
+  },
+  "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%B2%95%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C34%EC%A1%B0%EC%9D%982": {
+   "checked": "2027-01-01",
+   "digest": "386d599ddd22f7f6d70e2b2904ac597eded173c2aadb50e7c7f33e2e7cdab58a",
+   "summary": "법령 시행 2026-12-29 · 대통령령 제37018호"
+  },
+  "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%B2%95%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C39%EC%A1%B0": {
+   "checked": "2027-01-01",
+   "digest": "221a227a205a9996f1a8c03d8b1c82cef3b85b15510f774aae2a07fb357038f9",
+   "summary": "법령 시행 2026-12-29 · 대통령령 제37018호"
+  },
+  "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%B2%95/%EC%A0%9C29%EC%A1%B0": {
+   "checked": "2027-01-01",
+   "digest": "ffaf7d7c8f0bf65859a382690aace6102c7eeea68e83c84c3ab7840505787fbf",
+   "summary": "법령 시행 2026-09-11 · 법률 제21445호"
+  },
+  "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%B2%95/%EC%A0%9C30%EC%A1%B0%EC%9D%983": {
+   "checked": "2027-01-01",
+   "digest": "6a2eac658a117a8e1563d06a0aa2953d4fb3a1560a08a8ae0267745c1e436514",
+   "summary": "법령 시행 2026-09-11 · 법률 제21445호"
+  },
+  "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%B2%95/%EC%A0%9C34%EC%A1%B0": {
+   "checked": "2027-01-01",
+   "digest": "c6dcf6d82c9e90c0458f101b870fab511a489eba960b407b93cc01db360bae95",
+   "summary": "법령 시행 2026-09-11 · 법률 제21445호"
+  },
+  "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%B2%95/%EC%A0%9C64%EC%A1%B0%EC%9D%982": {
+   "checked": "2027-01-01",
+   "digest": "fcc48538e991cd8c39a1ef79facde9b9fbace58c906d0df0e9ad45ee06364a1a",
+   "summary": "법령 시행 2026-09-11 · 법률 제21445호"
+  },
+  "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A0%95%EB%B3%B4%ED%86%B5%EC%8B%A0%EB%A7%9D%EC%9D%B4%EC%9A%A9%EC%B4%89%EC%A7%84%EB%B0%8F%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C36%EC%A1%B0%EC%9D%987": {
+   "checked": "2027-01-01",
+   "digest": "23b7c7177dac951c26828f569d3c752a87fbc12bd651b336a1ac54e5f385729c",
+   "summary": "법령 시행 2026-10-02 · 대통령령 제36728호"
+  },
+  "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A0%95%EB%B3%B4%ED%86%B5%EC%8B%A0%EB%A7%9D%EC%9D%B4%EC%9A%A9%EC%B4%89%EC%A7%84%EB%B0%8F%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C58%EC%A1%B0%EC%9D%988": {
+   "checked": "2027-01-01",
+   "digest": "d1b70038bffe915acf1d1adcef956b4717508714ef15bd2d9cad17fdb49534c2",
+   "summary": "법령 시행 2026-10-02 · 대통령령 제36728호"
+  },
+  "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A0%95%EB%B3%B4%ED%86%B5%EC%8B%A0%EB%A7%9D%EC%9D%B4%EC%9A%A9%EC%B4%89%EC%A7%84%EB%B0%8F%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%A0%9C45%EC%A1%B0%EC%9D%983": {
+   "checked": "2027-01-01",
+   "digest": "176b5ac39d0cc901ac1f7f03249f8a4be2fac03b3bb5ff5a3878a3e14c28d85b",
+   "summary": "법령 시행 2026-10-02 · 법률 제21988호"
+  },
+  "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A0%95%EB%B3%B4%ED%86%B5%EC%8B%A0%EB%A7%9D%EC%9D%B4%EC%9A%A9%EC%B4%89%EC%A7%84%EB%B0%8F%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%A0%9C48%EC%A1%B0%EC%9D%983": {
+   "checked": "2027-01-01",
+   "digest": "029c0292c38a60064a36c96eb2bf13a64d381d18a7d7e22649b996d8ed7d6ef4",
+   "summary": "법령 시행 2026-10-02 · 법률 제21988호"
+  },
+  "https://www.postgresql.org/support/versioning/": {
+   "checked": "2027-01-01",
+   "digest": "15a35d24f5f7e1854ad1d97a413abd030e3fb59640d9b3ed68cf698da008f539",
+   "summary": "지원 중인 계열의 최신 버전 19.0, 18.7, 17.12, 16.16, 15.20 · 14 지원 종료 2026-11-12"
+  }
+ },
+ "version": 1
+}
