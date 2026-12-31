@@ -12,7 +12,7 @@
     const [y, m, d] = key.split("-").map(Number);
     return y + "년 " + m + "월 " + d + "일 (" + weekday(key) + ")";
   };
-  let selected, latest, active = "all", limit = pageSize;
+  let selected, latest, lastReport, active = "all", limit = pageSize;
   let articles = [], weekly = [], stories = [], slide = 0;
   let mode, searchScope = "", loadID = 0;
 
@@ -181,6 +181,8 @@
     if (!notices.length) list.append(el("li", "선택한 발행일을 포함해 7일간 수집된 공지가 없습니다.", "empty"));
   }
   function renderReports(manifest) {
+    const today = dateKey(Date.now() + 9 * 3600000);
+    lastReport = manifest.find(it => ["kisa-cert", "law"].includes(it.cat) && validDate(it.date) && it.date <= today)?.date;
     for (const [cat, label] of [["kisa-cert", "KISA 주간 리포트"], ["law", "법령·제도 분석"]]) {
       const item = manifest.find(it => it.cat === cat);
       const block = el("div", null, "report");
@@ -192,9 +194,12 @@
       block.append(row);
       if (item && item.url.startsWith(cat + "/")) {
         row.append(time(item.date.replaceAll("-", "."), item.date));
-        const title = link(item.title, item.url);
-        title.className = "title";
-        block.append(title);
+        const batch = manifest.filter(it => it.cat === cat && it.date === item.date && it.url.startsWith(cat + "/"));
+        for (const report of batch.slice(0, 3)) {
+          const title = link(report.title, report.url);
+          title.className = "title";
+          block.append(title);
+        }
       }
       $("series").append(block);
     }
@@ -338,7 +343,8 @@
     if (!window.SecNewsSearch) return fallback();
     showRows(local.slice(0, 10), "발행 자료를 검색하고 있습니다.");
     try {
-      const result = await window.SecNewsSearch.search(query, {date:selected, days:searchDays, kind});
+      const asOf = selected === latest && lastReport > latest && kind !== "news" ? lastReport : selected;
+      const result = await window.SecNewsSearch.search(query, {date:asOf, days:searchDays, kind});
       if (request !== searchRequest) return;
       const rows = result.items.filter(validItem);
       if (result.incomplete) {

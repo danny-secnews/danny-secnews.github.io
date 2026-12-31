@@ -21,12 +21,21 @@ GROUPS = {
     "officer": (PIPA, ("30조의3", "31")),
     "qualification": (PIPA + DECREE, ("32",)),
     "assessment": (PIPA + DECREE, ("34조의2", "34조의5")),
+    "processor": (PIPA, ("26", "17", "21")),
+    "outsourcing": (PIPA + DECREE, ("28", "16")),
+    "transfer": (PIPA, ("28조의8", "28조의11")),
+    "overseas": (PIPA + DECREE, ("29조의7", "29조의10", "31")),
+    "decision": (PIPA, ("37조의2", "15", "38")),
+    "explanation": (PIPA + DECREE, ("44조의2", "44조의3", "44조의4")),
     "incident": (NETWORK, ("48조의3", "48조의10")),
     "reporting": (NETWORK + DECREE, ("58조의8", "58조의9", "60조의16")),
     "management": (NETWORK, ("45조의3", "48조의8", "48조의9")),
     "manual": (NETWORK + DECREE, ("36조의7", "60조의15")),
 }
 REPORTS = {
+    "law/2027-01-01-processor-contracts.html": ("processor", "outsourcing"),
+    "law/2027-01-01-overseas-cloud.html": ("transfer", "overseas"),
+    "law/2027-01-01-automated-decisions.html": ("decision", "explanation"),
     "law/2026-12-30-api-access-review.html": ("safety", "access"),
     "law/2026-09-11-pipa-amendment.html": (
         "notification", "privacy", "penalty", "officer", "qualification", "assessment"),

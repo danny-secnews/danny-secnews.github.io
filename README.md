@@ -62,6 +62,7 @@ GitHub Actions에서 Python 표준 라이브러리로 생성하고 GitHub Pages�
 ### 검색·주제·편집 운영
 
 - [분석 자료의 변경 사항](https://danny-secnews.github.io/reviews/)은 매일 13시 27분(한국 시간)에 공식 근거 대조를 예약합니다. 기존 글 상단의 보충 정보와 근거 목록을 한 번에 갱신합니다. [자동 갱신과 변경 검토](tools/official-review.md)에 대상 추가, 오류 복구 및 확인 방법을 정리했습니다.
+- 최신호 화면에서는 당일 뉴스보다 일찍 올라온 분석도 검색합니다. 이전 날짜로 이동하면 해당 날짜까지의 자료만 보여 줍니다. 각 분야에서 같은 날 발행한 새 분석은 홈에 최대 3건 표시합니다.
 - 매월 1일 14시 43분에는 [유사 사이트 7곳 비교와 개선 계획](tools/peer-review.md)의 메뉴 변화와 SecNews 최근 30일 지표를 [Actions 요약](https://github.com/danny-secnews/danny-secnews.github.io/actions/workflows/official-review.yml)에 기록합니다. 비교 결과가 편집 권고로 자동 반영되지 않습니다.
 
 - [편집 지침](tools/desk-guide.md)에 따라 검토한 근거와 정정·철회를 관리합니다. 기존 글의 주소와 전체 RSS는 유지합니다.

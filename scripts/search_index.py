@@ -4,7 +4,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
@@ -90,7 +90,14 @@ def build(docs: Path, base: str) -> dict[str, str]:
         raise ValueError("사이트 기준 주소를 확인하세요.")
     data = docs / "data"
     days = {row["date"] for row in read(data / "archive.json")}
+    manifest = read(data / "manifest.json")
     end = date.fromisoformat(max(days))
+    # 오늘의 일반호가 나오기 전에 공개한 분석도 최신 검색에 포함한다.
+    today = datetime.now(timezone(timedelta(hours=9))).date()
+    if manifest.get("latest"):
+        latest = date.fromisoformat(manifest["latest"])
+        if end < latest <= today:
+            end = latest
     start = end - timedelta(days=364)
     groups = {}
     for day in sorted(days):
@@ -100,7 +107,7 @@ def build(docs: Path, base: str) -> dict[str, str]:
         if issue["date"] != day:
             raise ValueError(f"일반호 발행일 불일치 {day}")
         groups.setdefault(day[:7], []).extend(news(issue))
-    for item in read(data / "manifest.json")["items"]:
+    for item in manifest["items"]:
         day = item["date"]
         if not start <= date.fromisoformat(day) <= end or item["cat"] not in SERIES:
             continue
