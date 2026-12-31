@@ -1,12 +1,12 @@
 {
  "version": 1,
- "updated_at": "2026-12-31T08:13:34.331450+09:00",
+ "updated_at": "2026-12-31T09:40:11.710045+09:00",
  "days": [
   {
    "first_confirmed_at": "2026-12-31T07:48:00.702235+09:00",
    "first_generated_at": "2026-12-31T07:47:12.480977+09:00",
    "latest_generated_at": "2026-12-31T08:12:20.207058+09:00",
-   "last_success_at": "2026-12-31T08:13:34.039697+09:00",
+   "last_success_at": "2026-12-31T09:40:11.139847+09:00",
    "first_trigger": "schedule",
    "total": 40,
    "on_time": true,
@@ -125,11 +125,11 @@
     }
    ],
    "date": "2026-12-31",
-   "last_trigger": "workflow_dispatch",
-   "last_action": "refresh",
-   "run_id": "52859717165",
+   "last_trigger": "schedule",
+   "last_action": "skip",
+   "run_id": "52872269116",
    "last_result": "confirmed",
-   "last_checked_at": "2026-12-31T08:13:34.331450+09:00",
+   "last_checked_at": "2026-12-31T09:40:11.710045+09:00",
    "runs": [
     {
      "id": "52855966514",
@@ -153,6 +153,16 @@
      "collected_at": "2026-12-31T08:12:20.207058+09:00",
      "errors": {},
      "confirmed_at": "2026-12-31T08:13:34.039697+09:00",
+     "generated_at": "2026-12-31T08:12:20.207058+09:00"
+    },
+    {
+     "id": "52872269116",
+     "attempt": "1",
+     "trigger": "schedule",
+     "action": "skip",
+     "started_at": "2026-12-31T09:40:09.999196+09:00",
+     "result": "confirmed",
+     "confirmed_at": "2026-12-31T09:40:11.139847+09:00",
      "generated_at": "2026-12-31T08:12:20.207058+09:00"
     }
    ]
