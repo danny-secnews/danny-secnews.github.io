@@ -5,10 +5,25 @@
  },
  "date": "2027-01-01",
  "sources": {
+  "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=10611": {
+   "checked": "2027-01-01",
+   "digest": "1ac233c81af705d64d29eea4026709dbff207e63136c7b914b99ed1f169510a6",
+   "summary": "게시 2024-09-26 · 첨부 파일명 2건"
+  },
+  "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12021": {
+   "checked": "2027-01-01",
+   "digest": "be317dcd0b92882513d02a602989eff9e05280ab18741879dba4cfc3040ef453",
+   "summary": "게시 2026-04-24 · 첨부 파일명 2건"
+  },
   "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12241": {
    "checked": "2027-01-01",
    "digest": "198469cafc7792d21fd467e9f977530447f25337176d4571f8f7ac5753572d8f",
    "summary": "게시 2026-07-08 · 첨부 파일명 2건"
+  },
+  "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12330": {
+   "checked": "2027-01-01",
+   "digest": "ee9c1a0daec1ec652be3ab7362629e91cbb1631dd1a1bc840100118775a1cc41",
+   "summary": "게시 2026-07-23 · 첨부 파일명 2건"
   },
   "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12459": {
    "checked": "2027-01-01",
@@ -24,6 +39,11 @@
    "checked": "2027-01-01",
    "digest": "47980151d315af7d2f396ca538e9ab232a4c6c5b39faf78f79d7c3dfafd4085a",
    "summary": "게시 2026-12-24 · 첨부 파일명 2건"
+  },
+  "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=9969": {
+   "checked": "2027-01-01",
+   "digest": "62d729a2415609e0619710f82e65f71c463d445f7baf479edff0b0c09aedafc2",
+   "summary": "게시 2024-03-06 · 첨부 파일명 2건"
   },
   "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json#kisa-cert/kisa_weekly_2026-09-07_public_final.html": {
    "checked": "2027-01-01",
@@ -269,6 +289,16 @@
    "digest": "9ca24cf652a8cf60f845efc5b6e59ab9f3512ef119dc239c097c2b430d0e7246",
    "summary": "게시 2026-12-24"
   },
+  "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%B2%95%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C28%EC%A1%B0": {
+   "checked": "2027-01-01",
+   "digest": "fc6dfe02c1aff57725dbb3a3fa881e7034fc3c8d91c955b698a27c9624c5f348",
+   "summary": "법령 시행 2026-12-29 · 대통령령 제37018호"
+  },
+  "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%B2%95%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C29%EC%A1%B0%EC%9D%987": {
+   "checked": "2027-01-01",
+   "digest": "22c9abec831fa204aee0888c4cb856e2d8c73fedf39b1a7eaf67119f09e2408d",
+   "summary": "법령 시행 2026-12-29 · 대통령령 제37018호"
+  },
   "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%B2%95%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C30%EC%A1%B0": {
    "checked": "2027-01-01",
    "digest": "769d1f5bc0e8527feca86ddaa782a4a08eb8105ef80d928c448be48ccfb5ecb6",
@@ -289,6 +319,21 @@
    "digest": "221a227a205a9996f1a8c03d8b1c82cef3b85b15510f774aae2a07fb357038f9",
    "summary": "법령 시행 2026-12-29 · 대통령령 제37018호"
   },
+  "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%B2%95%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C44%EC%A1%B0%EC%9D%982": {
+   "checked": "2027-01-01",
+   "digest": "0e93dfea907692c194f9ce05d8814248af1e9805465dee929e14a8b371eda5ca",
+   "summary": "법령 시행 2026-12-29 · 대통령령 제37018호"
+  },
+  "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%B2%95/%EC%A0%9C26%EC%A1%B0": {
+   "checked": "2027-01-01",
+   "digest": "03b569cde70a73d5658dc7d1559434c570946c26d388d1809e677a1890a9d69f",
+   "summary": "법령 시행 2026-09-11 · 법률 제21445호"
+  },
+  "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%B2%95/%EC%A0%9C28%EC%A1%B0%EC%9D%988": {
+   "checked": "2027-01-01",
+   "digest": "8835a2d52ca3bde51dc2a97b81f7ab67846ee81c6d05e9f922954146fbc517a9",
+   "summary": "법령 시행 2026-09-11 · 법률 제21445호"
+  },
   "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%B2%95/%EC%A0%9C29%EC%A1%B0": {
    "checked": "2027-01-01",
    "digest": "ffaf7d7c8f0bf65859a382690aace6102c7eeea68e83c84c3ab7840505787fbf",
@@ -302,6 +347,11 @@
   "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%B2%95/%EC%A0%9C34%EC%A1%B0": {
    "checked": "2027-01-01",
    "digest": "c6dcf6d82c9e90c0458f101b870fab511a489eba960b407b93cc01db360bae95",
+   "summary": "법령 시행 2026-09-11 · 법률 제21445호"
+  },
+  "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%B2%95/%EC%A0%9C37%EC%A1%B0%EC%9D%982": {
+   "checked": "2027-01-01",
+   "digest": "f64a0bf779503a6843c007cbcb303eaba6e723820c6a07393a63eec3d253e1d6",
    "summary": "법령 시행 2026-09-11 · 법률 제21445호"
   },
   "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EB%B2%95/%EC%A0%9C64%EC%A1%B0%EC%9D%982": {

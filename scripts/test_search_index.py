@@ -78,6 +78,18 @@ class SearchIndexTests(unittest.TestCase):
         self.assertEqual(self.records()["2027-01.json"], [])
         self.assertFalse(search_index.safe_url("https://name:secret@example.org/"))
 
+    def test_published_report_before_morning_issue(self):
+        self.days.clear()
+        self.issue("2026-12-31")
+        folder = self.docs / "law"
+        folder.mkdir()
+        (folder / "cloud.html").write_text("<p>국외이전</p>", encoding="utf-8")
+        self.write(self.data / "manifest.json", {"latest": "2027-01-01", "items": [
+            dict(cat="law", title="클라우드", url="law/cloud.html", date="2027-01-01")]})
+        records = self.records()
+        self.assertEqual(records["catalog.json"]["to"], "2027-01-01")
+        self.assertEqual(records["2027-01.json"][0]["title"], "클라우드")
+
     def test_inconsistent_issue_rejected(self):
         self.write(self.data / "2027-01-01.json", {"date": "2026-12-31"})
         with self.assertRaises(ValueError):

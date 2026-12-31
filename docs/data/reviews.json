@@ -57,6 +57,27 @@
    "lawChanged": false,
    "warning": ""
   },
+  "law/2027-01-01-automated-decisions.html": {
+   "fact": "현행판 시행일 · 개인정보 보호법 2026-09-11 · 개인정보 보호법 시행령 2026-12-29",
+   "hold": [],
+   "id": "r-8db049743d31",
+   "lawChanged": false,
+   "warning": ""
+  },
+  "law/2027-01-01-overseas-cloud.html": {
+   "fact": "현행판 시행일 · 개인정보 보호법 2026-09-11 · 개인정보 보호법 시행령 2026-12-29",
+   "hold": [],
+   "id": "r-d4fee939053d",
+   "lawChanged": false,
+   "warning": ""
+  },
+  "law/2027-01-01-processor-contracts.html": {
+   "fact": "현행판 시행일 · 개인정보 보호법 2026-09-11 · 개인정보 보호법 시행령 2026-12-29",
+   "hold": [],
+   "id": "r-7b5a2d57ad1d",
+   "lawChanged": false,
+   "warning": ""
+  },
   "law/incident-response-guide-2026-10-summary.html": {
    "fact": "현행 법령 4종의 관련 조문 대조",
    "hold": [],

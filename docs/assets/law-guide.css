@@ -1,0 +1,77 @@
+.wrap { max-width: 942px; }
+.byline, .label { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; }
+.byline { margin-bottom: 13px; font-size: 14px; color: var(--muted); }
+.byline a { font-weight: 680; text-decoration: none; }
+.byline a:hover { text-decoration: underline; }
+h1, h2 { text-wrap: balance; }
+header.site { padding-bottom: 20px; }
+.lead { margin-top: 14px; font-size: 18px; line-height: 1.7; }
+.sheet { padding: 28px 32px; margin-bottom: 20px; background: var(--card);
+         border: 1px solid var(--line); border-radius: 16px; }
+.label { color: var(--accent); font-weight: 680; font-size: 14px; margin-bottom: 7px; }
+h2 { font-size: 23px; }
+h3 { font-size: 18px; line-height: 1.45; margin: 22px 0 7px; }
+section p { margin-top: 10px; }
+.figures { display: grid; grid-template-columns: repeat(3, 1fr); align-items: start;
+           padding: 18px 0; margin: 20px 0; border-block: 1px solid var(--line); }
+.figures div { padding-inline: 20px; }
+.figures div:first-child { padding-left: 0; }
+.figures div + div { border-left: 1px solid var(--line); }
+dt { color: var(--muted); font-size: 14px; font-weight: 550; }
+dd { margin: 4px 0 0; font-weight: 760; letter-spacing: -.035em; font-size: clamp(20px, 3vw, 25px); }
+.source { font-size: 14px; font-weight: 550; }
+.distinction { color: var(--muted); font-size: 15px; margin-top: 7px; }
+table { width: 100%; border-collapse: collapse; margin: 20px 0 0; font-size: 15px; }
+th, td { padding: 13px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+thead th { background: var(--soft); font-weight: 680; }
+thead th:first-child { width: 21%; }
+thead th:nth-child(2) { width: 38%; }
+tbody th { font-weight: 660; }
+tbody th span { display: block; margin-top: 3px; font-size: 14px; color: var(--muted); font-weight: 500; }
+.mobile-label { display: none; }
+.example { margin: 22px 0 0; padding: 16px 20px; background: var(--soft); border-radius: 10px; }
+.example h3 { margin-top: 0; }
+.example p { font-size: 15px; margin-top: 6px; }
+footer.site { display: flex; flex-wrap: wrap; gap: 10px 20px; justify-content: space-between; margin-top: 26px; }
+@media screen and (max-width: 700px) {
+  .sheet { padding: 20px 17px; }
+  h2 { font-size: 20px; }
+  .lead { font-size: 16px; }
+  .figures { display: block; padding: 11px 0; margin-block: 14px; }
+  .figures div { padding: 5px 0; display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+  .figures div + div { border-left: 0; }
+  dd { margin: 0; font-size: 18px; }
+  table, tbody, tr, tbody th, td { display: block; }
+  thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  table { margin-top: 12px; }
+  tbody tr { border-top: 1px solid var(--line); padding: 15px 0; }
+  tbody th, td { padding: 0; border: 0; }
+  tbody th { font-size: 17px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 9px; }
+  td { margin-top: 8px; }
+  .mobile-label { display: block; font-size: 13px; color: var(--accent); font-weight: 680; }
+  .example { margin-top: 0; padding: 15px; }
+}
+.related { display: flex; align-items: baseline; gap: 7px 22px; flex-wrap: wrap; padding: 12px 0; }
+.related a { font-size: 15px; font-weight: 620; padding-block: 5px; }
+@media print {
+  .related { display: none; }
+  @page { size: A4; margin: 15mm; }
+  .wrap { padding: 0; max-width: none; }
+  body, .lead, .example p, .distinction { font-size: 10.5pt; }
+  header.site { padding: 0 0 6mm; }
+  h1 { font-size: 20pt; }
+  h2 { font-size: 15pt; }
+  h3 { font-size: 12pt; }
+  .sheet { padding: 0; margin: 0; border: 0; }
+  #review { break-before: page; }
+  .figures div { padding-inline: 12px; }
+  dd { font-size: 15pt; }
+  table { font-size: 10pt; }
+  th, td { padding: 9px; }
+  tr, .example, .figures { break-inside: avoid; }
+  .example { border: 1px solid var(--line); }
+  .source { font-size: 10pt; }
+  .source a::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  .byline a, footer a { display: none; }
+  footer.site { font-size: 9pt; }
+}

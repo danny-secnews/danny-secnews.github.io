@@ -201,6 +201,21 @@
   ],
   "audits": [
     {
+      "report": "law/2027-01-01-processor-contracts.html",
+      "missing": [],
+      "note": "2027-01-01 · 위탁과 제3자 제공의 구분, 계약·공개·재위탁 동의와 종료 시 처리 근거를 확인했습니다. 증빙 예시는 편집 제안입니다."
+    },
+    {
+      "report": "law/2027-01-01-overseas-cloud.html",
+      "missing": [],
+      "note": "2027-01-01 · 국외 조회와 처리위탁·보관, 재이전 판단과 보호조치에 필요한 근거를 확인했습니다. 실제 데이터 흐름은 개별 확인해야 합니다."
+    },
+    {
+      "report": "law/2027-01-01-automated-decisions.html",
+      "missing": [],
+      "note": "2027-01-01 · 자동화된 결정에 대한 거부·설명·검토 요구와 공개 사항을 확인했습니다. 채용 과정의 실제 인적 개입 여부는 별도 판단이 필요합니다."
+    },
+    {
       "report": "kisa-cert/kisa_weekly_2026-12-21_public.html",
       "missing": [],
       "note": "F5 BIG-IP와 ServiceNow에 한해 KISA 원문과 주간 분석을 대조했습니다. 다른 제품은 별도 검토가 필요합니다."
