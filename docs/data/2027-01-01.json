@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:41:03.010213+09:00",
+  "generated_at": "2027-01-01T08:12:16.923970+09:00",
   "date": "2027-01-01",
   "categories": [
     {
@@ -274,6 +274,19 @@
           "highlight": true
         },
         {
+          "title": "2026년 세밑 프랑스 부동산 전산망 해킹… 해커 \"8100만 건 탈취\" 주장",
+          "link": "https://www.securityfact.co.kr/news/view.php?no=8281",
+          "source": "시큐리티팩트",
+          "published": "2026-12-31T20:40:28+09:00",
+          "cves": [],
+          "priority": "important",
+          "reason": "침해사고·위협 관련 보도",
+          "publisher": "시큐리티팩트",
+          "official": false,
+          "state": "new",
+          "highlight": true
+        },
+        {
           "title": "[단독] 현대차·기아 협력사, 다크웹에 등장…해커 “5.3TB 데이터 탈취” 주장",
           "link": "https://www.dailysecu.com/news/articleView.html?idxno=210638",
           "source": "데일리시큐",
@@ -326,6 +339,19 @@
           "highlight": true
         },
         {
+          "title": "국정원 “北, 올해 가상자산 9조3000억원 탈취”…내년에도 해킹 지속 전망",
+          "link": "https://www.securityfact.co.kr/news/view.php?no=8276",
+          "source": "시큐리티팩트",
+          "published": "2026-12-31T11:57:05+09:00",
+          "cves": [],
+          "priority": "important",
+          "reason": "침해사고·위협 관련 보도",
+          "publisher": "시큐리티팩트",
+          "official": false,
+          "state": "new",
+          "highlight": true
+        },
+        {
           "title": "아이폰 정보탈취 악성코드 ‘P7’, 나이키·페이스북 로고에 공격 서버 주소 숨겨",
           "link": "https://www.dailysecu.com/news/articleView.html?idxno=210631",
           "source": "데일리시큐",
@@ -352,19 +378,6 @@
           "highlight": true
         },
         {
-          "title": "농축수산물 거래 플랫폼 ‘비굿’ 해킹…거래처 계좌번호·계약정보·통장 사본 유출",
-          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210625",
-          "source": "데일리시큐",
-          "published": "2026-12-31T08:44:55+09:00",
-          "cves": [],
-          "priority": "important",
-          "reason": "침해사고·위협 관련 보도",
-          "publisher": "데일리시큐",
-          "official": false,
-          "state": "new",
-          "highlight": true
-        },
-        {
           "title": "美, AI 위협에 기존 암호 교체 시한 최대 8년 단축",
           "link": "https://www.etnews.com/20261231000096",
           "source": "전자신문 보안",
@@ -382,19 +395,6 @@
           "link": "https://www.boannews.com/news/articleView.html?idxno=148281",
           "source": "보안뉴스",
           "published": "2026-12-31T11:00:00+09:00",
-          "cves": [],
-          "priority": "normal",
-          "reason": "제목에 긴급 대응 단서 부족",
-          "publisher": "보안뉴스",
-          "official": false,
-          "state": "new",
-          "highlight": false
-        },
-        {
-          "title": "종이는 없애고 효력은 그대로... KISA 모바일 전자증명, ‘2026년 대국민 체감형 서비스’ 선정",
-          "link": "https://www.boannews.com/news/articleView.html?idxno=148376",
-          "source": "보안뉴스",
-          "published": "2026-12-31T09:41:12+09:00",
           "cves": [],
           "priority": "normal",
           "reason": "제목에 긴급 대응 단서 부족",
@@ -745,21 +745,6 @@
       "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
       "source": "BleepingComputer",
       "published": "2026-12-31T07:47:28+09:00",
-      "cves": [],
-      "priority": "normal",
-      "reason": "제목에 긴급 대응 단서 부족",
-      "publisher": "BleepingComputer",
-      "official": false,
-      "state": "repeat",
-      "previous": "2026-12-31",
-      "highlight": false
-    },
-    {
-      "cat": "global",
-      "title": "Princess Cruises phishing emails use real customer booking data",
-      "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
-      "source": "BleepingComputer",
-      "published": "2026-12-31T01:31:42+09:00",
       "cves": [],
       "priority": "normal",
       "reason": "제목에 긴급 대응 단서 부족",
