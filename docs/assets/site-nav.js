@@ -39,7 +39,7 @@
   }
 
   // 상단 바와 발행일 이동 줄이 함께 쓰는 글꼴·색
-  var FONT = "400 14px/1.45 \"Pretendard\",\"Apple SD Gothic Neo\",\"Malgun Gothic\",\"맑은 고딕\"," +
+  var FONT = "400 14px/1.45 \"SecNews Sans\",\"Pretendard\",\"Apple SD Gothic Neo\",\"Malgun Gothic\",\"맑은 고딕\"," +
     "\"Noto Sans KR\",\"Noto Sans CJK KR\",system-ui,sans-serif";
   var TONES =
     ".light{--ink:#142239;--ink2:#43526a;--rule:#e1e7ef;--accent:#2563eb;--card:#fff}" +

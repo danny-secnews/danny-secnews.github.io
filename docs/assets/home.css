@@ -1,9 +1,4 @@
-@font-face {
-  font-family: Pretendard;
-  src: url("pretendard.woff2") format("woff2");
-  font-weight: 45 920;
-  font-display: swap;
-}
+@import url("fonts/v1.css");
 :root {
   color-scheme: light;
   --bg: #f4f7fb;
@@ -51,7 +46,7 @@ body {
   margin: 0;
   color: var(--ink);
   background: var(--bg);
-  font: 500 16px/1.5 Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  font: 500 16px/1.5 "SecNews Sans", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
   letter-spacing: -.02em;
   word-break: keep-all;
   overflow-wrap: anywhere;
