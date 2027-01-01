@@ -1,10 +1,5 @@
 /* 데일리 본문과 KISA·법령 보관함의 공통 색상 및 글꼴 */
-@font-face {
-  font-family: Pretendard;
-  src: url("pretendard.woff2") format("woff2");
-  font-weight: 45 920;
-  font-display: swap;
-}
+@import url("fonts/v1.css");
 :root {
   color-scheme: light dark;
   --bg: #f4f7fb;
@@ -37,7 +32,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font: 400 16px/1.6 Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", system-ui, sans-serif;
+  font: 400 16px/1.6 "SecNews Sans", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", system-ui, sans-serif;
   letter-spacing: -.02em;
   word-break: keep-all;
   overflow-wrap: anywhere;

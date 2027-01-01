@@ -185,5 +185,13 @@ docs/                       GitHub Pages 공개 디렉터리
   └ data/                   원본 JSON 보관 (재가공·통계용)
 ```
 
-Pretendard Variable 1.3.9를 자체 호스팅합니다. 라이선스는
-[SIL Open Font License 1.1](docs/assets/pretendard-LICENSE.txt)입니다.
+## 웹폰트
+
+Pretendard Variable 1.3.9 원본을 문자 범위별로 나눠 자체 호스팅합니다. 분할본의 글꼴 이름은
+`SecNews Sans`이며 원본과 같은 [SIL Open Font License 1.1](docs/assets/pretendard-LICENSE.txt)을 따릅니다.
+원본 파일은 이전 화면을 캐시한 방문자와 빌드 재현을 위해 보존합니다. 새 화면에서는 필요한 범위의 파일만 요청합니다.
+
+- [분할 기준](tools/font-usage.txt)은 2027년 1월 1일까지의 일반호와 홈페이지, 법령 본문, 사이트 스크립트에서 한글 음절을 빈도순으로 정렬한 고정 목록입니다. 새 기사에 등장하는 드문 음절도 나머지 범위가 처리하므로 매일 다시 만들 필요가 없습니다.
+- 공통 시험에서 중복 범위와 누락 파일, 자주 쓰는 세 파일의 합계 크기를 점검합니다. 일일 발행에는 별도 패키지가 필요하지 않습니다.
+- 글꼴 재생성 환경은 Python 3.14, FontTools 4.69.1, Brotli 1.2.1입니다. `python tools/split_font.py`로 다시 만들고 `python tools/split_font.py --check`로 14,336개 문자와 각 기본 너비, 가변 굵기, 라이선스 정보를 원본과 대조합니다.
+- 분할 기준을 바꿀 때는 이전 버전의 글꼴 주소를 유지하고 새 버전 경로로 교체하세요. 이전 스타일과 새 파일이 섞이지 않도록 합니다.
