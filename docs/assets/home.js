@@ -684,6 +684,12 @@
   }
 
   async function completeWeek(id, key, issue) {
+    // 첫 화면의 글꼴과 지난 6일치 요청이 겹치지 않게 잠깐 양보한다.
+    // 공지 바로가기, 날짜 전환, 오류 복구는 즉시 처리한다.
+    if (id === 1 && issue && location.hash !== "#kisa" && document.fonts?.status === "loading") {
+      await Promise.race([document.fonts.ready, new Promise(resolve => setTimeout(resolve, 145))]);
+      if (id !== loadID) return;
+    }
     const {keys, weekly: week, incomplete} = await readWeek(key, daily, issue);
     if (id !== loadID) return;
     weekly = week;
@@ -710,7 +716,7 @@
     $("share").hidden = true;
     $("search-open").disabled = true;
     $("collected").textContent = "불러오는 중";
-    $("advisories").replaceChildren(el("li", "최근 공지를 불러오는 중입니다.", "empty"));
+    $("advisories").replaceChildren(el("li", "최근 공지를 불러오는 중입니다.", "empty loading"));
     const keys = weekOf(key);
     drawWeek(keys);
     const issue = await current;
