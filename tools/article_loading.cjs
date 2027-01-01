@@ -48,6 +48,40 @@ function fail(rules, file) {
 (async () => {
   const browser = await chromium.launch({channel:"chrome", headless:true});
   try {
+    await check(browser, "Week requests start without a font or timer deadline", async (page, rules, calls) => {
+      const releaseFont = hold(rules, "assets/fonts/ko-common.woff2");
+      const releaseIssue = hold(rules, issue(latest));
+      try {
+        const now = Date.now();
+        await page.clock.install({time:new Date(now)});
+        await page.clock.pauseAt(new Date(now + 1000));
+        await page.goto(base, {waitUntil:"domcontentloaded"});
+        await page.evaluate(() => { void document.fonts.load('500 16px "SecNews Sans"', "보안"); });
+        assert.equal(await page.evaluate(() => document.fonts.status), "loading");
+        assert.ok(!calls.includes(issue(prior)));
+        const requested = page.waitForRequest(base + issue(prior));
+        releaseIssue();
+        await requested;
+        assert.ok(await page.locator("#articles a").count());
+      } finally {
+        releaseIssue();
+        releaseFont();
+        await page.clock.resume();
+      }
+      await page.waitForLoadState("networkidle");
+      assert.equal(calls.filter(n => n === issue(prior)).length, 1);
+    });
+    await check(browser, "Common and extended symbols use the new subsets", async (page, rules, calls) => {
+      await page.goto(base);
+      await page.evaluate(async () => {
+        await document.fonts.load('500 16px "SecNews Sans"', "← SecNews 123 →");
+        await document.fonts.load('700 16px "SecNews Sans"', "ñ");
+      });
+      for (const file of ["core-v2", "signs-v2"]) {
+        assert.equal(calls.filter(n => n === "assets/fonts/" + file + ".woff2").length, 1);
+      }
+      assert.ok(!calls.includes("assets/fonts/core.woff2"));
+    });
     await check(browser, "Slow fonts allow reading before the original weights return", async (page, rules) => {
       const release = hold(rules, "assets/fonts/ko-common.woff2");
       try {

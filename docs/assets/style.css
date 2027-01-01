@@ -1,5 +1,5 @@
 /* 데일리 본문과 KISA·법령 보관함의 공통 색상 및 글꼴 */
-@import url("fonts/v1.css");
+@import url("fonts/v2.css");
 :root {
   color-scheme: light dark;
   --bg: #f4f7fb;
