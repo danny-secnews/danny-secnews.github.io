@@ -35,8 +35,23 @@
 <link rel="alternate" type="application/rss+xml" title="오늘의 보안이슈 RSS" href="rss.xml">
 <link rel="preload" as="image" href="assets/briefing.webp" fetchpriority="high">
 <link rel="preload" href="assets/fonts/v1.css" as="style">
-<script>try { const t = localStorage.getItem('secnews:theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
-<link rel="stylesheet" href="assets/home.css?v=list1">
+<script>
+try { const t = localStorage.getItem('secnews:theme'); if (t) document.documentElement.dataset.theme = t; } catch {}
+// 첫 배치 후 사용 중인 글꼴이 준비되면 원래 가변 굵기를 적용한다.
+if (document.fonts && window.requestAnimationFrame) {
+  const root = document.documentElement;
+  const restoreWeights = () => {
+    clearTimeout(limit);
+    root.classList.remove("fonts-pending");
+  };
+  const limit = setTimeout(restoreWeights, 2500);
+  root.classList.add("fonts-pending");
+  document.addEventListener("DOMContentLoaded", () => requestAnimationFrame(() => {
+    document.fonts.ready.then(restoreWeights, restoreWeights);
+  }), {once: true});
+}
+</script>
+<link rel="stylesheet" href="assets/home.css?v=fcp1">
 <link rel="stylesheet" href="assets/hub.css?v=1">
 <script src="assets/briefings.js?v=list1" defer></script>
 <script src="assets/search-engine.js?v=quality1" defer></script>
