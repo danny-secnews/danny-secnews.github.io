@@ -6,6 +6,70 @@
     <description>해외 보안 관련 새 소식과 변경 이력</description>
     <language>ko</language>
     <item>
+      <title>CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation</title>
+      <link>https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html</link>
+      <guid isPermaLink="false">secnews:article:be7ca6734dad1b28f0ac76fe1de7558b3abb61268154743937dec2170d3f42db</guid>
+      <category>해외 보안</category>
+      <description>2027-01-02 · The Hacker News</description>
+      <pubDate>Sat, 02 Jan 2027 07:46:18 +0900</pubDate>
+    </item>
+    <item>
+      <title>AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count</title>
+      <link>https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html</link>
+      <guid isPermaLink="false">secnews:article:f70d61ed017db5a848fbb191ec5b977109cb2392b47f5a0205372cfb6a08e9aa</guid>
+      <category>해외 보안</category>
+      <description>2027-01-02 · The Hacker News</description>
+      <pubDate>Sat, 02 Jan 2027 07:46:18 +0900</pubDate>
+    </item>
+    <item>
+      <title>Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets</title>
+      <link>https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html</link>
+      <guid isPermaLink="false">secnews:article:98d3e29258be9eeca9306fe49eba81ab746751f8ca8280063c5da0e7a127d51e</guid>
+      <category>해외 보안</category>
+      <description>2027-01-02 · The Hacker News</description>
+      <pubDate>Sat, 02 Jan 2027 07:46:18 +0900</pubDate>
+    </item>
+    <item>
+      <title>Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens</title>
+      <link>https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html</link>
+      <guid isPermaLink="false">secnews:article:64e59c38ea92d225e626bc76f0fd053e323d09eacd1f249b08f17bbc5863299c</guid>
+      <category>해외 보안</category>
+      <description>2027-01-02 · The Hacker News</description>
+      <pubDate>Sat, 02 Jan 2027 07:46:18 +0900</pubDate>
+    </item>
+    <item>
+      <title>New iOS exploit kit "d0wnp0ur" targets iPhones to steal session cookies</title>
+      <link>https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/</link>
+      <guid isPermaLink="false">secnews:article:96c37ed15d188963116b420eaf5ff029c90d6716b8b8e52a97795ae15198bf48</guid>
+      <category>해외 보안</category>
+      <description>2027-01-02 · BleepingComputer</description>
+      <pubDate>Sat, 02 Jan 2027 07:46:18 +0900</pubDate>
+    </item>
+    <item>
+      <title>ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates</title>
+      <link>https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html</link>
+      <guid isPermaLink="false">secnews:article:11c38d95ae146e62bf03fd87b8c0e457668c2587ca36b76086950bfbb0d0136d</guid>
+      <category>해외 보안</category>
+      <description>2027-01-02 · The Hacker News</description>
+      <pubDate>Sat, 02 Jan 2027 07:46:18 +0900</pubDate>
+    </item>
+    <item>
+      <title>Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years</title>
+      <link>https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html</link>
+      <guid isPermaLink="false">secnews:article:2af8dee2903e13a362027a4892a07a76c469437e8b59e3f791004827e7926469</guid>
+      <category>해외 보안</category>
+      <description>2027-01-02 · The Hacker News</description>
+      <pubDate>Sat, 02 Jan 2027 07:46:18 +0900</pubDate>
+    </item>
+    <item>
+      <title>ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories</title>
+      <link>https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html</link>
+      <guid isPermaLink="false">secnews:article:466411540763a744c4f829c43c1479f5fb76e0096e46fdb7cd919ef8f077d27b</guid>
+      <category>해외 보안</category>
+      <description>2027-01-02 · The Hacker News</description>
+      <pubDate>Sat, 02 Jan 2027 07:46:18 +0900</pubDate>
+    </item>
+    <item>
       <title>CISA Adds One Known Exploited Vulnerability to Catalog</title>
       <link>https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog</link>
       <guid isPermaLink="false">secnews:article:c0218c2005577d25666f07b6580a785fd19f234105a10a81ccecd90bbeb51f6b</guid>
@@ -340,70 +404,6 @@
       <category>해외 보안</category>
       <description>2026-12-29 · The Hacker News</description>
       <pubDate>Tue, 29 Dec 2026 13:55:56 +0900</pubDate>
-    </item>
-    <item>
-      <title>Vodafone data breach exposes banking details of some UK customers</title>
-      <link>https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/</link>
-      <guid isPermaLink="false">secnews:article:38569d1f2dc8e07e280ab9b382d075ac629903634cb64c51b54f6927ce6cb019</guid>
-      <category>해외 보안</category>
-      <description>2026-12-28 · BleepingComputer</description>
-      <pubDate>Mon, 28 Dec 2026 12:16:39 +0900</pubDate>
-    </item>
-    <item>
-      <title>Rogers warns of data breach impacting internet and TV customers</title>
-      <link>https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/</link>
-      <guid isPermaLink="false">secnews:article:f3a6a4f5a1c8a7d8f4f8ad703a7e5a358147ab12770828e9c2412d4230142574</guid>
-      <category>해외 보안</category>
-      <description>2026-12-28 · BleepingComputer</description>
-      <pubDate>Mon, 28 Dec 2026 12:16:39 +0900</pubDate>
-    </item>
-    <item>
-      <title>Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks</title>
-      <link>https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html</link>
-      <guid isPermaLink="false">secnews:article:a7016433e97b5adcb89b71e2b639ad01685f9e258143e5945693b2b4137d6e77</guid>
-      <category>해외 보안</category>
-      <description>2026-12-28 · The Hacker News</description>
-      <pubDate>Mon, 28 Dec 2026 12:16:39 +0900</pubDate>
-    </item>
-    <item>
-      <title>Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs</title>
-      <link>https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html</link>
-      <guid isPermaLink="false">secnews:article:e2f7fc1710f01712751d2938f3dc3c78d1e1fd9ed4c7f8d73c609602b0829121</guid>
-      <category>해외 보안</category>
-      <description>2026-12-27 · The Hacker News</description>
-      <pubDate>Sun, 27 Dec 2026 11:50:02 +0900</pubDate>
-    </item>
-    <item>
-      <title>Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack</title>
-      <link>https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/</link>
-      <guid isPermaLink="false">secnews:article:d83bcec0872da0222a12bc35505da94cf78e04dc37bef72514edc61134f49d91</guid>
-      <category>해외 보안</category>
-      <description>2026-12-27 · BleepingComputer</description>
-      <pubDate>Sun, 27 Dec 2026 11:50:02 +0900</pubDate>
-    </item>
-    <item>
-      <title>Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals</title>
-      <link>https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/</link>
-      <guid isPermaLink="false">secnews:article:a5074d175fa4fdbc43be57ed2a5d9a8047e68e8aa3d7eeb0676e67c51c81d0ab</guid>
-      <category>해외 보안</category>
-      <description>2026-12-27 · BleepingComputer</description>
-      <pubDate>Sun, 27 Dec 2026 11:50:02 +0900</pubDate>
-    </item>
-    <item>
-      <title>Kali Linux 2026.4 released with 5 new tools, GNOME 51</title>
-      <link>https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/</link>
-      <guid isPermaLink="false">secnews:article:d2c15a6e4daa0fc9341d26278bba122929bceb2efa6f49749851b2826e0db707</guid>
-      <category>해외 보안</category>
-      <description>2026-12-27 · BleepingComputer</description>
-      <pubDate>Sun, 27 Dec 2026 11:50:02 +0900</pubDate>
-    </item>
-    <item>
-      <title>WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data</title>
-      <link>https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html</link>
-      <guid isPermaLink="false">secnews:article:ae7e46dbea821d3fb7302c592acd7eec5ccda7eaff5b10685ed11059e1db61b0</guid>
-      <category>해외 보안</category>
-      <description>2026-12-27 · The Hacker News</description>
-      <pubDate>Sun, 27 Dec 2026 11:50:02 +0900</pubDate>
     </item>
   </channel>
 </rss>

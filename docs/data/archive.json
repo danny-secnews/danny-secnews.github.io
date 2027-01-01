@@ -1,5 +1,11 @@
 [
   {
+    "date": "2027-01-02",
+    "total": 32,
+    "headline": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+    "published_at": "2027-01-02T07:46:18.272663+09:00"
+  },
+  {
     "date": "2027-01-01",
     "total": 41,
     "headline": "CISA Adds One Known Exploited Vulnerability to Catalog",

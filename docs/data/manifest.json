@@ -1,7 +1,16 @@
 {
  "version": 1,
- "latest": "2027-01-01",
+ "latest": "2027-01-02",
  "items": [
+  {
+   "cat": "daily",
+   "date": "2027-01-02",
+   "title": "2027년 1월 2일 (토)",
+   "url": "daily/2027-01-02.html",
+   "headline": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+   "total": 32,
+   "major": 24
+  },
   {
    "cat": "law",
    "date": "2027-01-01",
