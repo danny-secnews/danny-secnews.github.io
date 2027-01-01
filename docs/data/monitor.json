@@ -1,7 +1,205 @@
 {
  "version": 1,
- "updated_at": "2027-01-01T13:00:22.761155+09:00",
+ "updated_at": "2027-01-02T07:46:49.490864+09:00",
  "days": [
+  {
+   "first_confirmed_at": "2027-01-02T07:46:49.194911+09:00",
+   "first_generated_at": "2027-01-02T07:46:18.272663+09:00",
+   "latest_generated_at": "2027-01-02T07:46:18.272663+09:00",
+   "last_success_at": "2027-01-02T07:46:49.194911+09:00",
+   "first_trigger": "schedule",
+   "total": 32,
+   "on_time": true,
+   "sources_at": "2027-01-02T07:46:18.272663+09:00",
+   "source_result": "published",
+   "sources": [
+    {
+     "id": "47cd9cb084d9178c",
+     "name": "KISA 보안공지",
+     "status": "empty",
+     "http_status": 200,
+     "parsed": 10,
+     "recent": 0,
+     "included": 0,
+     "attempts": 1,
+     "streak": 0
+    },
+    {
+     "id": "3279c22adc8c1983",
+     "name": "KISA 보고서·가이드",
+     "status": "empty",
+     "http_status": 200,
+     "parsed": 10,
+     "recent": 0,
+     "included": 0,
+     "attempts": 1,
+     "streak": 0
+    },
+    {
+     "id": "291839d2f7e2a8ca",
+     "name": "개인정보보호위원회 보도자료",
+     "status": "empty",
+     "http_status": 200,
+     "parsed": 8,
+     "recent": 0,
+     "included": 0,
+     "attempts": 1,
+     "streak": 0
+    },
+    {
+     "id": "493497ce8572f502",
+     "name": "유럽개인정보보호이사회(EDPB)",
+     "status": "empty",
+     "http_status": 200,
+     "parsed": 10,
+     "recent": 0,
+     "included": 0,
+     "attempts": 1,
+     "streak": 0
+    },
+    {
+     "id": "24ee4d2a8ccbb1f8",
+     "name": "보안뉴스 공공·정책",
+     "status": "empty",
+     "http_status": 200,
+     "parsed": 20,
+     "recent": 0,
+     "included": 0,
+     "attempts": 1,
+     "streak": 0
+    },
+    {
+     "id": "7b05d62cdd30155f",
+     "name": "보안뉴스",
+     "status": "ok",
+     "http_status": 200,
+     "parsed": 50,
+     "recent": 9,
+     "included": 5,
+     "attempts": 1,
+     "streak": 0
+    },
+    {
+     "id": "8cf61c1ff8f278f2",
+     "name": "데일리시큐",
+     "status": "ok",
+     "http_status": 200,
+     "parsed": 50,
+     "recent": 17,
+     "included": 13,
+     "attempts": 1,
+     "streak": 0
+    },
+    {
+     "id": "6bc5d92056d89789",
+     "name": "전자신문 보안",
+     "status": "ok",
+     "http_status": 200,
+     "parsed": 50,
+     "recent": 5,
+     "included": 4,
+     "attempts": 1,
+     "streak": 0
+    },
+    {
+     "id": "c631686c265d5bfd",
+     "name": "시큐리티팩트",
+     "status": "empty",
+     "http_status": 200,
+     "parsed": 50,
+     "recent": 0,
+     "included": 0,
+     "attempts": 1,
+     "streak": 0
+    },
+    {
+     "id": "e72b1ab57cafcc9a",
+     "name": "보안뉴스 사건·사고",
+     "status": "ok",
+     "http_status": 200,
+     "parsed": 20,
+     "recent": 7,
+     "included": 2,
+     "attempts": 1,
+     "streak": 0
+    },
+    {
+     "id": "636032c91a0b4c9a",
+     "name": "The Hacker News",
+     "status": "ok",
+     "http_status": 200,
+     "parsed": 50,
+     "recent": 7,
+     "included": 7,
+     "attempts": 1,
+     "streak": 0
+    },
+    {
+     "id": "9676afaed1a7332b",
+     "name": "BleepingComputer",
+     "status": "ok",
+     "http_status": 200,
+     "parsed": 15,
+     "recent": 2,
+     "included": 1,
+     "attempts": 1,
+     "streak": 0
+    },
+    {
+     "id": "beab471c53b4ce40",
+     "name": "CISA Advisories",
+     "status": "empty",
+     "http_status": 200,
+     "parsed": 30,
+     "recent": 0,
+     "included": 0,
+     "attempts": 1,
+     "streak": 0
+    },
+    {
+     "id": "2f06909effebe4c4",
+     "name": "CERT-EU 보안 권고",
+     "status": "empty",
+     "http_status": 200,
+     "parsed": 10,
+     "recent": 0,
+     "included": 0,
+     "attempts": 1,
+     "streak": 0
+    },
+    {
+     "id": "3f95918a26d6e5c6",
+     "name": "SecurityWeek",
+     "status": "empty",
+     "http_status": 200,
+     "parsed": 10,
+     "recent": 0,
+     "included": 0,
+     "attempts": 1,
+     "streak": 0
+    }
+   ],
+   "date": "2027-01-02",
+   "last_trigger": "schedule",
+   "last_action": "publish",
+   "run_id": "53211491590",
+   "last_result": "confirmed",
+   "last_checked_at": "2027-01-02T07:46:49.490864+09:00",
+   "runs": [
+    {
+     "id": "53211491590",
+     "attempt": "1",
+     "trigger": "schedule",
+     "action": "publish",
+     "started_at": "2027-01-02T07:46:18.187622+09:00",
+     "result": "confirmed",
+     "collected_at": "2027-01-02T07:46:18.272663+09:00",
+     "errors": {},
+     "confirmed_at": "2027-01-02T07:46:49.194911+09:00",
+     "generated_at": "2027-01-02T07:46:18.272663+09:00"
+    }
+   ]
+  },
   {
    "first_confirmed_at": "2027-01-01T06:42:15.823893+09:00",
    "first_generated_at": "2027-01-01T06:41:03.010213+09:00",
