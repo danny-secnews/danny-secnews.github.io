@@ -3,7 +3,7 @@
   "use strict";
   const $ = id => document.getElementById(id);
   const svgNS = "http://www.w3.org/2000/svg";
-  const {categories, day, dateKey, validDate, weekOf, dateOnly, validItem, newest, readJSON, readWeek} = window.Briefings;
+  const {categories, day, dateKey, validDate, weekOf, dateOnly, validItem, newest, readJSON, readIssue, readWeek} = window.Briefings;
   const pageSize = 10;
   const daily = new Map();
   const md = key => key.slice(5, 10).replace("-", ".");
@@ -357,7 +357,7 @@
     $("articles").children[first]?.querySelector("a").focus({preventScroll: true});
   };
 
-  let searchDays = 90, kind = "all", searchRequest = 0;
+  let searchDays = 90, kind = "all", searchRequest = 0, usingLocal = false;
   function showRows(items, message) {
     const list = $("results");
     $("info").textContent = message;
@@ -387,24 +387,29 @@
   }
   async function renderResults() {
     const request = ++searchRequest;
+    usingLocal = false;
     if (mode !== "search") return showRows([...saved.values()].reverse(), "이 브라우저에 저장한 자료입니다.");
     const query = $("query").value.trim();
     const words = query.toLowerCase().split(/\s+/);
-    const local = kind === "report" ? [] : weekly.filter(it => {
+    const local = () => kind === "report" ? [] : weekly.filter(it => {
       const text = [it.title, it.source, ...it.cves].join(" ").toLowerCase();
       return words.every(q => text.includes(q));
     });
-    const fallback = () => showRows(local, "통합 색인에 연결하지 못했습니다. " + searchScope + " 뉴스만 검색 가능");
+    const fallback = () => {
+      usingLocal = true;
+      showRows(local(), "통합 색인에 연결하지 못했습니다. " + searchScope + " 뉴스만 검색 가능");
+    };
     if (!window.SecNewsSearch) return fallback();
-    showRows(local.slice(0, 10), "발행 자료를 검색하고 있습니다.");
+    showRows(local().slice(0, 10), "발행 자료를 검색하고 있습니다.");
     try {
       const asOf = selected === latest && lastReport > latest && kind !== "news" ? lastReport : selected;
       const result = await window.SecNewsSearch.search(query, {date:asOf, days:searchDays, kind});
       if (request !== searchRequest) return;
       const rows = result.items.filter(validItem);
       if (result.incomplete) {
-          const links = new Set(rows.map(r => r.identity || r.link));
-          rows.push(...local.filter(r => !links.has(r.identity || r.link)));
+        usingLocal = true;
+        const links = new Set(rows.map(r => r.identity || r.link));
+        rows.push(...local().filter(r => !links.has(r.identity || r.link)));
       }
       showRows(rows, result.from + " ~ " + result.to + " · 중복 제외 " + rows.length + "건" +
         (result.incomplete ? " (일부 자료 미확인)" : ""));
@@ -670,11 +675,34 @@
       warning("마지막 발행일은 " + niceDate(latest) + "입니다. 이후 발행 자료가 없습니다.", "daily/", "데일리 확인");
     }
   }
+  function showIncomplete(incomplete, key) {
+    if (!incomplete.length) return;
+    warning(incomplete.map(md).join(", ") + " 자료를 읽지 못해 일부 뉴스·공지가 빠졌습니다.", daily.get(incomplete[0]).url, "해당 호 보기");
+    const retry = button("다시 시도");
+    retry.onclick = () => load(key);
+    $("notice").append(" ", retry);
+  }
+
+  async function completeWeek(id, key, issue) {
+    const {keys, weekly: week, incomplete} = await readWeek(key, daily, issue);
+    if (id !== loadID) return;
+    weekly = week;
+    searchScope = md(keys[0]) + " – " + md(key) + " 발행분" + (incomplete.length ? " (일부 누락)" : "");
+    $("search-open").disabled = !weekly.length && !window.SecNewsSearch;
+    renderAdvisories();
+    if (issue) showIncomplete(incomplete, key);
+    if (usingLocal && $("dialog").open && mode === "search") renderResults();
+  }
+
   async function load(key) {
     const id = ++loadID;
+    ++searchRequest;
     selected = key;
+    const current = readIssue(key);
     renderMonitor();
     $("date").value = key;
+    const pendingActions = document.querySelector("#action-panel[aria-busy]");
+    if (pendingActions) pendingActions.hidden = key !== dateKey(Date.now() + 9 * 3600000);
     window.dispatchEvent(new Event("secnews:date"));
     $("date-label").textContent = niceDate(key);
     $("notice").hidden = true;
@@ -682,9 +710,11 @@
     $("share").hidden = true;
     $("search-open").disabled = true;
     $("collected").textContent = "불러오는 중";
+    $("advisories").replaceChildren(el("li", "최근 공지를 불러오는 중입니다.", "empty"));
     const keys = weekOf(key);
     drawWeek(keys);
-    const {issue, weekly: week, incomplete} = await readWeek(key, daily);
+    const issue = await current;
+    if (id !== loadID) return;
     let rows = issue?.items || [];
     if (rows.some(it => !it.priority) && window.SecNewsSearch?.issueRows) {
       try {
@@ -697,18 +727,12 @@
     }
     if (id !== loadID) return; // 응답을 기다리는 동안 발행일이 바뀐 경우
     setStatus(issue);
-    if (incomplete.length) {
-      warning(incomplete.map(md).join(", ") + " 자료를 읽지 못해 일부 뉴스·공지가 빠졌습니다.", daily.get(incomplete[0]).url, "해당 호 보기");
-      const retry = button("다시 시도");
-      retry.onclick = () => load(key);
-      $("notice").append(" ", retry);
-    }
     articles = rows.filter(it => it.state !== "repeat");
     repeated = [...(issue?.repeated || []), ...rows.filter(it => it.state === "repeat")];
     $("grades").hidden = articles.some(it => !it.priority);
     if ($("grades").hidden) warning("일부 긴급도 자료를 읽지 못해 분류 필터를 숨겼습니다.");
-    weekly = week;
-    searchScope = md(keys[0]) + " – " + md(key) + " 발행분" + (incomplete.length ? " (일부 누락)" : "");
+    weekly = [...(issue?.items || [])].sort(newest);
+    searchScope = md(key) + " 발행분 (주간 자료 확인 중)";
     $("search-open").disabled = !weekly.length && !window.SecNewsSearch;
     $("share").hidden = !issue;
     active = "all";
@@ -716,13 +740,20 @@
     resetSources();
     chooseStories();
     renderFeed();
-    renderAdvisories();
     if (!issue) {
+      showIncomplete([key], key);
       $("articles").replaceChildren(el("li", "뉴스를 불러오지 못했습니다.", "empty"));
       $("count").textContent = "";
       $("story").querySelector("a").href = daily.get(key).url;
     }
     if ($("dialog").open && mode === "search") renderResults();
+    // 주간 공지와 예비 검색 자료를 기다리지 않고 본 목록과 필터 상태를 유지한다.
+    completeWeek(id, key, issue).catch(() => {
+      if (id !== loadID) return;
+      searchScope = md(key) + " 발행분 (주간 자료 누락)";
+      $("advisories").replaceChildren(el("li", "주간 공지를 불러오지 못했습니다.", "empty"));
+      if (issue) showIncomplete(keys.filter(d => daily.has(d) && d !== key), key);
+    });
   }
   function requestedDate() {
     const key = new URL(location.href).searchParams.get("date");
@@ -780,6 +811,7 @@
     warning("발행 목록을 읽지 못했습니다. 잠시 후 다시 시도하세요.", "daily/", "데일리 브리핑 열기");
     $("collected").textContent = "";
     $("date-label").textContent = "발행일 확인 불가";
+    if ($("action-panel")) $("action-panel").hidden = true;
     $("date").disabled = true;
     $("categories").hidden = true;
     $("sort").disabled = true;

@@ -16,6 +16,14 @@
   }
 
   async function readJSON(name) {
+    // 첫 요청만 재사용한다. 일반호 검증과 실패 시 재시도는 기존 경로로 처리한다.
+    const pending = window.secNewsInitial;
+    if (pending?.has(name)) {
+      const request = pending.get(name);
+      pending.delete(name);
+      const result = await request;
+      if (result != null) return result;
+    }
     const response = await fetch(root + "data/" + name + ".json", {cache: "no-cache"});
     if (!response.ok) throw new Error("HTTP " + response.status);
     return response.json();
@@ -50,14 +58,17 @@
   const sortKey = it => dateOnly(it) ? it.published.slice(0, 10) : it.published;
   const newest = (a, b) => sortKey(b).localeCompare(sortKey(a));
 
-  async function readWeek(key, dates) {
+  async function readWeek(key, dates, current) {
     const keys = weekOf(key);
-    const issues = await Promise.all(keys.map(d => dates.has(d) ? readIssue(d) : null));
+    const issues = await Promise.all(keys.map(d => {
+      if (d === key && current !== undefined) return current;
+      return dates.has(d) ? readIssue(d) : null;
+    }));
     const incomplete = keys.filter((d, i) => dates.has(d) && !issues[i]);
     const unique = new Map();
     for (const data of issues) for (const item of data?.items || []) unique.set(item.identity || item.link, item);
     const weekly = [...unique.values()].sort(newest);
     return {keys, weekly, incomplete, issue: issues[6]};
   }
-  window.Briefings = {categories, day, dateKey, validDate, weekOf, dateOnly, validItem, newest, readJSON, readWeek};
+  window.Briefings = {categories, day, dateKey, validDate, weekOf, dateOnly, validItem, newest, readJSON, readIssue, readWeek};
 })();
