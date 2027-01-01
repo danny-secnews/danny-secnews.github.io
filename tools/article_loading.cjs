@@ -48,6 +48,31 @@ function fail(rules, file) {
 (async () => {
   const browser = await chromium.launch({channel:"chrome", headless:true});
   try {
+    await check(browser, "Slow fonts allow reading before the original weights return", async (page, rules) => {
+      const release = hold(rules, "assets/fonts/ko-common.woff2");
+      try {
+        await page.goto(base, {waitUntil:"domcontentloaded"});
+        await page.waitForSelector("#articles a");
+        const weight = selector => page.locator(selector).evaluate(el => getComputedStyle(el).fontWeight);
+        assert.equal(await weight("h1"), "700");
+        assert.equal(await weight(".date-field"), "500");
+        await page.waitForSelector("html:not(.fonts-pending)");
+        assert.equal(await weight("h1"), "790");
+        assert.equal(await weight(".date-field"), "580");
+      } finally {
+        release();
+      }
+      await page.evaluate(async () => { await document.fonts.ready; });
+      assert.equal(await page.isVisible("#articles a"), true);
+    });
+    await check(browser, "Failed font requests preserve the original styling and articles", async (page, rules, calls) => {
+      fail(rules, "assets/fonts/ko-common.woff2");
+      await page.goto(base);
+      assert.ok(calls.includes("assets/fonts/ko-common.woff2"));
+      await page.waitForSelector("html:not(.fonts-pending)");
+      await page.waitForSelector("#articles a");
+      assert.equal(await page.locator("h1").evaluate(el => getComputedStyle(el).fontWeight), "790");
+    });
     await check(browser, "Slow prior day, search fallback and filter persistence", async (page, rules, calls) => {
       const release = hold(rules, issue(prior));
       fail(rules, "data/search/catalog.json");

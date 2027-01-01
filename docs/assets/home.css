@@ -1,4 +1,9 @@
 @import url("fonts/v1.css");
+/* 대체 글꼴로 첫 화면을 배치할 때는 본문과 강조 두 굵기만 조회한다. */
+.fonts-pending body * { font-weight: inherit !important; }
+.fonts-pending body :is(.brand, nav [aria-current], h1, h2, h3, .feature-tag, strong, b) {
+  font-weight: 700 !important;
+}
 :root {
   color-scheme: light;
   --bg: #f4f7fb;
