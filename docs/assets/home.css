@@ -108,6 +108,11 @@ h1 { font-size: 27px; font-weight: 790; letter-spacing: -.04em; }
 select { position: absolute; inset: 0; opacity: 0; width: 100%; height: 100%; font-size: 16px; }
 option, optgroup { color: CanvasText; background: Canvas; }
 .status { margin-left: auto; gap: 18px; font-size: 14px; color: var(--text); font-weight: 570; }
+/* 상태와 공유 버튼을 채울 때 그 아래의 본문이 밀리지 않도록 한다. */
+@media (scripting: enabled) {
+  .status { min-height: 32px; }
+  .fonts-pending #share[hidden] { display: inline-flex !important; visibility: hidden; }
+}
 .status .icon { width: 17px; }
 .status a .icon { color: #f28026; }
 #collected { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); font-weight: 500; }
@@ -251,6 +256,10 @@ aside { min-width: 0; display: grid; gap: var(--gap); }
 .minor { font-size: 13px; gap: 3px; }
 .minor .icon { width: 15px; }
 #advisories { margin: 15px 0 -10px; }
+@media (min-width: 800px) and (scripting: enabled) {
+  /* 최대 5건의 보안공지 아래에 배치되는 분석 자료의 이동을 줄인다. */
+  .fonts-pending #advisories:empty, #advisories:has(.loading) { min-height: 250px; }
+}
 #advisories li+li, .report+.report { border-top: 1px solid var(--line); }
 #advisories a { display: flex; align-items: center; gap: 10px; padding: 14px 0; font-size: 15px; line-height: 1.45; font-weight: 590; }
 .advisory-kind { flex-shrink: 0; }
@@ -413,6 +422,7 @@ html:has(dialog[open]) { overflow: hidden; }
   .feature-tag { font-size: 13px; }
   .feed h2 { font-size: 20px; }
   #categories { padding: 14px 0; justify-content: flex-start; }
+  #categories:empty { min-height: 62px; }
   #categories button { height: 33px; padding: 0 11px; font-size: 13px; }
   .articles li { gap: 8px; padding-block: 16px; }
   .articles h3 { font-size: 16px; }
@@ -423,6 +433,7 @@ html:has(dialog[open]) { overflow: hidden; }
 @media (max-width: 480px) {
   h1 { font-size: 21px; }
   .date-field { font-size: 13px; gap: 5px; }
+  .date-field:has(#date:disabled) { min-width: calc(40px + 8.5em); }
   .date-field .icon { width: 15px; }
   .headline { padding-top: 14px; row-gap: 3px; }
   .status { gap: 12px; }
@@ -439,6 +450,8 @@ html:has(dialog[open]) { overflow: hidden; }
   #monitor-sources thead th:nth-child(2) { width: 29%; }
   #monitor-sources .badge { font-size: 11px; padding: 3px 4px; }
   .feature { padding: 19px; }
+  /* 세 줄 제목, 매체 정보와 이동 버튼이 들어갈 공간을 먼저 확보한다. */
+  .feature:has(.carousel[hidden]) { min-height: 234px; }
   .feature::before { width: 127%; left: -14%; }
   .feature-info { width: 70%; }
   #story h2 { font-size: 20px; }
@@ -446,6 +459,10 @@ html:has(dialog[open]) { overflow: hidden; }
   .carousel { margin-top: 14px; }
   #categories button { flex: auto; padding: 0 7px; }
   .save { margin-right: -10px; }
+}
+@media (min-width: 411px) and (max-width: 480px) {
+  .status { min-height: 30px; }
+  .fonts-pending .status { gap: 5px; }
 }
 @media (max-width: 410px), (min-width: 800px) and (max-width: 865px) {
   #share span, .status a span { display: none; }
@@ -460,5 +477,10 @@ html:has(dialog[open]) { overflow: hidden; }
   .date-field { font-size: 12px; }
   .status { flex-wrap: wrap; gap: 8px; }
   #story h2 { font-size: 18px; }
+  .feature:has(.carousel[hidden]) { min-height: 226px; }
   #categories button { padding: 0 5px; font-size: 12px; }
+}
+@media (max-width: 340px) {
+  .feature:has(.carousel[hidden]), .fonts-pending .feature { min-height: 245px; }
+  .fonts-pending .feature-info { width: 76%; }
 }

@@ -56,6 +56,9 @@ function fail(rules, file) {
         const weight = selector => page.locator(selector).evaluate(el => getComputedStyle(el).fontWeight);
         assert.equal(await weight("h1"), "700");
         assert.equal(await weight(".date-field"), "500");
+        // A stalled font must not keep the prior days queued indefinitely.
+        await page.waitForSelector("#advisories li:not(.loading)");
+        assert.equal(await page.evaluate(() => document.fonts.status), "loading");
         await page.waitForSelector("html:not(.fonts-pending)");
         assert.equal(await weight("h1"), "790");
         assert.equal(await weight(".date-field"), "580");
@@ -64,6 +67,35 @@ function fail(rules, file) {
       }
       await page.evaluate(async () => { await document.fonts.ready; });
       assert.equal(await page.isVisible("#articles a"), true);
+    });
+    await check(browser, "Changing dates cancels deferred week requests", async (page, rules, calls) => {
+      const releaseFont = hold(rules, "assets/fonts/ko-common.woff2");
+      const releaseIssue = hold(rules, issue(latest));
+      try {
+        await page.goto(base, {waitUntil:"domcontentloaded"});
+        await page.waitForFunction(() => document.fonts.status === "loading" && !document.querySelector("#date").disabled);
+        assert.equal(await page.isVisible("#share"), false);
+        await page.evaluate(date => {
+          const observer = new MutationObserver(() => {
+            if (!document.querySelector("#articles a")) return;
+            observer.disconnect();
+            const picker = document.querySelector("#date");
+            picker.value = date;
+            picker.dispatchEvent(new Event("change"));
+          });
+          observer.observe(document.querySelector("#articles"), {childList:true});
+        }, older);
+        releaseIssue();
+        await page.waitForSelector("#advisories li:not(.loading)");
+        assert.equal(await page.inputValue("#date"), older);
+        assert.equal(await page.isVisible("#share"), true);
+      } finally {
+        releaseIssue();
+        releaseFont();
+      }
+      await page.waitForLoadState("networkidle");
+      assert.equal(calls.includes(issue(prior)), false);
+      assert.equal(calls.filter(n => n === issue(older)).length, 1);
     });
     await check(browser, "Failed font requests preserve the original styling and articles", async (page, rules, calls) => {
       fail(rules, "assets/fonts/ko-common.woff2");
