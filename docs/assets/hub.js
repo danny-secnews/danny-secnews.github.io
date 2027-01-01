@@ -220,6 +220,8 @@
     const panel = $("action-panel");
     const area = $("action-list");
     const selected = $("date").value;
+    if (!selected && $("date").disabled && panel.hasAttribute("aria-busy")) return;
+    panel.removeAttribute("aria-busy");
     // 과거 호에는 현재의 조치를 소급해 붙이지 않는다.
     panel.hidden = !selected || selected !== now || !actions.length;
     area.replaceChildren();
@@ -263,9 +265,9 @@
         return !status || (!status.lawChanged && !status.hold.some(url=>identity(url)===identity(a.source)));
       });
     } catch { /* 대조표를 읽지 못해도 기존 편집 검증과 만료일을 적용한다. */ }
+    window.addEventListener("secnews:date",paintActions);
     paintActions();
     if ($("topic-news")) showNews($("topic-news"),desk.topics.filter(t=>t.id===topicId),[],365);
-    window.addEventListener("secnews:date",paintActions);
     window.addEventListener("storage",e=>{if(e.key===key || e.key===null){readPrefs();sync();}});
     let lastDay=today();
     function refreshDay(){ if (today()!==lastDay) {lastDay=today();paintActions();} }
@@ -274,7 +276,10 @@
     setInterval(refreshDay,60000);
   }
   start().catch(()=>{
-    if ($("action-panel")) $("action-panel").hidden = true;
+    if ($("action-panel")) {
+      $("action-panel").removeAttribute("aria-busy");
+      $("action-panel").hidden = true;
+    }
     for (const id of ["favorites","topic-news"]) if ($(id)) $(id).textContent="자료를 불러오지 못했습니다. 잠시 후 다시 시도하세요.";
   });
 })();

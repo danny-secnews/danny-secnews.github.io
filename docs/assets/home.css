@@ -175,6 +175,18 @@ h2 .icon { color: var(--blue); stroke-width: 2; width: 23px; height: 23px; }
 .day:last-child .point b, .day:hover .point b { color: var(--blue); font-weight: 760; }
 .day:last-child .point::after, .day:enabled:hover .point::after { background: var(--blue); box-shadow: 0 0 0 4px #4382ff22; }
 .feed, #kisa { scroll-margin-top: 20px; }
+/* 기사와 필터가 들어오기 전 아래 패널이 첫 화면까지 올라오지 않게 한다. */
+#articles:empty { min-height: 70vh; }
+#categories:empty { min-height: 70px; }
+#grades:empty { min-height: 34px; }
+#action-panel[aria-busy] #action-list > span { height: 51px; border-radius: 10px; background: var(--bg); }
+@media (max-width: 680px) {
+  #action-panel[aria-busy] #action-list > span { height: 47px; }
+}
+@media (scripting: none) {
+  #action-panel[aria-busy] { display: none; }
+  #articles:empty { min-height: 0; }
+}
 .feed h2 { font-size: 22px; }
 #count { font-size: 18px; color: var(--blue); letter-spacing: -.02em; }
 .sort-field { gap: 4px; min-height: 30px; }

@@ -3,6 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>
+// 스타일과 화면 스크립트가 준비되는 동안 발행 목록과 선택한 일반호를 먼저 요청한다.
+(() => {
+  const pending = window.secNewsInitial = new Map();
+  function start(name) {
+    const data = fetch("data/" + name + ".json", {cache:"no-cache", priority:"high"})
+      .then(r => r.ok ? r.json() : null).catch(() => null);
+    pending.set(name, data);
+    return data;
+  }
+  start("manifest").then(list => {
+    if (!Array.isArray(list?.items)) return;
+    const date = new URL(location.href).searchParams.get("date");
+    const daily = list.items.filter(i => i?.cat === "daily" && /^\d{4}-\d\d-\d\d$/.test(i.date)
+      && i.url === "daily/" + i.date + ".html");
+    const issue = daily.find(i => i.date === date) || daily[0];
+    if (issue) start(issue.date);
+  });
+})();
+</script>
 <meta name="color-scheme" content="light dark">
 <title>SecNews | 보안정보 브리핑</title>
 <meta name="description" content="국내외 보안뉴스와 개인정보보호 동향, KISA 보안공지와 주간 리포트, 법령·제도 분석을 한곳에서 봅니다.">
@@ -13,14 +33,15 @@
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="assets/mark.svg">
 <link rel="alternate" type="application/rss+xml" title="오늘의 보안이슈 RSS" href="rss.xml">
+<link rel="preload" as="image" href="assets/briefing.webp" fetchpriority="high">
 <link rel="preload" href="assets/fonts/v1.css" as="style">
 <script>try { const t = localStorage.getItem('secnews:theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
-<link rel="stylesheet" href="assets/home.css?v=font1">
+<link rel="stylesheet" href="assets/home.css?v=list1">
 <link rel="stylesheet" href="assets/hub.css?v=1">
-<script src="assets/briefings.js?v=quality1" defer></script>
+<script src="assets/briefings.js?v=list1" defer></script>
 <script src="assets/search-engine.js?v=quality1" defer></script>
-<script src="assets/home.js?v=quality1" defer></script>
-<script src="assets/hub.js?v=2" defer></script>
+<script src="assets/home.js?v=list1" defer></script>
+<script src="assets/hub.js?v=list1" defer onerror="document.getElementById('action-panel')?.remove()"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -99,12 +120,12 @@
       <div id="total"></div>
       <div id="chart" role="group" aria-label="일별 기사 수집 건수. 날짜를 선택하면 해당 브리핑을 엽니다."></div>
     </section>
-    <section class="panel" id="action-panel" aria-labelledby="priority-heading" hidden>
+    <section class="panel" id="action-panel" aria-labelledby="priority-heading" aria-busy="true">
       <div class="row">
         <h2 id="priority-heading"><svg class="icon"><use href="#shield"/></svg>오늘 확인할 조치</h2>
         <div class="desk-links"><a id="my-topics" href="topics/#interests">관심 주제 설정 →</a></div>
       </div>
-      <div id="action-list"></div>
+      <div id="action-list"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></div>
       <div id="action-expanded" hidden></div>
     </section>
     <section class="panel feed" id="feed" aria-labelledby="feed-heading">
