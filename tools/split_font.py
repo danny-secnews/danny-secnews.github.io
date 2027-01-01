@@ -10,6 +10,9 @@ ASSETS = Path(__file__).resolve().parents[1] / "docs" / "assets"
 SOURCE = ASSETS / "pretendard.woff2"
 OUTPUT = ASSETS / "fonts"
 ORDER = Path(__file__).with_name("font-usage.txt")
+# Retain the old core for browsers still using v1.css.
+LEGACY = OUTPUT / "core.woff2"
+FREQUENT = set(map(ord, "\u00a0·…’‘“”←→–↑「」é‹›‧↗—ö↓×²₩✓▼▶−™"))
 
 
 def partition(points):
@@ -21,7 +24,9 @@ def partition(points):
     core = {n for n in points if n < 0x100 or 0x2000 <= n <= 0x206F
             or 0x2190 <= n <= 0x21FF or 0x3000 <= n <= 0x301F
             or n in {0x20A9, 0x2122, 0x2212, 0x25B6, 0x25BC, 0x2713}}
-    yield "core", core
+    primary = {n for n in core if n < 128 or n in FREQUENT}
+    yield "core-v2", primary
+    yield "signs-v2", core - primary
     yield "ko-common", set(popular[:440])
     yield "ko-news", set(popular[440:])
     for name, remaining in (("ko", hangul - set(popular)), ("ext", points - core - hangul)):
@@ -46,6 +51,10 @@ def write_face(path, points):
     opts.name_IDs = ["*"]
     opts.name_languages = ["*"]
     opts.layout_features = ["*"]
+    if path.stem in ("core-v2", "signs-v2"):
+        # Preserve shaping, kerning and tabular numbers used by charts and filters.
+        opts.layout_features = ["calt", "clig", "kern", "locl", "tnum", "case", "cpsp",
+                                "liga", "ccmp", "rlig", "mark", "mkmk"]
     opts.notdef_outline = True
     cutter = subset.Subsetter(options=opts)
     cutter.populate(unicodes=points)
@@ -69,13 +78,17 @@ def build(check):
     rules = ["/* SecNews Sans · variable subsets of Pretendard 1.3.9 · SIL OFL 1.1 · ../pretendard-LICENSE.txt */"]
     if not check:
         OUTPUT.mkdir(exist_ok=True)
-    files = set()
+    files = {LEGACY}
     for name, points in partition(set(chars)):
         path = OUTPUT / (name + ".woff2")
         files.add(path)
         if not check:
             write_face(path, points)
         part = TTFont(path)
+        if name == "core-v2":
+            for table, features in (("GSUB", {"tnum", "clig", "calt", "locl"}), ("GPOS", {"kern"})):
+                if not features <= {r.FeatureTag for r in part[table].table.FeatureList.FeatureRecord}:
+                    raise ValueError(f"Missing {table} features")
         cmap = part.getBestCmap()
         if set(cmap) != points or not points <= remaining or not points:
             raise ValueError(f"{name} coverage mismatch")
@@ -92,7 +105,7 @@ def build(check):
         print(name, len(points), path.stat().st_size, flush=True)
     if remaining or files != set(OUTPUT.glob("*.woff2")):
         raise ValueError("Unexpected files or unmapped characters")
-    sheet = OUTPUT / "v1.css"
+    sheet = OUTPUT / "v2.css"
     content = "\n".join(rules) + "\n"
     if not check:
         sheet.write_text(content, encoding="utf8", newline="\n")

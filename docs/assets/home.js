@@ -313,6 +313,15 @@
     const publisher = $("publisher").value;
     $("publisher-label").textContent = $("publisher").selectedOptions[0].textContent;
     const group = articles.filter(it => inCategory(it) && (!publisher || publisher === it.publisher));
+    // 처음부터 건수까지 함께 표시해 글꼴이 준비될 때 필터가 옆으로 밀리지 않게 한다.
+    if (!$("grades").childElementCount) {
+      for (const key of Object.keys(grades)) {
+        const choice = button(grades[key]);
+        choice.dataset.id = key;
+        choice.onclick = () => { grade = key; limit = pageSize; renderFeed(); };
+        $("grades").append(choice);
+      }
+    }
     for (const btn of $("grades").children) {
       const id = btn.dataset.id;
       const count = id === "all" ? group.length : group.filter(it => it.priority === id).length;
@@ -337,12 +346,6 @@
     tab.dataset.id = key;
     tab.onclick = () => { active = key; limit = pageSize; resetSources(); renderFeed(); };
     $("categories").append(tab);
-  }
-  for (const key of Object.keys(grades)) {
-    const choice = button(grades[key]);
-    choice.dataset.id = key;
-    choice.onclick = () => { grade = key; limit = pageSize; renderFeed(); };
-    $("grades").append(choice);
   }
   $("publisher").onchange = () => { grade = "all"; limit = pageSize; renderFeed(); };
   $("sort").onchange = () => {
@@ -684,10 +687,9 @@
   }
 
   async function completeWeek(id, key, issue) {
-    // 첫 화면의 글꼴과 지난 6일치 요청이 겹치지 않게 잠깐 양보한다.
-    // 공지 바로가기, 날짜 전환, 오류 복구는 즉시 처리한다.
-    if (id === 1 && issue && location.hash !== "#kisa" && document.fonts?.status === "loading") {
-      await Promise.race([document.fonts.ready, new Promise(resolve => setTimeout(resolve, 145))]);
+    // 목록을 갱신한 직후의 날짜 변경만 반영하고 글꼴을 기다리지 않는다.
+    if (id === 1 && issue && location.hash !== "#kisa") {
+      await Promise.resolve();
       if (id !== loadID) return;
     }
     const {keys, weekly: week, incomplete} = await readWeek(key, daily, issue);
